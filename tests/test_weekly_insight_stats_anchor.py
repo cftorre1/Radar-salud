@@ -44,8 +44,15 @@ UNRELATED = {"title": "Hospitales públicos reportan alza de consultas por virus
 SIGNALS = [SANCTION, BILL, UNRELATED]
 
 
+# The live F1 ficha is refreshed by the daily job: on 25-nov-2026 its September release ran late, so its triggers became
+# ["threshold_crossed", "late_release"]. The selection tests describe the 2-nov week, when F1 had just opened a new
+# period; pin those release fields so the fixture does not depend on today's refresh.
+F1_RELEASE_STATE = {"triggers": ["new_period", "threshold_crossed", "format_update"], "late_release": None}
+
+
 def _ficha(slug):
-    return json.loads((ROOT / "data/stats_fichas/live" / f"{slug}.json").read_text(encoding="utf-8"))
+    ficha = json.loads((ROOT / "data/stats_fichas/live" / f"{slug}.json").read_text(encoding="utf-8"))
+    return {**ficha, **F1_RELEASE_STATE} if slug == "f1_cartera" else ficha
 
 
 def make_root(tmp_path, *, f1=None, f6=None, cfg=None):
