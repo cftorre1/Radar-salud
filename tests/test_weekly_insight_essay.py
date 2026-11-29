@@ -23,8 +23,8 @@ APPROVED = ROOT / "data/weekly_insight/archive/2026-11-09.json"   # reference ex
 EVIDENCE = ROOT / "data/weekly_insight/candidates/2026-11-09-residencias-evidence.json"
 ANCHOR = date(2026, 11, 9)
 CURRENT = ROOT / "data/weekly_insight/editorial_approved.json"
-CURRENT_EVIDENCE = ROOT / "data/weekly_insight/candidates/2026-11-23-trasplantes-evidence.json"
-CURRENT_ANCHOR = date(2026, 11, 23)
+CURRENT_EVIDENCE = ROOT / "data/weekly_insight/candidates/2026-11-30-isapres-evidence.json"
+CURRENT_ANCHOR = date(2026, 11, 30)
 
 
 def payload():
@@ -54,8 +54,8 @@ def test_committed_insight_is_v2_and_passes_with_its_evidence():
     assert 600 <= essay.essay_words(w) <= 900 and "kicker" not in w
     review = w["independent_review"]
     assert review["status"] == "final" and review["verdict"] == "PASS"
-    assert (w["freshness_anchor_date"], w["expires_on"]) == ("2026-11-23", "2026-11-30")
-    assert [bool(reviewed_weekly(p, date(2026, 11, d))) for d in (22, 23, 29, 30)] == [False, True, True, False]
+    assert (w["freshness_anchor_date"], w["expires_on"]) == ("2026-11-30", "2026-12-07")
+    assert [bool(reviewed_weekly(p, d)) for d in (date(2026, 11, 29), date(2026, 11, 30), date(2026, 12, 6), date(2026, 12, 7))] == [False, True, True, False]
 
 
 def test_public_copies_serve_a_reviewed_v2_insight():
@@ -90,7 +90,7 @@ def test_migration_uses_only_existing_evidence_urls_and_archives_nothing_new():
     assert {s["url"] for s in w["sources"]} == set(ev["allowed_urls"]) == set(w["source_refs"])
     assert {s["type"] for s in w["sources"]} == {"oficial", "prensa"}
     assert sorted(Path(p).name for p in glob.glob(str(ROOT / "data/weekly_insight/archive/*.json"))) == [
-        "2026-09-14.json", "2026-10-10.json", "2026-10-23.json", "2026-11-02.json", "2026-11-09.json", "2026-11-16.json"]
+        "2026-09-14.json", "2026-10-10.json", "2026-10-23.json", "2026-11-02.json", "2026-11-09.json", "2026-11-16.json", "2026-11-23.json"]
 
 
 def test_archived_v1_insights_still_pass_their_own_rules():
