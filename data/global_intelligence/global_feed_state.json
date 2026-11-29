@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "as_of": "2026-11-28",
-  "generated_at": "2026-11-29T00:44:19.354478+00:00",
+  "as_of": "2026-11-29",
+  "generated_at": "2026-11-29T19:26:35.466271+00:00",
   "enabled": true,
   "authorized_by": "Dirección (cftorre1)",
   "authorized_at": "2026-10-28",
@@ -16,9 +16,9 @@
   "retention_days": 90,
   "freshness": {
     "newest_published_at": "2026-11-27",
-    "items_last_2_days": 1,
+    "items_last_2_days": 0,
     "items_last_7_days": 10,
-    "status": "fresh",
+    "status": "stale",
     "stale_after_days": 2
   },
   "sources": [
@@ -54,9 +54,9 @@
     "not_global_interest:one_off_diplomatic_or_country": 2,
     "not_global_interest:single_product_approval": 1,
     "not_global_interest:source_rule_exclusion": 6,
-    "not_material_or_unverified": 499,
-    "not_relevant_or_undated": 75,
-    "official_title_without_executive_keyword": 293
+    "not_material_or_unverified": 492,
+    "not_relevant_or_undated": 74,
+    "official_title_without_executive_keyword": 298
   },
   "capped_per_source_day": 0,
   "duplicates_merged": 2,
@@ -875,7 +875,7 @@
       "sections": [
         "latest_updates"
       ],
-      "first_seen_on": "2026-11-28",
+      "first_seen_on": "2026-11-29",
       "title_es": "El Comité de Seguridad Sanitaria de la UE llama a tomar medidas urgentes contra las bacterias resistentes a los antibióticos",
       "description_es": "El Comité de Seguridad Sanitaria de la UE llama a tomar medidas urgentes contra las bacterias resistentes a los antibióticos",
       "translation": {
@@ -1257,7 +1257,7 @@
       "sections": [
         "latest_updates"
       ],
-      "first_seen_on": "2026-11-28",
+      "first_seen_on": "2026-11-29",
       "title_es": "Conferencia Europea de Salud Pública 2026: el programa prioritario de la Unión Europea de la Salud",
       "description_es": "Conferencia Europea de Salud Pública 2026: el programa prioritario de la Unión Europea de la Salud",
       "translation": {
@@ -4381,46 +4381,6 @@
         "note_es": "Contenido en inglés (licencia no permite traducción)",
         "summary_status": "verification_failed"
       }
-    },
-    {
-      "id": "1bebfb5328aa9254b79d",
-      "source": "paho",
-      "source_label": "OPS",
-      "attribution": "Organización Panamericana de la Salud (OPS)",
-      "bylines": [],
-      "title": "Uruguay assesses its institutional readiness to integrate artificial intelligence into public health",
-      "url": "https://www.paho.org/en/news/31-8-2026-uruguay-assesses-its-institutional-readiness-integrate-artificial-intelligence",
-      "published_at": "2026-08-31",
-      "segments": [
-        "ai_in_health"
-      ],
-      "description": null,
-      "description_truncated": false,
-      "description_source": null,
-      "tags_es": [
-        "IA en salud"
-      ],
-      "summary_method": "deterministic_template_v1",
-      "ai_used": false,
-      "priority": 85,
-      "kind": "headline",
-      "content_use": "metadata_and_link_only",
-      "body_stored": false,
-      "chile_transfer": "hypothesis_only",
-      "rights_basis": {
-        "license": "metadata_and_link_only (Dirección 27-oct)",
-        "attribution": null,
-        "evidence_urls": [],
-        "verified_on": null
-      },
-      "sections": [],
-      "first_seen_on": "2026-11-25",
-      "translation": {
-        "status": "not_allowed",
-        "reason": "PAHO publications are CC BY-NC-SA 3.0 IGO (commercial use needs permission; translations under the same licence with a disclaimer); website news not addressed -> unclear, keep the original. PAHO Spanish pages (/es/) are already in Spanish.",
-        "note_es": "Contenido en inglés (licencia no permite traducción)",
-        "summary_status": "verification_failed"
-      }
     }
   ],
   "translation": {
@@ -4429,7 +4389,7 @@
     "from_cache": 36,
     "verification_failed": 15,
     "review_failed": 0,
-    "not_allowed": 37,
+    "not_allowed": 36,
     "pending": 0,
     "source_in_spanish": 4
   },

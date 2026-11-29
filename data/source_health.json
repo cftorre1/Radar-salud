@@ -2421,7 +2421,7 @@
     },
     "global_who": {
       "name": "WHO",
-      "checked_at": "2026-11-29T00:29:22.928332+00:00",
+      "checked_at": "2026-11-29T18:59:41.944690+00:00",
       "status": "ok",
       "technical_status": "ok",
       "coverage_status": "complete",
@@ -2435,22 +2435,22 @@
       "next_cadence_validation_not_before": null,
       "coverage_completeness": "complete",
       "coverage_window_days": 90,
-      "coverage_from": "2026-08-31",
-      "coverage_to": "2026-11-28",
-      "pages_checked": 8,
-      "recent_items": 111,
+      "coverage_from": "2026-09-01",
+      "coverage_to": "2026-11-29",
+      "pages_checked": 7,
+      "recent_items": 108,
       "discovery_recall_30": {
         "basis": "independent_native_index_control_on_declared_surfaces",
-        "inventory_url_count": 111,
-        "detected": 111,
+        "inventory_url_count": 108,
+        "detected": 108,
         "omitted_urls": [],
         "recall": 1.0,
         "whole_source_archive_claim": false
       },
       "discovery_recall_90": {
         "basis": "independent_native_index_control_on_declared_surfaces",
-        "inventory_url_count": 312,
-        "detected": 312,
+        "inventory_url_count": 307,
+        "detected": 307,
         "omitted_urls": [],
         "recall": 1.0,
         "whole_source_archive_claim": false
@@ -2459,24 +2459,24 @@
         "30": "complete_on_declared_surfaces",
         "90": "complete_on_declared_surfaces"
       },
-      "unique_language_urls_90": 312,
-      "unique_items": 312,
+      "unique_language_urls_90": 307,
+      "unique_items": 307,
       "counts": {
-        "30": 111,
-        "90": 312
+        "30": 108,
+        "90": 307
       },
       "indexed_counts": {
-        "30": 111,
-        "90": 312
+        "30": 108,
+        "90": 307
       },
       "count_basis": "deduplicated_detail_identity_and_publication_verified_items",
-      "material_items": 163,
+      "material_items": 162,
       "published": 0,
       "rejected": 5,
-      "deferred": 307,
+      "deferred": 302,
       "pending_date_items": 0,
       "technical_failures": [],
-      "discovered": 312,
+      "discovered": 307,
       "new": 0,
       "new_basis": "identities_absent_from_previous_discovery_inventory_not_live_publications",
       "parser_routes": [
@@ -2488,7 +2488,7 @@
         {
           "section": "news",
           "stop": "verified_older_boundary",
-          "pages": 4
+          "pages": 3
         },
         {
           "section": "publications",
@@ -2501,7 +2501,7 @@
           "pages": 1
         }
       ],
-      "evidence_ref": "data/audits/global_source_recovery_2026_10_11/runs/46203588991/inventory.json",
+      "evidence_ref": "data/audits/global_source_recovery_2026_10_11/runs/46294707346/inventory.json",
       "source_quality_disposition": "pass_data",
       "publication_activation": true,
       "content_freshness": "recent",
@@ -2510,13 +2510,17 @@
         "rule": "two_consecutive_successful_daily_live_runs",
         "authorized": true,
         "authorized_by": "Dirección (autorizado 27-oct-2026)",
-        "activated": false,
-        "evidence_run_ids": [],
-        "reason": "failed_live_run_since_previous_daily_success",
+        "activated": true,
+        "evidence_run_ids": [
+          "46175362012",
+          "46294707346"
+        ],
+        "reason": "two_consecutive_successful_daily_live_runs",
         "publication_still_requires": [
           "editorial_approval",
           "rights_review"
         ],
+        "gap_seconds": 86217,
         "earned_at": "2026-11-26T20:22:29.059117+00:00",
         "earned_evidence_run_ids": [
           "45690945538",
@@ -2526,7 +2530,7 @@
     },
     "global_paho": {
       "name": "PAHO",
-      "checked_at": "2026-11-29T00:43:50.310141+00:00",
+      "checked_at": "2026-11-29T19:26:07.044659+00:00",
       "status": "ok",
       "technical_status": "ok",
       "coverage_status": "complete",
@@ -2540,22 +2544,22 @@
       "next_cadence_validation_not_before": null,
       "coverage_completeness": "complete",
       "coverage_window_days": 90,
-      "coverage_from": "2026-08-31",
-      "coverage_to": "2026-11-28",
-      "pages_checked": 128,
-      "recent_items": 204,
+      "coverage_from": "2026-09-01",
+      "coverage_to": "2026-11-29",
+      "pages_checked": 136,
+      "recent_items": 197,
       "discovery_recall_30": {
         "basis": "independent_native_index_control_on_declared_surfaces",
-        "inventory_url_count": 252,
-        "detected": 252,
+        "inventory_url_count": 241,
+        "detected": 241,
         "omitted_urls": [],
         "recall": 1.0,
         "whole_source_archive_claim": false
       },
       "discovery_recall_90": {
         "basis": "independent_native_index_control_on_declared_surfaces",
-        "inventory_url_count": 779,
-        "detected": 779,
+        "inventory_url_count": 778,
+        "detected": 778,
         "omitted_urls": [],
         "recall": 1.0,
         "whole_source_archive_claim": false
@@ -2564,25 +2568,25 @@
         "30": "complete_on_declared_surfaces",
         "90": "complete_on_declared_surfaces"
       },
-      "unique_language_urls_90": 779,
-      "unique_items": 615,
+      "unique_language_urls_90": 778,
+      "unique_items": 617,
       "counts": {
-        "30": 204,
-        "90": 615
+        "30": 197,
+        "90": 617
       },
       "indexed_counts": {
-        "30": 204,
-        "90": 615
+        "30": 197,
+        "90": 617
       },
       "count_basis": "deduplicated_detail_identity_and_publication_verified_items",
-      "material_items": 265,
+      "material_items": 270,
       "published": 0,
       "rejected": 11,
-      "deferred": 604,
+      "deferred": 606,
       "pending_date_items": 0,
       "technical_failures": [],
-      "discovered": 615,
-      "new": 0,
+      "discovered": 617,
+      "new": 9,
       "new_basis": "identities_absent_from_previous_discovery_inventory_not_live_publications",
       "parser_routes": [
         "regional_news",
@@ -2596,12 +2600,12 @@
         {
           "section": "regional_news",
           "stop": "verified_date_partition_coverage",
-          "pages": 42
+          "pages": 45
         },
         {
           "section": "regional_news_es",
           "stop": "verified_date_partition_coverage",
-          "pages": 79
+          "pages": 84
         },
         {
           "section": "chile_news",
@@ -2624,7 +2628,7 @@
           "pages": 2
         }
       ],
-      "evidence_ref": "data/audits/global_source_recovery_2026_10_11/runs/46203588991/inventory.json",
+      "evidence_ref": "data/audits/global_source_recovery_2026_10_11/runs/46294707346/inventory.json",
       "source_quality_disposition": "pass_data",
       "publication_activation": true,
       "content_freshness": "recent",
@@ -2635,15 +2639,15 @@
         "authorized_by": "Dirección (autorizado 27-oct-2026)",
         "activated": true,
         "evidence_run_ids": [
-          "46057584113",
-          "46203588991"
+          "46175362012",
+          "46294707346"
         ],
         "reason": "two_consecutive_successful_daily_live_runs",
         "publication_still_requires": [
           "editorial_approval",
           "rights_review"
         ],
-        "gap_seconds": 101132,
+        "gap_seconds": 86168,
         "earned_at": "2026-11-04T01:00:32.943483+00:00",
         "earned_evidence_run_ids": [
           "41539638382",
@@ -2755,7 +2759,7 @@
     "global_kff_health_news": {
       "name": "KFF Health News",
       "discovery_scope": "global_intelligence",
-      "checked_at": "2026-11-29T00:43:57.895452+00:00",
+      "checked_at": "2026-11-29T19:26:14.646506+00:00",
       "status": "warning",
       "technical_status": "ok",
       "operation_mode": "licensed_feed_metadata_only",
@@ -2830,7 +2834,7 @@
     "global_ema": {
       "name": "EMA (European Medicines Agency)",
       "discovery_scope": "global_intelligence",
-      "checked_at": "2026-11-29T00:44:02.146268+00:00",
+      "checked_at": "2026-11-29T19:26:19.052603+00:00",
       "status": "warning",
       "technical_status": "ok",
       "operation_mode": "licensed_feed_metadata_only",
@@ -2841,17 +2845,17 @@
       "recurrent_operation_proven": false,
       "cadence_validation_pending": true,
       "counts": {
-        "30": 15,
-        "90": 16
+        "30": 14,
+        "90": 15
       },
-      "recent_items": 15,
-      "unique_items": 16,
+      "recent_items": 14,
+      "unique_items": 15,
       "material_items": 1,
       "relevant_items": 1,
-      "excluded_items": 15,
-      "rejected": 15,
+      "excluded_items": 14,
+      "rejected": 14,
       "deferred": 1,
-      "discovered": 16,
+      "discovered": 15,
       "new": 0,
       "published": 0,
       "pages_checked": 2,
@@ -2901,7 +2905,7 @@
     "global_fda": {
       "name": "US FDA (press releases)",
       "discovery_scope": "global_intelligence",
-      "checked_at": "2026-11-29T00:44:04.427738+00:00",
+      "checked_at": "2026-11-29T19:26:21.449675+00:00",
       "status": "warning",
       "technical_status": "ok",
       "operation_mode": "licensed_feed_metadata_only",
@@ -2912,10 +2916,10 @@
       "recurrent_operation_proven": false,
       "cadence_validation_pending": true,
       "counts": {
-        "30": 9,
+        "30": 8,
         "90": 20
       },
-      "recent_items": 9,
+      "recent_items": 8,
       "unique_items": 20,
       "material_items": 9,
       "relevant_items": 9,
@@ -2969,7 +2973,7 @@
     "global_cdc": {
       "name": "US CDC (newsroom + MMWR)",
       "discovery_scope": "global_intelligence",
-      "checked_at": "2026-11-29T00:44:08.132100+00:00",
+      "checked_at": "2026-11-29T19:26:25.149680+00:00",
       "status": "warning",
       "technical_status": "ok",
       "operation_mode": "licensed_feed_metadata_only",
@@ -3038,7 +3042,7 @@
     "global_nih": {
       "name": "US NIH (news releases)",
       "discovery_scope": "global_intelligence",
-      "checked_at": "2026-11-29T00:44:10.620606+00:00",
+      "checked_at": "2026-11-29T19:26:27.576458+00:00",
       "status": "warning",
       "technical_status": "ok",
       "operation_mode": "licensed_feed_metadata_only",
@@ -3104,7 +3108,7 @@
     "global_ecdc": {
       "name": "ECDC",
       "discovery_scope": "global_intelligence",
-      "checked_at": "2026-11-29T00:44:14.588453+00:00",
+      "checked_at": "2026-11-29T19:26:31.437083+00:00",
       "status": "warning",
       "technical_status": "ok",
       "operation_mode": "licensed_feed_metadata_only",
@@ -3175,7 +3179,7 @@
     "global_ec_health": {
       "name": "European Commission (Public Health)",
       "discovery_scope": "global_intelligence",
-      "checked_at": "2026-11-29T00:44:17.456742+00:00",
+      "checked_at": "2026-11-29T19:26:34.089806+00:00",
       "status": "warning",
       "technical_status": "ok",
       "operation_mode": "licensed_feed_metadata_only",
@@ -3596,7 +3600,7 @@
   "integration_revalidation_recorded_at": "2026-10-11T15:07:30.832140+00:00",
   "ai_provider": {
     "status": "ok",
-    "checked_at": "2026-11-29T00:17:02.142485+00:00",
+    "checked_at": "2026-11-29T18:44:49.319209+00:00",
     "blocks_pipeline": false
   }
 }
