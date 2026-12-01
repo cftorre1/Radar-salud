@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "as_of": "2026-11-29",
-  "generated_at": "2026-11-30T02:24:14.238983+00:00",
+  "as_of": "2026-11-30",
+  "generated_at": "2026-12-01T00:38:54.255525+00:00",
   "enabled": true,
   "authorized_by": "Dirección (cftorre1)",
   "authorized_at": "2026-10-28",
@@ -15,10 +15,10 @@
   "window_days": 90,
   "retention_days": 90,
   "freshness": {
-    "newest_published_at": "2026-11-27",
-    "items_last_2_days": 0,
-    "items_last_7_days": 10,
-    "status": "stale",
+    "newest_published_at": "2026-11-30",
+    "items_last_2_days": 2,
+    "items_last_7_days": 8,
+    "status": "fresh",
     "stale_after_days": 2
   },
   "sources": [
@@ -53,10 +53,10 @@
     "not_global_interest:no_global_interest_signal": 61,
     "not_global_interest:one_off_diplomatic_or_country": 2,
     "not_global_interest:single_product_approval": 1,
-    "not_global_interest:source_rule_exclusion": 6,
-    "not_material_or_unverified": 492,
-    "not_relevant_or_undated": 74,
-    "official_title_without_executive_keyword": 298
+    "not_global_interest:source_rule_exclusion": 5,
+    "not_material_or_unverified": 494,
+    "not_relevant_or_undated": 75,
+    "official_title_without_executive_keyword": 300
   },
   "capped_per_source_day": 0,
   "duplicates_merged": 2,
@@ -90,35 +90,109 @@
         "5d169a90c3f926cc6418",
         "f0889d83a14b9e5b7f05",
         "b8b775aa762b1a25cbe4",
-        "7124b9d43bebc4d7c2ac",
+        "d609991b2fec4f2befaa",
         "b87e8812ae5eaf9b4099"
       ]
     },
     {
       "segment": "regulation",
       "label_es": "Regulación",
-      "count": 6,
+      "count": 3,
       "item_ids": [
         "5d169a90c3f926cc6418",
         "b8b775aa762b1a25cbe4",
-        "7751e2f2d5ae0e107cb7",
-        "fb7a3efc1eae9895b662",
-        "7124b9d43bebc4d7c2ac"
+        "7751e2f2d5ae0e107cb7"
       ]
     },
     {
       "segment": "healthtech",
       "label_es": "Salud digital y dispositivos",
-      "count": 4,
+      "count": 2,
       "item_ids": [
         "5d169a90c3f926cc6418",
-        "7751e2f2d5ae0e107cb7",
-        "fb7a3efc1eae9895b662",
-        "45ce762a2371467759d8"
+        "7751e2f2d5ae0e107cb7"
       ]
     }
   ],
   "items": [
+    {
+      "id": "d609991b2fec4f2befaa",
+      "source": "who",
+      "source_label": "OMS",
+      "attribution": "Organización Mundial de la Salud (OMS)",
+      "bylines": [],
+      "title": "Equitable access report 2026: medicines and diagnostics for HIV, tuberculosis, viral hepatitis, and sexually transmitted infections",
+      "url": "https://www.who.int/publications/i/item/9789240127012",
+      "published_at": "2026-11-30",
+      "segments": [
+        "pharma"
+      ],
+      "description": "This report examines progress, remaining gaps and evolving market dynamics affecting access to safe, effective and quality-assured medicines and diagnostics for HIV, tuberculosis, viral hepatitis and STIs. The report documents substantial achievements, identifes persistent inequities, considers opportunities presented by new and emerging products, identifies priorities for strengthening partnerships, improving market predictability, linking supply with country and community demand, and accelerating the equitable introduction and scale-up of effective health products.",
+      "description_truncated": false,
+      "description_source": "publisher_page_meta_description",
+      "tags_es": [
+        "Medicamentos y farma"
+      ],
+      "summary_method": "deterministic_template_v1",
+      "ai_used": false,
+      "priority": 75,
+      "kind": "headline",
+      "content_use": "metadata_and_link_only",
+      "body_stored": false,
+      "chile_transfer": "hypothesis_only",
+      "rights_basis": {
+        "license": "metadata_and_link_only (Dirección 27-oct)",
+        "attribution": null,
+        "evidence_urls": [],
+        "verified_on": null
+      },
+      "sections": [],
+      "first_seen_on": "2026-11-30",
+      "translation": {
+        "status": "not_allowed",
+        "reason": "WHO materials are CC BY-NC-SA 3.0 IGO: commercial use needs WHO permission and a translation must carry the same/similar licence and WHO's disclaimer. Global is PREMIUM (commercial) -> keep the original.",
+        "note_es": "Contenido en inglés (licencia no permite traducción)",
+        "summary_status": "pending",
+        "summary_reason": "malformed_output"
+      }
+    },
+    {
+      "id": "893c10db105f0a53a524",
+      "source": "paho",
+      "source_label": "OPS",
+      "attribution": "Organización Panamericana de la Salud (OPS)",
+      "bylines": [],
+      "title": "El Salvador realiza su primer Congreso Internacional de Investigación en Enfermería con enfoque de RISS",
+      "url": "https://www.paho.org/es/noticias/30-11-2026-salvador-realiza-su-primer-congreso-internacional-investigacion-enfermeria-con",
+      "published_at": "2026-11-30",
+      "segments": [
+        "providers"
+      ],
+      "description": null,
+      "description_truncated": false,
+      "description_source": null,
+      "tags_es": [
+        "Prestadores"
+      ],
+      "summary_method": "deterministic_template_v1",
+      "ai_used": false,
+      "priority": 75,
+      "kind": "headline",
+      "content_use": "metadata_and_link_only",
+      "body_stored": false,
+      "chile_transfer": "hypothesis_only",
+      "rights_basis": {
+        "license": "metadata_and_link_only (Dirección 27-oct)",
+        "attribution": null,
+        "evidence_urls": [],
+        "verified_on": null
+      },
+      "sections": [],
+      "first_seen_on": "2026-11-30",
+      "translation": {
+        "status": "source_in_spanish"
+      }
+    },
     {
       "id": "c25bcf405443fffefd50",
       "source": "ema",
@@ -875,7 +949,7 @@
       "sections": [
         "latest_updates"
       ],
-      "first_seen_on": "2026-11-29",
+      "first_seen_on": "2026-11-30",
       "title_es": "El Comité de Seguridad Sanitaria de la UE llama a tomar medidas urgentes contra las bacterias resistentes a los antibióticos",
       "description_es": "El Comité de Seguridad Sanitaria de la UE llama a tomar medidas urgentes contra las bacterias resistentes a los antibióticos",
       "translation": {
@@ -1257,7 +1331,7 @@
       "sections": [
         "latest_updates"
       ],
-      "first_seen_on": "2026-11-29",
+      "first_seen_on": "2026-11-30",
       "title_es": "Conferencia Europea de Salud Pública 2026: el programa prioritario de la Unión Europea de la Salud",
       "description_es": "Conferencia Europea de Salud Pública 2026: el programa prioritario de la Unión Europea de la Salud",
       "translation": {
@@ -4255,144 +4329,18 @@
         "note_es": "Contenido en inglés (licencia no permite traducción)",
         "cache_key": "4e7044da295bad4b4557765a87977384"
       }
-    },
-    {
-      "id": "14fca5ddec979f05df8f",
-      "source": "paho",
-      "source_label": "OPS",
-      "attribution": "Organización Panamericana de la Salud (OPS)",
-      "bylines": [],
-      "title": "Bolivia inicia fortalecimiento de las Redes Integradas de Servicios de Salud y la APS en el marco de la Estrategia Global de Acceso y Cobertura Universal de Salud",
-      "url": "https://www.paho.org/es/noticias/1-9-2026-bolivia-inicia-fortalecimiento-redes-integradas-servicios-salud-aps-marco-0",
-      "published_at": "2026-09-01",
-      "segments": [
-        "payers"
-      ],
-      "description": null,
-      "description_truncated": false,
-      "description_source": null,
-      "tags_es": [
-        "Aseguradores y financiamiento"
-      ],
-      "summary_method": "deterministic_template_v1",
-      "ai_used": false,
-      "priority": 90,
-      "kind": "headline",
-      "content_use": "metadata_and_link_only",
-      "body_stored": false,
-      "chile_transfer": "hypothesis_only",
-      "rights_basis": {
-        "license": "metadata_and_link_only (Dirección 27-oct)",
-        "attribution": null,
-        "evidence_urls": [],
-        "verified_on": null
-      },
-      "sections": [],
-      "first_seen_on": "2026-11-25",
-      "translation": {
-        "status": "source_in_spanish"
-      }
-    },
-    {
-      "id": "0e2cceea0cf02f02cd4d",
-      "source": "who",
-      "source_label": "OMS",
-      "attribution": "Organización Mundial de la Salud (OMS)",
-      "bylines": [],
-      "title": "Monitoring progress on universal health coverage and the health-related Sustainable Development Goals in the South-East Asia Region, 2026",
-      "url": "https://www.who.int/publications/i/item/9789292800208",
-      "published_at": "2026-09-01",
-      "segments": [
-        "payers"
-      ],
-      "description": "The eleventh annual report on Monitoring progress on universal health coverage and the health-related Sustainable Development Goals in the South-East Asia Region – 2026 compiles the best and most recent scientific evidence on the regional and country-level trends of the health-related SDG indicators, alongside the revised monitoring framework for universal health coverage (UHC). It tracks progress across all 10 Member States, comparing achievements against global targets using the most recent data, highlighting areas of advancement as well as critical gaps to achieve the 2030 goals. The…",
-      "description_truncated": true,
-      "description_source": "publisher_page_meta_description",
-      "tags_es": [
-        "Aseguradores y financiamiento"
-      ],
-      "summary_method": "deterministic_template_v1",
-      "ai_used": true,
-      "priority": 88,
-      "kind": "headline",
-      "content_use": "metadata_and_link_only",
-      "body_stored": false,
-      "chile_transfer": "hypothesis_only",
-      "rights_basis": {
-        "license": "metadata_and_link_only (Dirección 27-oct)",
-        "attribution": null,
-        "evidence_urls": [],
-        "verified_on": null
-      },
-      "sections": [],
-      "first_seen_on": "2026-11-28",
-      "summary_es": "El undécimo informe anual sobre cobertura sanitaria universal y objetivos de desarrollo sostenible relacionados con la salud en la Región de Asia Sudoriental reúne evidencia científica reciente, sigue indicadores en los 10 estados miembros y compara avances y brechas con metas mundiales para 2030.",
-      "translation": {
-        "status": "summarized",
-        "kind": "summary",
-        "method": "alicanto_summary_es_two_layer_v2",
-        "verified": true,
-        "independent_review": true,
-        "notice_es": "Resumen de Alicanto (la fuente no permite traducir)",
-        "check_note_es": "Escrito automáticamente por Alicanto solo con el título y la descripción de la fuente; cifras, fechas, siglas y nombres contrastados con ellos y revisión de fidelidad por un segundo modelo; puede contener errores",
-        "reason": "WHO materials are CC BY-NC-SA 3.0 IGO: commercial use needs WHO permission and a translation must carry the same/similar licence and WHO's disclaimer. Global is PREMIUM (commercial) -> keep the original.",
-        "note_es": "Contenido en inglés (licencia no permite traducción)",
-        "cache_key": "52091e7d3e67cce575f2f8564e72429f"
-      }
-    },
-    {
-      "id": "f3ee62e3a78744272fd8",
-      "source": "paho",
-      "source_label": "OPS",
-      "attribution": "Organización Panamericana de la Salud (OPS)",
-      "bylines": [],
-      "title": "Maternal vaccination protects mothers and newborns, but coverage gaps persist across the Americas",
-      "url": "https://www.paho.org/en/news/1-9-2026-maternal-vaccination-protects-mothers-and-newborns-coverage-gaps-persist-across",
-      "published_at": "2026-09-01",
-      "segments": [
-        "payers",
-        "pharma"
-      ],
-      "description": null,
-      "description_truncated": false,
-      "description_source": null,
-      "tags_es": [
-        "Aseguradores y financiamiento",
-        "Medicamentos y farma"
-      ],
-      "summary_method": "deterministic_template_v1",
-      "ai_used": false,
-      "priority": 85,
-      "kind": "headline",
-      "content_use": "metadata_and_link_only",
-      "body_stored": false,
-      "chile_transfer": "hypothesis_only",
-      "rights_basis": {
-        "license": "metadata_and_link_only (Dirección 27-oct)",
-        "attribution": null,
-        "evidence_urls": [],
-        "verified_on": null
-      },
-      "sections": [],
-      "first_seen_on": "2026-11-25",
-      "translation": {
-        "status": "not_allowed",
-        "reason": "PAHO publications are CC BY-NC-SA 3.0 IGO (commercial use needs permission; translations under the same licence with a disclaimer); website news not addressed -> unclear, keep the original. PAHO Spanish pages (/es/) are already in Spanish.",
-        "note_es": "Contenido en inglés (licencia no permite traducción)",
-        "summary_status": "verification_failed"
-      }
     }
   ],
   "translation": {
     "translated": 16,
-    "summarized": 20,
-    "from_cache": 36,
+    "summarized": 19,
+    "from_cache": 35,
     "verification_failed": 15,
     "review_failed": 0,
     "not_allowed": 36,
     "pending": 0,
     "source_in_spanish": 4
   },
-  "ai_text_items": 36,
+  "ai_text_items": 35,
   "translation_policy": "Spanish title/summary translated only where the source's rights allow it (config rights.translation_allowed); for sources Dirección listed whose rights do not allow it, a short Alicanto-written Spanish summary of the item's own title/description (translation.kind=summary); both machine-written, published only after a deterministic check and an independent second-model fidelity review; original kept on failure or without budget"
 }
