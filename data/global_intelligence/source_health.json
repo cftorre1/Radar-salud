@@ -2,7 +2,7 @@
   "sources": {
     "who": {
       "name": "WHO",
-      "checked_at": "2026-12-01T00:11:06.019091+00:00",
+      "checked_at": "2026-12-02T11:26:32.404480+00:00",
       "status": "ok",
       "technical_status": "ok",
       "coverage_status": "complete",
@@ -16,22 +16,22 @@
       "next_cadence_validation_not_before": null,
       "coverage_completeness": "complete",
       "coverage_window_days": 90,
-      "coverage_from": "2026-09-02",
-      "coverage_to": "2026-11-30",
-      "pages_checked": 7,
-      "recent_items": 110,
+      "coverage_from": "2026-09-04",
+      "coverage_to": "2026-12-02",
+      "pages_checked": 8,
+      "recent_items": 115,
       "discovery_recall_30": {
         "basis": "independent_native_index_control_on_declared_surfaces",
-        "inventory_url_count": 110,
-        "detected": 110,
+        "inventory_url_count": 115,
+        "detected": 115,
         "omitted_urls": [],
         "recall": 1.0,
         "whole_source_archive_claim": false
       },
       "discovery_recall_90": {
         "basis": "independent_native_index_control_on_declared_surfaces",
-        "inventory_url_count": 308,
-        "detected": 308,
+        "inventory_url_count": 312,
+        "detected": 312,
         "omitted_urls": [],
         "recall": 1.0,
         "whole_source_archive_claim": false
@@ -40,25 +40,25 @@
         "30": "complete_on_declared_surfaces",
         "90": "complete_on_declared_surfaces"
       },
-      "unique_language_urls_90": 308,
-      "unique_items": 308,
+      "unique_language_urls_90": 312,
+      "unique_items": 312,
       "counts": {
-        "30": 110,
-        "90": 308
+        "30": 115,
+        "90": 312
       },
       "indexed_counts": {
-        "30": 110,
-        "90": 308
+        "30": 115,
+        "90": 312
       },
       "count_basis": "deduplicated_detail_identity_and_publication_verified_items",
-      "material_items": 163,
+      "material_items": 164,
       "published": 0,
       "rejected": 5,
-      "deferred": 303,
+      "deferred": 307,
       "pending_date_items": 0,
       "technical_failures": [],
-      "discovered": 308,
-      "new": 5,
+      "discovered": 312,
+      "new": 10,
       "new_basis": "identities_absent_from_previous_discovery_inventory_not_live_publications",
       "parser_routes": [
         "news",
@@ -69,7 +69,7 @@
         {
           "section": "news",
           "stop": "verified_older_boundary",
-          "pages": 3
+          "pages": 4
         },
         {
           "section": "publications",
@@ -82,7 +82,7 @@
           "pages": 1
         }
       ],
-      "evidence_ref": "data/audits/global_source_recovery_2026_10_11/runs/46537236441/inventory.json",
+      "evidence_ref": "data/audits/global_source_recovery_2026_10_11/runs/46863713374/inventory.json",
       "source_quality_disposition": "pass_data",
       "publication_activation": true,
       "content_freshness": "recent",
@@ -91,17 +91,13 @@
         "rule": "two_consecutive_successful_daily_live_runs",
         "authorized": true,
         "authorized_by": "Dirección (autorizado 27-oct-2026)",
-        "activated": true,
-        "evidence_run_ids": [
-          "46331597902",
-          "46537236441"
-        ],
-        "reason": "two_consecutive_successful_daily_live_runs",
+        "activated": false,
+        "evidence_run_ids": [],
+        "reason": "missed_day_breaks_consecutive_sequence",
         "publication_still_requires": [
           "editorial_approval",
           "rights_review"
         ],
-        "gap_seconds": 79993,
         "earned_at": "2026-11-26T20:22:29.059117+00:00",
         "earned_evidence_run_ids": [
           "45690945538",
@@ -111,7 +107,7 @@
     },
     "paho": {
       "name": "PAHO",
-      "checked_at": "2026-12-01T00:38:22.923032+00:00",
+      "checked_at": "2026-12-02T11:54:39.582822+00:00",
       "status": "ok",
       "technical_status": "ok",
       "coverage_status": "complete",
@@ -125,10 +121,10 @@
       "next_cadence_validation_not_before": null,
       "coverage_completeness": "complete",
       "coverage_window_days": 90,
-      "coverage_from": "2026-09-02",
-      "coverage_to": "2026-11-30",
-      "pages_checked": 139,
-      "recent_items": 207,
+      "coverage_from": "2026-09-04",
+      "coverage_to": "2026-12-02",
+      "pages_checked": 146,
+      "recent_items": 209,
       "discovery_recall_30": {
         "basis": "independent_native_index_control_on_declared_surfaces",
         "inventory_url_count": 252,
@@ -139,8 +135,8 @@
       },
       "discovery_recall_90": {
         "basis": "independent_native_index_control_on_declared_surfaces",
-        "inventory_url_count": 779,
-        "detected": 779,
+        "inventory_url_count": 770,
+        "detected": 770,
         "omitted_urls": [],
         "recall": 1.0,
         "whole_source_archive_claim": false
@@ -149,25 +145,25 @@
         "30": "complete_on_declared_surfaces",
         "90": "complete_on_declared_surfaces"
       },
-      "unique_language_urls_90": 779,
-      "unique_items": 618,
+      "unique_language_urls_90": 770,
+      "unique_items": 612,
       "counts": {
-        "30": 207,
-        "90": 618
+        "30": 209,
+        "90": 612
       },
       "indexed_counts": {
-        "30": 207,
-        "90": 618
+        "30": 209,
+        "90": 612
       },
       "count_basis": "deduplicated_detail_identity_and_publication_verified_items",
-      "material_items": 269,
+      "material_items": 264,
       "published": 0,
-      "rejected": 11,
-      "deferred": 607,
+      "rejected": 12,
+      "deferred": 600,
       "pending_date_items": 0,
       "technical_failures": [],
-      "discovered": 618,
-      "new": 12,
+      "discovered": 612,
+      "new": 11,
       "new_basis": "identities_absent_from_previous_discovery_inventory_not_live_publications",
       "parser_routes": [
         "regional_news",
@@ -186,7 +182,7 @@
         {
           "section": "regional_news_es",
           "stop": "verified_date_partition_coverage",
-          "pages": 86
+          "pages": 93
         },
         {
           "section": "chile_news",
@@ -209,7 +205,7 @@
           "pages": 2
         }
       ],
-      "evidence_ref": "data/audits/global_source_recovery_2026_10_11/runs/46537236441/inventory.json",
+      "evidence_ref": "data/audits/global_source_recovery_2026_10_11/runs/46863713374/inventory.json",
       "source_quality_disposition": "pass_data",
       "publication_activation": true,
       "content_freshness": "recent",
@@ -218,17 +214,13 @@
         "rule": "two_consecutive_successful_daily_live_runs",
         "authorized": true,
         "authorized_by": "Dirección (autorizado 27-oct-2026)",
-        "activated": true,
-        "evidence_run_ids": [
-          "46331597902",
-          "46537236441"
-        ],
-        "reason": "two_consecutive_successful_daily_live_runs",
+        "activated": false,
+        "evidence_run_ids": [],
+        "reason": "missed_day_breaks_consecutive_sequence",
         "publication_still_requires": [
           "editorial_approval",
           "rights_review"
         ],
-        "gap_seconds": 80077,
         "earned_at": "2026-11-04T01:00:32.943483+00:00",
         "earned_evidence_run_ids": [
           "41539638382",
