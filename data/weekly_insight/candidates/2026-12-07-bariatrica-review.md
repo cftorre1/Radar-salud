@@ -1,6 +1,12 @@
 # Insight del lunes 7-dic-2026: cirugías bariátricas y de abdomen flácido × gasto PAD de Fonasa × presupuesto × semaglutida
 
-Publicado en `editorial_approved.json` (formato v2, ancla 2026-12-07, vence 2026-12-14). El insight del 30-nov (isapres) quedó en `archive/2026-11-30.json`.
+**NO PUBLICADO.** Candidato en `candidates/2026-12-07-bariatrica.json` (formato v2, ancla 2026-12-07). `editorial_approved.json` sigue con el insight del 30-nov, que vence el lunes 7-dic: desde ese día la web no muestra insight (falla cerrada) hasta que se publique uno nuevo.
+
+## Por qué no se publicó
+1. **Política de prensa de pago (bloqueante).** `config/paywalled_press.json` (Dirección, 28-oct) trata todo `latercera.com` como prensa de pago: solo se pueden usar el título y la bajada públicos. El ensayo usa el cuerpo de la nota del 2-dic (34% y 37% del gasto PAD, 98% por libre elección, citas de César Oyarzo y Francisco León, cifras del estudio de EFKT) y de la nota del 21-oct (precio de Ozempic, cinco productos en evaluación). En el CI, `tests/test_paywall_rights_v2_20261028.py::test_weekly_outputs_carry_only_public_or_reviewed_text[editorial_approved.json]` falla: `redact_public_payload` vacía el cuerpo, la bajada y el teaser. La nota se leyó completa sin muro, pero la regla de Dirección cubre el dominio entero. Ni la verificación determinista ni la revisión independiente revisaron esta política; la detectó el CI.
+2. **CI de staging rojo en la base.** `qa / staging` (18 pruebas Playwright: Datos, ficha F1, tarjetas) y `qa / tests` (81 pytest: `test_stats_fichas`, `test_stats_ficha_f1_yoy_f2_margin`, `test_weekly_insight_stats_anchor`, `test_provider_newsroom_repairs`) fallan igual en la corrida «Alicanto staging preview» del 6-dic sobre `33c9f152`, y «staging preview» está en rojo desde el 24-nov. Ningún PR puede quedar verde hasta arreglar eso; no es parte de este cambio.
+
+Para publicarlo haría falta una de dos: (a) una revisión de derechos (`rights_review`) aprobada por un QA independiente, fijada al texto exacto, o una excepción de Dirección para esta nota; o (b) rehacerlo con fuentes abiertas (Fonasa, Minsal, Dipres) que publiquen las mismas cifras. Con solo el título y la bajada de La Tercera el ensayo pierde su dato central.
 Redactor: Claude (corrida programada del domingo 6-dic). Revisión independiente: subagente revisor, 3 rondas (PASS final en la ronda 3).
 
 ## Ancla estadística
@@ -31,9 +37,9 @@ Hecho + tensión 16/20; corto con contraste 15/20; consecuencia de negocio 13/20
 - Ronda 2 (PASS_WITH_CORRECTIONS): «la que más crece» sin respaldo; título del gráfico; un límite del método; cierre y subtítulo categóricos. Aplicado.
 - Ronda 3: PASS, sin correcciones pendientes.
 
-## Límites conocidos
+## Límites conocidos (del candidato)
 - Extractos copiados con WebFetch en fragmentos de hasta 125 caracteres; la cita de Oyarzo une dos fragmentos contiguos (el revisor confirmó que es una sola cita continua en la página).
 - Las páginas de cobertura de Fonasa (bypass, manga, adjuntos) devolvieron error; los aranceles vienen de prensa que cita al Minsal (2024–2025) y de Meganoticias (2026).
 - El PDF de Dipres es el proyecto de Ley de Presupuestos 2026; no se verificó el texto de la ley aprobada ni si los informes se entregaron.
-- `web/data/free_value.json` se regeneró con `product_report.py` y luego se fusionó el insight con `merge_persisted_weekly_insight(..., as_of=2026-12-07)`: regenerado el domingo 6-dic no servía ningún insight (el 30-nov quedó archivado y `latest.json` sigue en el 23-nov, vencido). `insights.json` y la página para compartir no se incluyen: los genera la exportación diaria.
+- `web/data/free_value.json` no se modifica: al no publicarse, se mantiene el de `staging`.
 - Localmente, `tests/test_weekly_freshness.py` y `tests/test_weekly_insight_stats_anchor.py` no cargan (entorno sin el paquete `openai`); se dejan al CI.
