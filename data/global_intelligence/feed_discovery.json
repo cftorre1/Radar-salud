@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-06",
-  "generated_at": "2026-12-06T19:56:48.686284+00:00",
-  "run_id": "47687548437",
-  "network_requests": 17,
+  "as_of": "2026-12-07",
+  "generated_at": "2026-12-07T15:35:43.271780+00:00",
+  "run_id": "47840578461",
+  "network_requests": 18,
   "paid_ai_calls": 0,
   "publication_count": 0,
   "content_use": "metadata_and_link_only",
@@ -13,7 +13,7 @@
     "kff_health_news": {
       "name": "KFF Health News",
       "discovery_scope": "global_intelligence",
-      "checked_at": "2026-12-06T19:56:32.586929+00:00",
+      "checked_at": "2026-12-07T15:35:25.171587+00:00",
       "status": "warning",
       "technical_status": "ok",
       "operation_mode": "licensed_feed_metadata_only",
@@ -29,11 +29,11 @@
       },
       "recent_items": 16,
       "unique_items": 16,
-      "material_items": 12,
-      "relevant_items": 12,
-      "excluded_items": 4,
-      "rejected": 4,
-      "deferred": 12,
+      "material_items": 13,
+      "relevant_items": 13,
+      "excluded_items": 3,
+      "rejected": 3,
+      "deferred": 13,
       "discovered": 16,
       "new": 0,
       "published": 0,
@@ -88,7 +88,7 @@
     "ema": {
       "name": "EMA (European Medicines Agency)",
       "discovery_scope": "global_intelligence",
-      "checked_at": "2026-12-06T19:56:35.841284+00:00",
+      "checked_at": "2026-12-07T15:35:28.851155+00:00",
       "status": "warning",
       "technical_status": "ok",
       "operation_mode": "licensed_feed_metadata_only",
@@ -99,16 +99,16 @@
       "recurrent_operation_proven": false,
       "cadence_validation_pending": true,
       "counts": {
-        "30": 15,
+        "30": 16,
         "90": 16
       },
-      "recent_items": 15,
+      "recent_items": 16,
       "unique_items": 16,
-      "material_items": 3,
-      "relevant_items": 3,
-      "excluded_items": 13,
-      "rejected": 13,
-      "deferred": 3,
+      "material_items": 4,
+      "relevant_items": 4,
+      "excluded_items": 12,
+      "rejected": 12,
+      "deferred": 4,
       "discovered": 16,
       "new": 0,
       "published": 0,
@@ -159,43 +159,35 @@
     "fda": {
       "name": "US FDA (press releases)",
       "discovery_scope": "global_intelligence",
-      "checked_at": null,
-      "status": "error",
-      "technical_status": "error",
+      "checked_at": "2026-12-07T15:35:31.023050+00:00",
+      "status": "warning",
+      "technical_status": "ok",
       "operation_mode": "licensed_feed_metadata_only",
       "coverage_status": "feed_window_only",
       "coverage_completeness": "feed_window_only_not_archive",
       "coverage_window_days": 90,
-      "outcome": "FEED_TECHNICAL_HOLD",
+      "outcome": "FEED_METADATA_CAPTURED",
       "recurrent_operation_proven": false,
       "cadence_validation_pending": true,
       "counts": {
-        "30": 0,
-        "90": 0
+        "30": 7,
+        "90": 20
       },
-      "recent_items": 0,
-      "unique_items": 0,
-      "material_items": 0,
-      "relevant_items": 0,
-      "excluded_items": 0,
-      "rejected": 0,
-      "deferred": 0,
-      "discovered": 0,
+      "recent_items": 7,
+      "unique_items": 20,
+      "material_items": 9,
+      "relevant_items": 9,
+      "excluded_items": 11,
+      "rejected": 11,
+      "deferred": 9,
+      "discovered": 20,
       "new": 0,
       "published": 0,
       "pages_checked": 1,
       "parser_routes": [
         "press_releases"
       ],
-      "technical_failures": [
-        {
-          "source": "fda",
-          "section": "press_releases",
-          "url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml",
-          "stage": "robots",
-          "error": "ValueError: robots_redirect_to_content_denied"
-        }
-      ],
+      "technical_failures": [],
       "rights": {
         "basis": "us_federal_government_work_17_usc_105",
         "license": "US federal government works are not subject to copyright (17 U.S.C. §105); third-party material on fda.gov excluded",
@@ -235,7 +227,7 @@
     "cdc": {
       "name": "US CDC (newsroom + MMWR)",
       "discovery_scope": "global_intelligence",
-      "checked_at": "2026-12-06T19:56:40.510808+00:00",
+      "checked_at": "2026-12-07T15:35:34.669994+00:00",
       "status": "warning",
       "technical_status": "ok",
       "operation_mode": "licensed_feed_metadata_only",
@@ -304,7 +296,7 @@
     "nih": {
       "name": "US NIH (news releases)",
       "discovery_scope": "global_intelligence",
-      "checked_at": "2026-12-06T19:56:42.751097+00:00",
+      "checked_at": "2026-12-07T15:35:37.067362+00:00",
       "status": "warning",
       "technical_status": "ok",
       "operation_mode": "licensed_feed_metadata_only",
@@ -370,7 +362,7 @@
     "ecdc": {
       "name": "ECDC",
       "discovery_scope": "global_intelligence",
-      "checked_at": "2026-12-06T19:56:46.195443+00:00",
+      "checked_at": "2026-12-07T15:35:40.596298+00:00",
       "status": "warning",
       "technical_status": "ok",
       "operation_mode": "licensed_feed_metadata_only",
@@ -441,7 +433,7 @@
     "ec_health": {
       "name": "European Commission (Public Health)",
       "discovery_scope": "global_intelligence",
-      "checked_at": "2026-12-06T19:56:48.515050+00:00",
+      "checked_at": "2026-12-07T15:35:43.007673+00:00",
       "status": "warning",
       "technical_status": "ok",
       "operation_mode": "licensed_feed_metadata_only",
@@ -517,12 +509,12 @@
       "url": "https://kffhealthnews.org/feed/",
       "status": "ok",
       "entries": 10,
-      "oldest_entry": "2026-11-30",
-      "newest_entry": "2026-12-05",
+      "oldest_entry": "2026-12-01",
+      "newest_entry": "2026-12-07",
       "capture": {
         "feed_url": "https://kffhealthnews.org/feed/",
-        "body_sha256": "4086b348be0e958a894d9a5051ba1f459494653921603b897bb45b908bad8284",
-        "fetched_at": "2026-12-06T19:56:31.560913+00:00",
+        "body_sha256": "b6229372c5cc95e882fd9814406007c1a800202bdbe31c21663a12a40da6a156",
+        "fetched_at": "2026-12-07T15:35:22.505908+00:00",
         "http_status": 200,
         "tls_verified": true
       }
@@ -533,12 +525,12 @@
       "url": "https://kffhealthnews.org/topics/health-industry/feed/",
       "status": "ok",
       "entries": 10,
-      "oldest_entry": "2026-11-20",
-      "newest_entry": "2026-12-04",
+      "oldest_entry": "2026-11-23",
+      "newest_entry": "2026-12-07",
       "capture": {
         "feed_url": "https://kffhealthnews.org/topics/health-industry/feed/",
-        "body_sha256": "90abab8eb9d42ae2f27ce8f7f3555aa431d377b6c5d7e4acc3ccfb42cb259d81",
-        "fetched_at": "2026-12-06T19:56:32.586929+00:00",
+        "body_sha256": "58983614bd69de49d6b530ed682134f2902387ebc96d773cec9004be46a33e19",
+        "fetched_at": "2026-12-07T15:35:25.171587+00:00",
         "http_status": 200,
         "tls_verified": true
       }
@@ -549,12 +541,12 @@
       "url": "https://www.ema.europa.eu/en/news.xml",
       "status": "ok",
       "entries": 8,
-      "oldest_entry": "2026-11-06",
-      "newest_entry": "2026-12-04",
+      "oldest_entry": "2026-11-13",
+      "newest_entry": "2026-12-07",
       "capture": {
         "feed_url": "https://www.ema.europa.eu/en/news.xml",
-        "body_sha256": "0d50eaecec2d249727adcdf9eea38a15a06a2963d3807afeeba1f35768a7d6c6",
-        "fetched_at": "2026-12-06T19:56:34.730871+00:00",
+        "body_sha256": "90566cfcd759df525ced2af0ff16de89de80563a8d887b67cf2d33f97394d4c5",
+        "fetched_at": "2026-12-07T15:35:27.803692+00:00",
         "http_status": 200,
         "tls_verified": true
       }
@@ -569,8 +561,8 @@
       "newest_entry": "2026-11-13",
       "capture": {
         "feed_url": "https://www.ema.europa.eu/en/new-human-medicine-new.xml",
-        "body_sha256": "02a2402f316afc3b5261c1b9cff2b251d9561da0ad4e506ea1124cb2bc9d390c",
-        "fetched_at": "2026-12-06T19:56:35.841284+00:00",
+        "body_sha256": "4ce5b5249207066f999fc9a0c4defffb56b70f58b085a5ebc34ddefe6e189ac7",
+        "fetched_at": "2026-12-07T15:35:28.851155+00:00",
         "http_status": 200,
         "tls_verified": true
       }
@@ -579,8 +571,17 @@
       "source": "fda",
       "section": "press_releases",
       "url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml",
-      "status": "error",
-      "entries": 0
+      "status": "ok",
+      "entries": 20,
+      "oldest_entry": "2026-09-30",
+      "newest_entry": "2026-12-03",
+      "capture": {
+        "feed_url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml",
+        "body_sha256": "786a7254ab282e82315f75c1ec3a9725c2fd462de60032c3f282583c579e3db3",
+        "fetched_at": "2026-12-07T15:35:31.023050+00:00",
+        "http_status": 200,
+        "tls_verified": true
+      }
     },
     "cdc/newsroom": {
       "source": "cdc",
@@ -593,7 +594,7 @@
       "capture": {
         "feed_url": "https://tools.cdc.gov/api/v2/resources/media/132608.rss",
         "body_sha256": "b883f5bf98b251e38f981cda89f15259f7f17852f343568d0951478cc7e88062",
-        "fetched_at": "2026-12-06T19:56:39.258663+00:00",
+        "fetched_at": "2026-12-07T15:35:33.364305+00:00",
         "http_status": 200,
         "tls_verified": true
       }
@@ -609,7 +610,7 @@
       "capture": {
         "feed_url": "https://tools.cdc.gov/api/v2/resources/media/342778.rss",
         "body_sha256": "34573a27b659dc713cd2e6bc544a4fdf28730796913b61f930fed0c800d0ecfe",
-        "fetched_at": "2026-12-06T19:56:40.510808+00:00",
+        "fetched_at": "2026-12-07T15:35:34.669994+00:00",
         "http_status": 200,
         "tls_verified": true
       }
@@ -625,7 +626,7 @@
       "capture": {
         "feed_url": "https://www.nih.gov/news-releases/feed.xml",
         "body_sha256": "c3472ac93b99b04918037407e595f6fa6403686a0f7a9af0fbffd86d852b9f76",
-        "fetched_at": "2026-12-06T19:56:42.751097+00:00",
+        "fetched_at": "2026-12-07T15:35:37.067362+00:00",
         "http_status": 200,
         "tls_verified": true
       }
@@ -641,7 +642,7 @@
       "capture": {
         "feed_url": "https://www.ecdc.europa.eu/en/taxonomy/term/1307/feed",
         "body_sha256": "58cbbf3f305a70d4eedff5554cafa1cc70fd7a5d266c2a1c4528598a72c82020",
-        "fetched_at": "2026-12-06T19:56:45.084495+00:00",
+        "fetched_at": "2026-12-07T15:35:39.481101+00:00",
         "http_status": 200,
         "tls_verified": true
       }
@@ -653,11 +654,11 @@
       "status": "ok",
       "entries": 10,
       "oldest_entry": "2026-11-30",
-      "newest_entry": "2026-12-04",
+      "newest_entry": "2026-12-07",
       "capture": {
         "feed_url": "https://www.ecdc.europa.eu/en/taxonomy/term/1244/feed",
-        "body_sha256": "6f6c26b603afb66a07d24599c270a0fff43e858673e6f7ac24aee140b647219a",
-        "fetched_at": "2026-12-06T19:56:46.195443+00:00",
+        "body_sha256": "7ad57f50a7289e00e1d1fe946839e369995a6d919a84f9508cfd4c8c04c8e0c1",
+        "fetched_at": "2026-12-07T15:35:40.596298+00:00",
         "http_status": 200,
         "tls_verified": true
       }
@@ -668,25 +669,18 @@
       "url": "https://health.ec.europa.eu/node/2/rss_en",
       "status": "ok",
       "entries": 30,
-      "oldest_entry": "2026-11-13",
-      "newest_entry": "2026-12-04",
+      "oldest_entry": "2026-11-16",
+      "newest_entry": "2026-12-07",
       "capture": {
         "feed_url": "https://health.ec.europa.eu/node/2/rss_en",
-        "body_sha256": "2db6e6a0eff506102d0b9a96d85711651113fd6b6ae8960a8923ddb6dc9ecfef",
-        "fetched_at": "2026-12-06T19:56:48.515050+00:00",
+        "body_sha256": "9cea7f4e9abafee9cf83f2053c5c8fc964e26933d31b855e25b9c8d7b5d1d523",
+        "fetched_at": "2026-12-07T15:35:43.007673+00:00",
         "http_status": 200,
         "tls_verified": true
       }
     }
   },
   "technical_failures": [
-    {
-      "source": "fda",
-      "section": "press_releases",
-      "url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml",
-      "stage": "robots",
-      "error": "ValueError: robots_redirect_to_content_denied"
-    },
     {
       "source": "cdc",
       "section": "newsroom",
@@ -38562,7 +38556,7 @@
         {
           "feed_url": "https://www.nih.gov/news-releases/feed.xml",
           "body_sha256": "c3472ac93b99b04918037407e595f6fa6403686a0f7a9af0fbffd86d852b9f76",
-          "fetched_at": "2026-12-06T19:56:42.751097+00:00",
+          "fetched_at": "2026-12-07T15:35:37.067362+00:00",
           "http_status": 200,
           "tls_verified": true
         }
@@ -38624,7 +38618,7 @@
         {
           "feed_url": "https://www.nih.gov/news-releases/feed.xml",
           "body_sha256": "c3472ac93b99b04918037407e595f6fa6403686a0f7a9af0fbffd86d852b9f76",
-          "fetched_at": "2026-12-06T19:56:42.751097+00:00",
+          "fetched_at": "2026-12-07T15:35:37.067362+00:00",
           "http_status": 200,
           "tls_verified": true
         }
@@ -38684,7 +38678,7 @@
         {
           "feed_url": "https://www.nih.gov/news-releases/feed.xml",
           "body_sha256": "c3472ac93b99b04918037407e595f6fa6403686a0f7a9af0fbffd86d852b9f76",
-          "fetched_at": "2026-12-06T19:56:42.751097+00:00",
+          "fetched_at": "2026-12-07T15:35:37.067362+00:00",
           "http_status": 200,
           "tls_verified": true
         }
@@ -38746,7 +38740,7 @@
         {
           "feed_url": "https://www.nih.gov/news-releases/feed.xml",
           "body_sha256": "c3472ac93b99b04918037407e595f6fa6403686a0f7a9af0fbffd86d852b9f76",
-          "fetched_at": "2026-12-06T19:56:42.751097+00:00",
+          "fetched_at": "2026-12-07T15:35:37.067362+00:00",
           "http_status": 200,
           "tls_verified": true
         }
@@ -38806,7 +38800,7 @@
         {
           "feed_url": "https://www.nih.gov/news-releases/feed.xml",
           "body_sha256": "c3472ac93b99b04918037407e595f6fa6403686a0f7a9af0fbffd86d852b9f76",
-          "fetched_at": "2026-12-06T19:56:42.751097+00:00",
+          "fetched_at": "2026-12-07T15:35:37.067362+00:00",
           "http_status": 200,
           "tls_verified": true
         }
@@ -38871,7 +38865,7 @@
         {
           "feed_url": "https://www.nih.gov/news-releases/feed.xml",
           "body_sha256": "c3472ac93b99b04918037407e595f6fa6403686a0f7a9af0fbffd86d852b9f76",
-          "fetched_at": "2026-12-06T19:56:42.751097+00:00",
+          "fetched_at": "2026-12-07T15:35:37.067362+00:00",
           "http_status": 200,
           "tls_verified": true
         }
@@ -38933,7 +38927,7 @@
         {
           "feed_url": "https://www.nih.gov/news-releases/feed.xml",
           "body_sha256": "c3472ac93b99b04918037407e595f6fa6403686a0f7a9af0fbffd86d852b9f76",
-          "fetched_at": "2026-12-06T19:56:42.751097+00:00",
+          "fetched_at": "2026-12-07T15:35:37.067362+00:00",
           "http_status": 200,
           "tls_verified": true
         }
@@ -38998,7 +38992,7 @@
         {
           "feed_url": "https://www.nih.gov/news-releases/feed.xml",
           "body_sha256": "c3472ac93b99b04918037407e595f6fa6403686a0f7a9af0fbffd86d852b9f76",
-          "fetched_at": "2026-12-06T19:56:42.751097+00:00",
+          "fetched_at": "2026-12-07T15:35:37.067362+00:00",
           "http_status": 200,
           "tls_verified": true
         }
@@ -39058,7 +39052,7 @@
         {
           "feed_url": "https://www.nih.gov/news-releases/feed.xml",
           "body_sha256": "c3472ac93b99b04918037407e595f6fa6403686a0f7a9af0fbffd86d852b9f76",
-          "fetched_at": "2026-12-06T19:56:42.751097+00:00",
+          "fetched_at": "2026-12-07T15:35:37.067362+00:00",
           "http_status": 200,
           "tls_verified": true
         }
@@ -39118,7 +39112,7 @@
         {
           "feed_url": "https://www.nih.gov/news-releases/feed.xml",
           "body_sha256": "c3472ac93b99b04918037407e595f6fa6403686a0f7a9af0fbffd86d852b9f76",
-          "fetched_at": "2026-12-06T19:56:42.751097+00:00",
+          "fetched_at": "2026-12-07T15:35:37.067362+00:00",
           "http_status": 200,
           "tls_verified": true
         }
@@ -39149,6 +39143,168 @@
       "status": "pending",
       "reason": "invalid_feed_publication_date",
       "item_id": "76511086a1a1d50a87bf"
+    },
+    {
+      "source": "kff_health_news",
+      "section": "health_industry",
+      "feed_url": "https://kffhealthnews.org/topics/health-industry/feed/",
+      "title": "50 Years of Healthcare Fights: A History Lesson",
+      "attribution": "KFF Health News",
+      "bylines": [
+        "Dan Weissmann"
+      ],
+      "categories": [
+        "Affordable Care Act",
+        "Courts",
+        "Health Industry",
+        "Healthcare Costs",
+        "Insurance",
+        "Multimedia",
+        "Obamacare Plans",
+        "Podcasts"
+      ],
+      "guid": "https://kffhealthnews.org/?p=2312166&post_type=podcast&preview_id=2312166",
+      "raw_publication_dates": [
+        "Mon, 07 Dec 2026 10:00:00 +0000"
+      ],
+      "publication_date_basis": "publisher_feed_declared_date",
+      "content_use": "metadata_and_link_only",
+      "body_stored": false,
+      "url": "https://kffhealthnews.org/podcast/50-years-healthcare-fights-history-lesson-romneycare-obamacare/",
+      "published_at": "2026-12-07",
+      "publication_date_error": null,
+      "sections": [
+        "health_industry"
+      ],
+      "index_evidence": [
+        {
+          "feed_url": "https://kffhealthnews.org/topics/health-industry/feed/",
+          "body_sha256": "58983614bd69de49d6b530ed682134f2902387ebc96d773cec9004be46a33e19",
+          "fetched_at": "2026-12-07T15:35:25.171587+00:00",
+          "http_status": 200,
+          "tls_verified": true
+        }
+      ],
+      "classification": {
+        "materiality": "candidate",
+        "relevant": true,
+        "segments": [
+          "payers",
+          "regulation"
+        ],
+        "priority": 81,
+        "category": "payers",
+        "reason": "segment_keyword_match",
+        "method": "deterministic_rules_v1",
+        "ai_gate": {
+          "invoked": false,
+          "reason": "paid_ai_calls_contract_0"
+        },
+        "chile_transfer": "hypothesis_only"
+      },
+      "global_interest": {
+        "relevant": true,
+        "category": "policy_or_system_reform",
+        "signals": [
+          "policy_or_system_reform",
+          "financing_and_payment"
+        ],
+        "reason": "global_interest_signal",
+        "method": "direccion_global_interest_v1",
+        "source": "kff_health_news"
+      },
+      "publication_ready": false,
+      "paid_tier_eligible": false,
+      "paid_tier_hold": "publisher_confirmation_required_before_paid_or_commercial_use",
+      "status": "pending",
+      "reason": "awaiting_editorial_corroboration_and_rights_review",
+      "item_id": "d2218acae2e1760ff28e"
+    },
+    {
+      "source": "kff_health_news",
+      "section": "all",
+      "feed_url": "https://kffhealthnews.org/feed/",
+      "title": "States Seek New Momentum for Businesses To Pay ‘Fair Share’ of Medicaid",
+      "attribution": "KFF Health News",
+      "bylines": [
+        "Christine Mai-Duc"
+      ],
+      "categories": [
+        "CMS",
+        "Health Industry",
+        "Healthcare Costs",
+        "Insurance",
+        "Legislation",
+        "Medi-Cal",
+        "Medicaid",
+        "Midwest Bureau",
+        "Mountain States Bureau",
+        "Trump Administration"
+      ],
+      "guid": "https://kffhealthnews.org/?p=2315797",
+      "raw_publication_dates": [
+        "Mon, 07 Dec 2026 10:00:00 +0000"
+      ],
+      "publication_date_basis": "publisher_feed_declared_date",
+      "content_use": "metadata_and_link_only",
+      "body_stored": false,
+      "url": "https://kffhealthnews.org/medicaid/medicaid-employers-pay-fair-share-low-wage-workers-becerra-california-new-jersey/",
+      "published_at": "2026-12-07",
+      "publication_date_error": null,
+      "sections": [
+        "all",
+        "health_industry"
+      ],
+      "index_evidence": [
+        {
+          "feed_url": "https://kffhealthnews.org/feed/",
+          "body_sha256": "b6229372c5cc95e882fd9814406007c1a800202bdbe31c21663a12a40da6a156",
+          "fetched_at": "2026-12-07T15:35:22.505908+00:00",
+          "http_status": 200,
+          "tls_verified": true
+        },
+        {
+          "feed_url": "https://kffhealthnews.org/topics/health-industry/feed/",
+          "body_sha256": "58983614bd69de49d6b530ed682134f2902387ebc96d773cec9004be46a33e19",
+          "fetched_at": "2026-12-07T15:35:25.171587+00:00",
+          "http_status": 200,
+          "tls_verified": true
+        }
+      ],
+      "classification": {
+        "materiality": "candidate",
+        "relevant": true,
+        "segments": [
+          "payers",
+          "regulation"
+        ],
+        "priority": 81,
+        "category": "payers",
+        "reason": "segment_keyword_match",
+        "method": "deterministic_rules_v1",
+        "ai_gate": {
+          "invoked": false,
+          "reason": "paid_ai_calls_contract_0"
+        },
+        "chile_transfer": "hypothesis_only"
+      },
+      "global_interest": {
+        "relevant": true,
+        "category": "policy_or_system_reform",
+        "signals": [
+          "policy_or_system_reform",
+          "financing_and_payment"
+        ],
+        "reason": "global_interest_signal",
+        "method": "direccion_global_interest_v1",
+        "source": "kff_health_news"
+      },
+      "publication_ready": false,
+      "paid_tier_eligible": false,
+      "paid_tier_hold": "publisher_confirmation_required_before_paid_or_commercial_use",
+      "status": "pending",
+      "reason": "awaiting_editorial_corroboration_and_rights_review",
+      "item_id": "f9478e9d5343d6fd0db0"
     },
     {
       "source": "kff_health_news",
@@ -39184,8 +39340,8 @@
       "index_evidence": [
         {
           "feed_url": "https://kffhealthnews.org/feed/",
-          "body_sha256": "4086b348be0e958a894d9a5051ba1f459494653921603b897bb45b908bad8284",
-          "fetched_at": "2026-12-06T19:56:31.560913+00:00",
+          "body_sha256": "b6229372c5cc95e882fd9814406007c1a800202bdbe31c21663a12a40da6a156",
+          "fetched_at": "2026-12-07T15:35:22.505908+00:00",
           "http_status": 200,
           "tls_verified": true
         }
@@ -39266,15 +39422,15 @@
       "index_evidence": [
         {
           "feed_url": "https://kffhealthnews.org/feed/",
-          "body_sha256": "4086b348be0e958a894d9a5051ba1f459494653921603b897bb45b908bad8284",
-          "fetched_at": "2026-12-06T19:56:31.560913+00:00",
+          "body_sha256": "b6229372c5cc95e882fd9814406007c1a800202bdbe31c21663a12a40da6a156",
+          "fetched_at": "2026-12-07T15:35:22.505908+00:00",
           "http_status": 200,
           "tls_verified": true
         },
         {
           "feed_url": "https://kffhealthnews.org/topics/health-industry/feed/",
-          "body_sha256": "90abab8eb9d42ae2f27ce8f7f3555aa431d377b6c5d7e4acc3ccfb42cb259d81",
-          "fetched_at": "2026-12-06T19:56:32.586929+00:00",
+          "body_sha256": "58983614bd69de49d6b530ed682134f2902387ebc96d773cec9004be46a33e19",
+          "fetched_at": "2026-12-07T15:35:25.171587+00:00",
           "http_status": 200,
           "tls_verified": true
         }
@@ -39349,8 +39505,8 @@
       "index_evidence": [
         {
           "feed_url": "https://kffhealthnews.org/feed/",
-          "body_sha256": "4086b348be0e958a894d9a5051ba1f459494653921603b897bb45b908bad8284",
-          "fetched_at": "2026-12-06T19:56:31.560913+00:00",
+          "body_sha256": "b6229372c5cc95e882fd9814406007c1a800202bdbe31c21663a12a40da6a156",
+          "fetched_at": "2026-12-07T15:35:22.505908+00:00",
           "http_status": 200,
           "tls_verified": true
         }
@@ -39416,8 +39572,8 @@
       "index_evidence": [
         {
           "feed_url": "https://kffhealthnews.org/feed/",
-          "body_sha256": "4086b348be0e958a894d9a5051ba1f459494653921603b897bb45b908bad8284",
-          "fetched_at": "2026-12-06T19:56:31.560913+00:00",
+          "body_sha256": "b6229372c5cc95e882fd9814406007c1a800202bdbe31c21663a12a40da6a156",
+          "fetched_at": "2026-12-07T15:35:22.505908+00:00",
           "http_status": 200,
           "tls_verified": true
         }
@@ -39479,8 +39635,8 @@
       "index_evidence": [
         {
           "feed_url": "https://kffhealthnews.org/feed/",
-          "body_sha256": "4086b348be0e958a894d9a5051ba1f459494653921603b897bb45b908bad8284",
-          "fetched_at": "2026-12-06T19:56:31.560913+00:00",
+          "body_sha256": "b6229372c5cc95e882fd9814406007c1a800202bdbe31c21663a12a40da6a156",
+          "fetched_at": "2026-12-07T15:35:22.505908+00:00",
           "http_status": 200,
           "tls_verified": true
         }
@@ -39552,15 +39708,15 @@
       "index_evidence": [
         {
           "feed_url": "https://kffhealthnews.org/feed/",
-          "body_sha256": "4086b348be0e958a894d9a5051ba1f459494653921603b897bb45b908bad8284",
-          "fetched_at": "2026-12-06T19:56:31.560913+00:00",
+          "body_sha256": "b6229372c5cc95e882fd9814406007c1a800202bdbe31c21663a12a40da6a156",
+          "fetched_at": "2026-12-07T15:35:22.505908+00:00",
           "http_status": 200,
           "tls_verified": true
         },
         {
           "feed_url": "https://kffhealthnews.org/topics/health-industry/feed/",
-          "body_sha256": "90abab8eb9d42ae2f27ce8f7f3555aa431d377b6c5d7e4acc3ccfb42cb259d81",
-          "fetched_at": "2026-12-06T19:56:32.586929+00:00",
+          "body_sha256": "58983614bd69de49d6b530ed682134f2902387ebc96d773cec9004be46a33e19",
+          "fetched_at": "2026-12-07T15:35:25.171587+00:00",
           "http_status": 200,
           "tls_verified": true
         }
@@ -39631,15 +39787,15 @@
       "index_evidence": [
         {
           "feed_url": "https://kffhealthnews.org/feed/",
-          "body_sha256": "4086b348be0e958a894d9a5051ba1f459494653921603b897bb45b908bad8284",
-          "fetched_at": "2026-12-06T19:56:31.560913+00:00",
+          "body_sha256": "b6229372c5cc95e882fd9814406007c1a800202bdbe31c21663a12a40da6a156",
+          "fetched_at": "2026-12-07T15:35:22.505908+00:00",
           "http_status": 200,
           "tls_verified": true
         },
         {
           "feed_url": "https://kffhealthnews.org/topics/health-industry/feed/",
-          "body_sha256": "90abab8eb9d42ae2f27ce8f7f3555aa431d377b6c5d7e4acc3ccfb42cb259d81",
-          "fetched_at": "2026-12-06T19:56:32.586929+00:00",
+          "body_sha256": "58983614bd69de49d6b530ed682134f2902387ebc96d773cec9004be46a33e19",
+          "fetched_at": "2026-12-07T15:35:25.171587+00:00",
           "http_status": 200,
           "tls_verified": true
         }
@@ -39714,8 +39870,8 @@
       "index_evidence": [
         {
           "feed_url": "https://kffhealthnews.org/feed/",
-          "body_sha256": "4086b348be0e958a894d9a5051ba1f459494653921603b897bb45b908bad8284",
-          "fetched_at": "2026-12-06T19:56:31.560913+00:00",
+          "body_sha256": "b6229372c5cc95e882fd9814406007c1a800202bdbe31c21663a12a40da6a156",
+          "fetched_at": "2026-12-07T15:35:22.505908+00:00",
           "http_status": 200,
           "tls_verified": true
         }
@@ -39796,8 +39952,8 @@
       "index_evidence": [
         {
           "feed_url": "https://kffhealthnews.org/feed/",
-          "body_sha256": "4086b348be0e958a894d9a5051ba1f459494653921603b897bb45b908bad8284",
-          "fetched_at": "2026-12-06T19:56:31.560913+00:00",
+          "body_sha256": "b6229372c5cc95e882fd9814406007c1a800202bdbe31c21663a12a40da6a156",
+          "fetched_at": "2026-12-07T15:35:22.505908+00:00",
           "http_status": 200,
           "tls_verified": true
         }
@@ -39842,8 +39998,8 @@
     },
     {
       "source": "kff_health_news",
-      "section": "all",
-      "feed_url": "https://kffhealthnews.org/feed/",
+      "section": "health_industry",
+      "feed_url": "https://kffhealthnews.org/topics/health-industry/feed/",
       "title": "Doctors Struggle To Save Babies After Parents Refuse Vitamin K",
       "attribution": "KFF Health News",
       "bylines": [
@@ -39870,21 +40026,13 @@
       "published_at": "2026-11-30",
       "publication_date_error": null,
       "sections": [
-        "all",
         "health_industry"
       ],
       "index_evidence": [
         {
-          "feed_url": "https://kffhealthnews.org/feed/",
-          "body_sha256": "4086b348be0e958a894d9a5051ba1f459494653921603b897bb45b908bad8284",
-          "fetched_at": "2026-12-06T19:56:31.560913+00:00",
-          "http_status": 200,
-          "tls_verified": true
-        },
-        {
           "feed_url": "https://kffhealthnews.org/topics/health-industry/feed/",
-          "body_sha256": "90abab8eb9d42ae2f27ce8f7f3555aa431d377b6c5d7e4acc3ccfb42cb259d81",
-          "fetched_at": "2026-12-06T19:56:32.586929+00:00",
+          "body_sha256": "58983614bd69de49d6b530ed682134f2902387ebc96d773cec9004be46a33e19",
+          "fetched_at": "2026-12-07T15:35:25.171587+00:00",
           "http_status": 200,
           "tls_verified": true
         }
@@ -39951,8 +40099,8 @@
       "index_evidence": [
         {
           "feed_url": "https://kffhealthnews.org/topics/health-industry/feed/",
-          "body_sha256": "90abab8eb9d42ae2f27ce8f7f3555aa431d377b6c5d7e4acc3ccfb42cb259d81",
-          "fetched_at": "2026-12-06T19:56:32.586929+00:00",
+          "body_sha256": "58983614bd69de49d6b530ed682134f2902387ebc96d773cec9004be46a33e19",
+          "fetched_at": "2026-12-07T15:35:25.171587+00:00",
           "http_status": 200,
           "tls_verified": true
         }
@@ -40028,8 +40176,8 @@
       "index_evidence": [
         {
           "feed_url": "https://kffhealthnews.org/topics/health-industry/feed/",
-          "body_sha256": "90abab8eb9d42ae2f27ce8f7f3555aa431d377b6c5d7e4acc3ccfb42cb259d81",
-          "fetched_at": "2026-12-06T19:56:32.586929+00:00",
+          "body_sha256": "58983614bd69de49d6b530ed682134f2902387ebc96d773cec9004be46a33e19",
+          "fetched_at": "2026-12-07T15:35:25.171587+00:00",
           "http_status": 200,
           "tls_verified": true
         }
@@ -40107,8 +40255,8 @@
       "index_evidence": [
         {
           "feed_url": "https://kffhealthnews.org/topics/health-industry/feed/",
-          "body_sha256": "90abab8eb9d42ae2f27ce8f7f3555aa431d377b6c5d7e4acc3ccfb42cb259d81",
-          "fetched_at": "2026-12-06T19:56:32.586929+00:00",
+          "body_sha256": "58983614bd69de49d6b530ed682134f2902387ebc96d773cec9004be46a33e19",
+          "fetched_at": "2026-12-07T15:35:25.171587+00:00",
           "http_status": 200,
           "tls_verified": true
         }
@@ -40186,8 +40334,8 @@
       "index_evidence": [
         {
           "feed_url": "https://kffhealthnews.org/topics/health-industry/feed/",
-          "body_sha256": "90abab8eb9d42ae2f27ce8f7f3555aa431d377b6c5d7e4acc3ccfb42cb259d81",
-          "fetched_at": "2026-12-06T19:56:32.586929+00:00",
+          "body_sha256": "58983614bd69de49d6b530ed682134f2902387ebc96d773cec9004be46a33e19",
+          "fetched_at": "2026-12-07T15:35:25.171587+00:00",
           "http_status": 200,
           "tls_verified": true
         }
@@ -40229,46 +40377,36 @@
       "item_id": "6e5ba08933099722c4af"
     },
     {
-      "source": "kff_health_news",
-      "section": "health_industry",
-      "feed_url": "https://kffhealthnews.org/topics/health-industry/feed/",
-      "title": "Democrats Demand Answers From Oz After Delay in $50B Rural Health Awards",
-      "attribution": "KFF Health News",
+      "source": "fda",
+      "section": "press_releases",
+      "feed_url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml",
+      "title": "FDA Approval Delivers a New Treatment Option for Adults with Rare Brain Cancer",
+      "attribution": "U.S. Food and Drug Administration (FDA)",
       "bylines": [
-        "Sarah Jane Tribble"
+        "FDA"
       ],
-      "categories": [
-        "CMS",
-        "Graphics",
-        "HHS",
-        "Health Industry",
-        "Hospitals",
-        "Midwest Bureau",
-        "Mountain States Bureau",
-        "Multimedia",
-        "Rural Health",
-        "Southern Bureau",
-        "Trump Administration",
-        "U.S. Congress"
-      ],
-      "guid": "https://kffhealthnews.org/?p=2312112",
+      "categories": [],
+      "guid": "http://www.fda.gov/news-events/press-announcements/fda-approval-delivers-new-treatment-option-adults-rare-brain-cancer",
       "raw_publication_dates": [
-        "Fri, 20 Nov 2026 21:50:27 +0000"
+        "Thu, 03 Dec 2026 11:11:03 EST"
       ],
       "publication_date_basis": "publisher_feed_declared_date",
       "content_use": "metadata_and_link_only",
       "body_stored": false,
-      "url": "https://kffhealthnews.org/rural-health/rural-health-transformation-fund-delays-democrats-demand-answers-mehmet-oz/",
-      "published_at": "2026-11-20",
+      "url": "https://www.fda.gov/news-events/press-announcements/fda-approval-delivers-new-treatment-option-adults-rare-brain-cancer",
+      "published_at": "2026-12-03",
       "publication_date_error": null,
+      "description": "FDA today granted accelerated approval to Velexbru (tirabrutinib) for adults with primary central nervous system lymphoma, making it the first FDA-approved treatment specifically indicated for this rare cancer.",
+      "description_truncated": false,
+      "description_basis": "publisher_feed_summary_verbatim",
       "sections": [
-        "health_industry"
+        "press_releases"
       ],
       "index_evidence": [
         {
-          "feed_url": "https://kffhealthnews.org/topics/health-industry/feed/",
-          "body_sha256": "90abab8eb9d42ae2f27ce8f7f3555aa431d377b6c5d7e4acc3ccfb42cb259d81",
-          "fetched_at": "2026-12-06T19:56:32.586929+00:00",
+          "feed_url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml",
+          "body_sha256": "786a7254ab282e82315f75c1ec3a9725c2fd462de60032c3f282583c579e3db3",
+          "fetched_at": "2026-12-07T15:35:31.023050+00:00",
           "http_status": 200,
           "tls_verified": true
         }
@@ -40278,9 +40416,664 @@
         "relevant": false,
         "segments": [],
         "priority": 0,
-        "category": "institutional_routine",
-        "reason": "irrelevant_for_chilean_health_executives:institutional_routine",
+        "category": "single_product_approval",
+        "reason": "not_global_interest:single_product_approval",
+        "method": "direccion_global_interest_v1",
+        "ai_gate": {
+          "invoked": false,
+          "reason": "paid_ai_calls_contract_0"
+        }
+      },
+      "global_interest": {
+        "relevant": false,
+        "category": "single_product_approval",
+        "signals": [],
+        "reason": "not_global_interest:single_product_approval",
+        "method": "direccion_global_interest_v1",
+        "source": "fda"
+      },
+      "publication_ready": false,
+      "paid_tier_eligible": true,
+      "status": "rejected",
+      "reason": "not_global_interest:single_product_approval",
+      "item_id": "cffc07530408c7f64313"
+    },
+    {
+      "source": "fda",
+      "section": "press_releases",
+      "feed_url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml",
+      "title": "FDA Approves First Treatment for Limb-Girdle Muscular Dystrophy Type 2I/R9",
+      "attribution": "U.S. Food and Drug Administration (FDA)",
+      "bylines": [
+        "FDA"
+      ],
+      "categories": [],
+      "guid": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-limb-girdle-muscular-dystrophy-type-2ir9",
+      "raw_publication_dates": [
+        "Mon, 23 Nov 2026 13:25:08 EST"
+      ],
+      "publication_date_basis": "publisher_feed_declared_date",
+      "content_use": "metadata_and_link_only",
+      "body_stored": false,
+      "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-limb-girdle-muscular-dystrophy-type-2ir9",
+      "published_at": "2026-11-23",
+      "publication_date_error": null,
+      "description": "The U.S. Food and Drug Administration today approved the first medicine for treating limb-girdle muscular dystrophy type 2I/R9 (LGMD2I/R9), a rare inherited muscle disease, for adults and pediatric patients weighing at least 30 kg.",
+      "description_truncated": false,
+      "description_basis": "publisher_feed_summary_verbatim",
+      "sections": [
+        "press_releases"
+      ],
+      "index_evidence": [
+        {
+          "feed_url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml",
+          "body_sha256": "786a7254ab282e82315f75c1ec3a9725c2fd462de60032c3f282583c579e3db3",
+          "fetched_at": "2026-12-07T15:35:31.023050+00:00",
+          "http_status": 200,
+          "tls_verified": true
+        }
+      ],
+      "classification": {
+        "materiality": "candidate",
+        "relevant": true,
+        "segments": [
+          "regulation"
+        ],
+        "priority": 73,
+        "category": "regulation",
+        "reason": "segment_keyword_match",
         "method": "deterministic_rules_v1",
+        "ai_gate": {
+          "invoked": false,
+          "reason": "paid_ai_calls_contract_0"
+        },
+        "chile_transfer": "hypothesis_only"
+      },
+      "global_interest": {
+        "relevant": true,
+        "category": "new_technology",
+        "signals": [
+          "new_technology"
+        ],
+        "reason": "global_interest_signal",
+        "method": "direccion_global_interest_v1",
+        "source": "fda"
+      },
+      "publication_ready": false,
+      "paid_tier_eligible": true,
+      "status": "pending",
+      "reason": "awaiting_editorial_corroboration_and_rights_review",
+      "item_id": "90bafe5ac66c1c4c62bc"
+    },
+    {
+      "source": "fda",
+      "section": "press_releases",
+      "feed_url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml",
+      "title": "FDA Approves First New Hormone Therapy for Early-Stage Breast Cancer in More Than 20 Years",
+      "attribution": "U.S. Food and Drug Administration (FDA)",
+      "bylines": [
+        "FDA"
+      ],
+      "categories": [],
+      "guid": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-new-hormone-therapy-early-stage-breast-cancer-more-20-years",
+      "raw_publication_dates": [
+        "Mon, 23 Nov 2026 10:55:37 EST"
+      ],
+      "publication_date_basis": "publisher_feed_declared_date",
+      "content_use": "metadata_and_link_only",
+      "body_stored": false,
+      "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-new-hormone-therapy-early-stage-breast-cancer-more-20-years",
+      "published_at": "2026-11-23",
+      "publication_date_error": null,
+      "description": "The FDA today approved Wilserdly (giredestrant), used alone after surgery in adults with estrogen receptor–positive, HER2-negative breast cancer — the most common subtype of the disease.",
+      "description_truncated": false,
+      "description_basis": "publisher_feed_summary_verbatim",
+      "sections": [
+        "press_releases"
+      ],
+      "index_evidence": [
+        {
+          "feed_url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml",
+          "body_sha256": "786a7254ab282e82315f75c1ec3a9725c2fd462de60032c3f282583c579e3db3",
+          "fetched_at": "2026-12-07T15:35:31.023050+00:00",
+          "http_status": 200,
+          "tls_verified": true
+        }
+      ],
+      "classification": {
+        "materiality": "candidate",
+        "relevant": true,
+        "segments": [
+          "pharma",
+          "regulation"
+        ],
+        "priority": 81,
+        "category": "pharma",
+        "reason": "segment_keyword_match",
+        "method": "deterministic_rules_v1",
+        "ai_gate": {
+          "invoked": false,
+          "reason": "paid_ai_calls_contract_0"
+        },
+        "chile_transfer": "hypothesis_only"
+      },
+      "global_interest": {
+        "relevant": true,
+        "category": "new_technology",
+        "signals": [
+          "new_technology"
+        ],
+        "reason": "global_interest_signal",
+        "method": "direccion_global_interest_v1",
+        "source": "fda"
+      },
+      "publication_ready": false,
+      "paid_tier_eligible": true,
+      "status": "pending",
+      "reason": "awaiting_editorial_corroboration_and_rights_review",
+      "item_id": "7124b9d43bebc4d7c2ac"
+    },
+    {
+      "source": "fda",
+      "section": "press_releases",
+      "feed_url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml",
+      "title": "FDA Approves First Drug to Treat Neurological Symptoms of Type 3 Gaucher Disease",
+      "attribution": "U.S. Food and Drug Administration (FDA)",
+      "bylines": [
+        "FDA"
+      ],
+      "categories": [],
+      "guid": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-drug-treat-neurological-symptoms-type-3-gaucher-disease",
+      "raw_publication_dates": [
+        "Wed, 18 Nov 2026 14:13:26 EST"
+      ],
+      "publication_date_basis": "publisher_feed_declared_date",
+      "content_use": "metadata_and_link_only",
+      "body_stored": false,
+      "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-drug-treat-neurological-symptoms-type-3-gaucher-disease",
+      "published_at": "2026-11-18",
+      "publication_date_error": null,
+      "description": "FDA today approved Infilbray (venglustat) tablets, the first treatment for the neurological symptoms of Type 3 Gaucher disease (GD3) in adults and pediatric patients weighing at least 15 kg (approximately 33 pounds).",
+      "description_truncated": false,
+      "description_basis": "publisher_feed_summary_verbatim",
+      "sections": [
+        "press_releases"
+      ],
+      "index_evidence": [
+        {
+          "feed_url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml",
+          "body_sha256": "786a7254ab282e82315f75c1ec3a9725c2fd462de60032c3f282583c579e3db3",
+          "fetched_at": "2026-12-07T15:35:31.023050+00:00",
+          "http_status": 200,
+          "tls_verified": true
+        }
+      ],
+      "classification": {
+        "materiality": "candidate",
+        "relevant": true,
+        "segments": [
+          "pharma",
+          "regulation"
+        ],
+        "priority": 81,
+        "category": "pharma",
+        "reason": "segment_keyword_match",
+        "method": "deterministic_rules_v1",
+        "ai_gate": {
+          "invoked": false,
+          "reason": "paid_ai_calls_contract_0"
+        },
+        "chile_transfer": "hypothesis_only"
+      },
+      "global_interest": {
+        "relevant": true,
+        "category": "new_technology",
+        "signals": [
+          "new_technology"
+        ],
+        "reason": "global_interest_signal",
+        "method": "direccion_global_interest_v1",
+        "source": "fda"
+      },
+      "publication_ready": false,
+      "paid_tier_eligible": true,
+      "status": "pending",
+      "reason": "awaiting_editorial_corroboration_and_rights_review",
+      "item_id": "7eec4348157bd9a16eff"
+    },
+    {
+      "source": "fda",
+      "section": "press_releases",
+      "feed_url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml",
+      "title": "FDA Launches the Global Reliance Disclosure Program to Expand Patient Access to Medicines Worldwide",
+      "attribution": "U.S. Food and Drug Administration (FDA)",
+      "bylines": [
+        "FDA"
+      ],
+      "categories": [],
+      "guid": "http://www.fda.gov/news-events/press-announcements/fda-launches-global-reliance-disclosure-program-expand-patient-access-medicines-worldwide",
+      "raw_publication_dates": [
+        "Tue, 17 Nov 2026 15:32:16 EST"
+      ],
+      "publication_date_basis": "publisher_feed_declared_date",
+      "content_use": "metadata_and_link_only",
+      "body_stored": false,
+      "url": "https://www.fda.gov/news-events/press-announcements/fda-launches-global-reliance-disclosure-program-expand-patient-access-medicines-worldwide",
+      "published_at": "2026-11-17",
+      "publication_date_error": null,
+      "description": "FDA today announced the Global Reliance Disclosure Program (GRDP), a landmark initiative that will fundamentally transform how the FDA's regulatory drug and biologic approval decisions are leveraged by health authorities around the world.",
+      "description_truncated": false,
+      "description_basis": "publisher_feed_summary_verbatim",
+      "sections": [
+        "press_releases"
+      ],
+      "index_evidence": [
+        {
+          "feed_url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml",
+          "body_sha256": "786a7254ab282e82315f75c1ec3a9725c2fd462de60032c3f282583c579e3db3",
+          "fetched_at": "2026-12-07T15:35:31.023050+00:00",
+          "http_status": 200,
+          "tls_verified": true
+        }
+      ],
+      "classification": {
+        "materiality": "candidate",
+        "relevant": true,
+        "segments": [
+          "pharma",
+          "regulation"
+        ],
+        "priority": 81,
+        "category": "pharma",
+        "reason": "segment_keyword_match",
+        "method": "deterministic_rules_v1",
+        "ai_gate": {
+          "invoked": false,
+          "reason": "paid_ai_calls_contract_0"
+        },
+        "chile_transfer": "hypothesis_only"
+      },
+      "global_interest": {
+        "relevant": true,
+        "category": "international_study_or_trend",
+        "signals": [
+          "international_study_or_trend"
+        ],
+        "reason": "global_interest_signal",
+        "method": "direccion_global_interest_v1",
+        "source": "fda"
+      },
+      "publication_ready": false,
+      "paid_tier_eligible": true,
+      "status": "pending",
+      "reason": "awaiting_editorial_corroboration_and_rights_review",
+      "item_id": "f0eddf418fa3c40f23e3"
+    },
+    {
+      "source": "fda",
+      "section": "press_releases",
+      "feed_url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml",
+      "title": "FDA Approves First Drug Shown to Help Patients with Infantile-Onset Niemann-Pick Disease Type C Live Longer",
+      "attribution": "U.S. Food and Drug Administration (FDA)",
+      "bylines": [
+        "FDA"
+      ],
+      "categories": [],
+      "guid": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-drug-shown-help-patients-infantile-onset-niemann-pick-disease-type-c-live-longer",
+      "raw_publication_dates": [
+        "Tue, 17 Nov 2026 14:15:22 EST"
+      ],
+      "publication_date_basis": "publisher_feed_declared_date",
+      "content_use": "metadata_and_link_only",
+      "body_stored": false,
+      "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-drug-shown-help-patients-infantile-onset-niemann-pick-disease-type-c-live-longer",
+      "published_at": "2026-11-17",
+      "publication_date_error": null,
+      "description": "FDA approved Lembaz (adrabetadex) injection, the first treatment shown to help people with a severe form of Niemann-Pick disease type C (NPC) live longer.",
+      "description_truncated": false,
+      "description_basis": "publisher_feed_summary_verbatim",
+      "sections": [
+        "press_releases"
+      ],
+      "index_evidence": [
+        {
+          "feed_url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml",
+          "body_sha256": "786a7254ab282e82315f75c1ec3a9725c2fd462de60032c3f282583c579e3db3",
+          "fetched_at": "2026-12-07T15:35:31.023050+00:00",
+          "http_status": 200,
+          "tls_verified": true
+        }
+      ],
+      "classification": {
+        "materiality": "candidate",
+        "relevant": true,
+        "segments": [
+          "pharma",
+          "regulation"
+        ],
+        "priority": 81,
+        "category": "pharma",
+        "reason": "segment_keyword_match",
+        "method": "deterministic_rules_v1",
+        "ai_gate": {
+          "invoked": false,
+          "reason": "paid_ai_calls_contract_0"
+        },
+        "chile_transfer": "hypothesis_only"
+      },
+      "global_interest": {
+        "relevant": true,
+        "category": "new_technology",
+        "signals": [
+          "new_technology"
+        ],
+        "reason": "global_interest_signal",
+        "method": "direccion_global_interest_v1",
+        "source": "fda"
+      },
+      "publication_ready": false,
+      "paid_tier_eligible": true,
+      "status": "pending",
+      "reason": "awaiting_editorial_corroboration_and_rights_review",
+      "item_id": "aecb95a9c5d8c2746b1d"
+    },
+    {
+      "source": "fda",
+      "section": "press_releases",
+      "feed_url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml",
+      "title": "FDA Approves First Factor Xla Inhibitor to Help Prevent Stroke in Certain Adults at High Risk",
+      "attribution": "U.S. Food and Drug Administration (FDA)",
+      "bylines": [
+        "FDA"
+      ],
+      "categories": [],
+      "guid": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-factor-xla-inhibitor-help-prevent-stroke-certain-adults-high-risk",
+      "raw_publication_dates": [
+        "Mon, 09 Nov 2026 17:15:46 EST"
+      ],
+      "publication_date_basis": "publisher_feed_declared_date",
+      "content_use": "metadata_and_link_only",
+      "body_stored": false,
+      "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-factor-xla-inhibitor-help-prevent-stroke-certain-adults-high-risk",
+      "published_at": "2026-11-09",
+      "publication_date_error": null,
+      "description": "FDA today approved Sunharbo (asundexian) 50 mg tablets, the first factor XIa (FXIa) inhibitor for use in combination with antiplatelet therapy to reduce the risk of stroke in adults following a recent mild-to-moderate non-cardioembolic ischemic stroke or a high-risk transient ischemic attack.",
+      "description_truncated": false,
+      "description_basis": "publisher_feed_summary_verbatim",
+      "sections": [
+        "press_releases"
+      ],
+      "index_evidence": [
+        {
+          "feed_url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml",
+          "body_sha256": "786a7254ab282e82315f75c1ec3a9725c2fd462de60032c3f282583c579e3db3",
+          "fetched_at": "2026-12-07T15:35:31.023050+00:00",
+          "http_status": 200,
+          "tls_verified": true
+        }
+      ],
+      "classification": {
+        "materiality": "excluded",
+        "relevant": false,
+        "segments": [],
+        "priority": 0,
+        "category": "single_product_approval",
+        "reason": "not_global_interest:single_product_approval",
+        "method": "direccion_global_interest_v1",
+        "ai_gate": {
+          "invoked": false,
+          "reason": "paid_ai_calls_contract_0"
+        }
+      },
+      "global_interest": {
+        "relevant": false,
+        "category": "single_product_approval",
+        "signals": [],
+        "reason": "not_global_interest:single_product_approval",
+        "method": "direccion_global_interest_v1",
+        "source": "fda"
+      },
+      "publication_ready": false,
+      "paid_tier_eligible": true,
+      "status": "rejected",
+      "reason": "not_global_interest:single_product_approval",
+      "item_id": "c54b5fe51e5537d9baad"
+    },
+    {
+      "source": "fda",
+      "section": "press_releases",
+      "feed_url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml",
+      "title": "FDA Grants Accelerated Approval to a New Treatment for Head and Neck Squamous Cell Carcinoma",
+      "attribution": "U.S. Food and Drug Administration (FDA)",
+      "bylines": [
+        "FDA"
+      ],
+      "categories": [],
+      "guid": "http://www.fda.gov/news-events/press-announcements/fda-grants-accelerated-approval-new-treatment-head-and-neck-squamous-cell-carcinoma",
+      "raw_publication_dates": [
+        "Thu, 05 Nov 2026 17:30:38 EST"
+      ],
+      "publication_date_basis": "publisher_feed_declared_date",
+      "content_use": "metadata_and_link_only",
+      "body_stored": false,
+      "url": "https://www.fda.gov/news-events/press-announcements/fda-grants-accelerated-approval-new-treatment-head-and-neck-squamous-cell-carcinoma",
+      "published_at": "2026-11-05",
+      "publication_date_error": null,
+      "description": "The U.S. Food and Drug Administration today granted accelerated approval to Rybrevant Faspro (amivantamab and hyaluronidase-lpuj) for the treatment of adults with recurrent or metastatic head and neck squamous cell carcinoma (HNSCC) whose disease has progressed on or after platinum-based chemotherap",
+      "description_truncated": false,
+      "description_basis": "publisher_feed_summary_verbatim",
+      "sections": [
+        "press_releases"
+      ],
+      "index_evidence": [
+        {
+          "feed_url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml",
+          "body_sha256": "786a7254ab282e82315f75c1ec3a9725c2fd462de60032c3f282583c579e3db3",
+          "fetched_at": "2026-12-07T15:35:31.023050+00:00",
+          "http_status": 200,
+          "tls_verified": true
+        }
+      ],
+      "classification": {
+        "materiality": "excluded",
+        "relevant": false,
+        "segments": [],
+        "priority": 0,
+        "category": "single_product_approval",
+        "reason": "not_global_interest:single_product_approval",
+        "method": "direccion_global_interest_v1",
+        "ai_gate": {
+          "invoked": false,
+          "reason": "paid_ai_calls_contract_0"
+        }
+      },
+      "global_interest": {
+        "relevant": false,
+        "category": "single_product_approval",
+        "signals": [],
+        "reason": "not_global_interest:single_product_approval",
+        "method": "direccion_global_interest_v1",
+        "source": "fda"
+      },
+      "publication_ready": false,
+      "paid_tier_eligible": true,
+      "status": "rejected",
+      "reason": "not_global_interest:single_product_approval",
+      "item_id": "74b10c79f011e2c3a4fa"
+    },
+    {
+      "source": "fda",
+      "section": "press_releases",
+      "feed_url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml",
+      "title": "FDA Provides Clarity to Support Cell and Gene Therapy Development and Quality",
+      "attribution": "U.S. Food and Drug Administration (FDA)",
+      "bylines": [
+        "FDA"
+      ],
+      "categories": [],
+      "guid": "http://www.fda.gov/news-events/press-announcements/fda-provides-clarity-support-cell-and-gene-therapy-development-and-quality",
+      "raw_publication_dates": [
+        "Mon, 02 Nov 2026 08:56:06 EST"
+      ],
+      "publication_date_basis": "publisher_feed_declared_date",
+      "content_use": "metadata_and_link_only",
+      "body_stored": false,
+      "url": "https://www.fda.gov/news-events/press-announcements/fda-provides-clarity-support-cell-and-gene-therapy-development-and-quality",
+      "published_at": "2026-11-02",
+      "publication_date_error": null,
+      "description": "The U.S. Food and Drug Administration today issued final guidance for manufacturers of cellular and gene therapy (CGT) products to implement a comprehensive, science- and risk-based plan for making sure their products meet potency standards.",
+      "description_truncated": false,
+      "description_basis": "publisher_feed_summary_verbatim",
+      "sections": [
+        "press_releases"
+      ],
+      "index_evidence": [
+        {
+          "feed_url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml",
+          "body_sha256": "786a7254ab282e82315f75c1ec3a9725c2fd462de60032c3f282583c579e3db3",
+          "fetched_at": "2026-12-07T15:35:31.023050+00:00",
+          "http_status": 200,
+          "tls_verified": true
+        }
+      ],
+      "classification": {
+        "materiality": "candidate",
+        "relevant": true,
+        "segments": [
+          "pharma",
+          "regulation"
+        ],
+        "priority": 81,
+        "category": "pharma",
+        "reason": "segment_keyword_match",
+        "method": "deterministic_rules_v1",
+        "ai_gate": {
+          "invoked": false,
+          "reason": "paid_ai_calls_contract_0"
+        },
+        "chile_transfer": "hypothesis_only"
+      },
+      "global_interest": {
+        "relevant": true,
+        "category": "new_technology",
+        "signals": [
+          "new_technology"
+        ],
+        "reason": "global_interest_signal",
+        "method": "direccion_global_interest_v1",
+        "source": "fda"
+      },
+      "publication_ready": false,
+      "paid_tier_eligible": true,
+      "status": "pending",
+      "reason": "awaiting_editorial_corroboration_and_rights_review",
+      "item_id": "6041c398b60aaa07606b"
+    },
+    {
+      "source": "fda",
+      "section": "press_releases",
+      "feed_url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml",
+      "title": "FDA Approves First Plasmid DNA-based Immunotherapy for Adults with Recurrent Respiratory Papillomatosis",
+      "attribution": "U.S. Food and Drug Administration (FDA)",
+      "bylines": [
+        "FDA"
+      ],
+      "categories": [],
+      "guid": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-plasmid-dna-based-immunotherapy-adults-recurrent-respiratory-papillomatosis",
+      "raw_publication_dates": [
+        "Fri, 30 Oct 2026 16:32:08 EDT"
+      ],
+      "publication_date_basis": "publisher_feed_declared_date",
+      "content_use": "metadata_and_link_only",
+      "body_stored": false,
+      "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-plasmid-dna-based-immunotherapy-adults-recurrent-respiratory-papillomatosis",
+      "published_at": "2026-10-30",
+      "publication_date_error": null,
+      "description": "The U.S. Food and Drug Administration today granted accelerated approval for Voceryq (doruxapapogene ralaplasmid and lalikinogene sifuplasmid-gxfd) for treatment of adults with recurrent respiratory papillomatosis (RRP).",
+      "description_truncated": false,
+      "description_basis": "publisher_feed_summary_verbatim",
+      "sections": [
+        "press_releases"
+      ],
+      "index_evidence": [
+        {
+          "feed_url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml",
+          "body_sha256": "786a7254ab282e82315f75c1ec3a9725c2fd462de60032c3f282583c579e3db3",
+          "fetched_at": "2026-12-07T15:35:31.023050+00:00",
+          "http_status": 200,
+          "tls_verified": true
+        }
+      ],
+      "classification": {
+        "materiality": "excluded",
+        "relevant": false,
+        "segments": [],
+        "priority": 0,
+        "category": "single_product_approval",
+        "reason": "not_global_interest:single_product_approval",
+        "method": "direccion_global_interest_v1",
+        "ai_gate": {
+          "invoked": false,
+          "reason": "paid_ai_calls_contract_0"
+        }
+      },
+      "global_interest": {
+        "relevant": false,
+        "category": "single_product_approval",
+        "signals": [],
+        "reason": "not_global_interest:single_product_approval",
+        "method": "direccion_global_interest_v1",
+        "source": "fda"
+      },
+      "publication_ready": false,
+      "paid_tier_eligible": true,
+      "status": "rejected",
+      "reason": "not_global_interest:single_product_approval",
+      "item_id": "3313649621fa888ae819"
+    },
+    {
+      "source": "fda",
+      "section": "press_releases",
+      "feed_url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml",
+      "title": "FDA Launches New Program to Advance Neuroscience Medical Product Development",
+      "attribution": "U.S. Food and Drug Administration (FDA)",
+      "bylines": [
+        "FDA"
+      ],
+      "categories": [],
+      "guid": "http://www.fda.gov/news-events/press-announcements/fda-launches-new-program-advance-neuroscience-medical-product-development",
+      "raw_publication_dates": [
+        "Thu, 22 Oct 2026 12:58:19 EDT"
+      ],
+      "publication_date_basis": "publisher_feed_declared_date",
+      "content_use": "metadata_and_link_only",
+      "body_stored": false,
+      "url": "https://www.fda.gov/news-events/press-announcements/fda-launches-new-program-advance-neuroscience-medical-product-development",
+      "published_at": "2026-10-22",
+      "publication_date_error": null,
+      "description": "FDA announces the launch of the Neuroscience Advancement and Innovation Nexus (NAIN), a new agency program aligned with the Trump Administration’s efforts to accelerate medical innovation and deliver breakthrough treatments.",
+      "description_truncated": false,
+      "description_basis": "publisher_feed_summary_verbatim",
+      "sections": [
+        "press_releases"
+      ],
+      "index_evidence": [
+        {
+          "feed_url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml",
+          "body_sha256": "786a7254ab282e82315f75c1ec3a9725c2fd462de60032c3f282583c579e3db3",
+          "fetched_at": "2026-12-07T15:35:31.023050+00:00",
+          "http_status": 200,
+          "tls_verified": true
+        }
+      ],
+      "classification": {
+        "materiality": "excluded",
+        "relevant": false,
+        "segments": [],
+        "priority": 0,
+        "category": "no_global_interest_signal",
+        "reason": "not_global_interest:no_global_interest_signal",
+        "method": "direccion_global_interest_v1",
         "ai_gate": {
           "invoked": false,
           "reason": "paid_ai_calls_contract_0"
@@ -40292,53 +41085,45 @@
         "signals": [],
         "reason": "not_global_interest:no_global_interest_signal",
         "method": "direccion_global_interest_v1",
-        "source": "kff_health_news"
+        "source": "fda"
       },
       "publication_ready": false,
-      "paid_tier_eligible": false,
-      "paid_tier_hold": "publisher_confirmation_required_before_paid_or_commercial_use",
+      "paid_tier_eligible": true,
       "status": "rejected",
-      "reason": "irrelevant_for_chilean_health_executives:institutional_routine",
-      "item_id": "d201cacd8af3158dc931"
+      "reason": "not_global_interest:no_global_interest_signal",
+      "item_id": "42e9b4629e2841671821"
     },
     {
-      "source": "kff_health_news",
-      "section": "health_industry",
-      "feed_url": "https://kffhealthnews.org/topics/health-industry/feed/",
-      "title": "Big Win Sets Up Democrats To Intensify Probe of Trump’s Obamacare Purge",
-      "attribution": "KFF Health News",
+      "source": "fda",
+      "section": "press_releases",
+      "feed_url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml",
+      "title": "FDA Issues Final Guidance on Prescription Drug Apps and Software",
+      "attribution": "U.S. Food and Drug Administration (FDA)",
       "bylines": [
-        "Julie Appleby"
+        "FDA"
       ],
-      "categories": [
-        "Affordable Care Act",
-        "CMS",
-        "Elections",
-        "Health Industry",
-        "Healthcare Costs",
-        "Insurance",
-        "Obamacare Plans",
-        "Trump Administration",
-        "U.S. Congress"
-      ],
-      "guid": "https://kffhealthnews.org/?p=2310196",
+      "categories": [],
+      "guid": "http://www.fda.gov/news-events/press-announcements/fda-issues-final-guidance-prescription-drug-apps-and-software",
       "raw_publication_dates": [
-        "Fri, 20 Nov 2026 10:00:00 +0000"
+        "Tue, 20 Oct 2026 09:03:14 EDT"
       ],
       "publication_date_basis": "publisher_feed_declared_date",
       "content_use": "metadata_and_link_only",
       "body_stored": false,
-      "url": "https://kffhealthnews.org/elections/midterms-democratic-wins-aca-obamacare-purge-senate-insurance-investigation/",
-      "published_at": "2026-11-20",
+      "url": "https://www.fda.gov/news-events/press-announcements/fda-issues-final-guidance-prescription-drug-apps-and-software",
+      "published_at": "2026-10-20",
       "publication_date_error": null,
+      "description": "The U.S. Food and Drug Administration today released final guidance establishing a clear framework for how drug companies can develop, distribute, and label apps used alongside their prescription medicines.",
+      "description_truncated": false,
+      "description_basis": "publisher_feed_summary_verbatim",
       "sections": [
-        "health_industry"
+        "press_releases"
       ],
       "index_evidence": [
         {
-          "feed_url": "https://kffhealthnews.org/topics/health-industry/feed/",
-          "body_sha256": "90abab8eb9d42ae2f27ce8f7f3555aa431d377b6c5d7e4acc3ccfb42cb259d81",
-          "fetched_at": "2026-12-06T19:56:32.586929+00:00",
+          "feed_url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml",
+          "body_sha256": "786a7254ab282e82315f75c1ec3a9725c2fd462de60032c3f282583c579e3db3",
+          "fetched_at": "2026-12-07T15:35:31.023050+00:00",
           "http_status": 200,
           "tls_verified": true
         }
@@ -40347,11 +41132,12 @@
         "materiality": "candidate",
         "relevant": true,
         "segments": [
-          "payers",
-          "regulation"
+          "pharma",
+          "regulation",
+          "healthtech"
         ],
-        "priority": 81,
-        "category": "payers",
+        "priority": 89,
+        "category": "pharma",
         "reason": "segment_keyword_match",
         "method": "deterministic_rules_v1",
         "ai_gate": {
@@ -40362,21 +41148,590 @@
       },
       "global_interest": {
         "relevant": true,
-        "category": "policy_or_system_reform",
+        "category": "new_technology",
         "signals": [
-          "policy_or_system_reform",
-          "financing_and_payment"
+          "new_technology"
         ],
         "reason": "global_interest_signal",
         "method": "direccion_global_interest_v1",
-        "source": "kff_health_news"
+        "source": "fda"
       },
       "publication_ready": false,
-      "paid_tier_eligible": false,
-      "paid_tier_hold": "publisher_confirmation_required_before_paid_or_commercial_use",
+      "paid_tier_eligible": true,
       "status": "pending",
       "reason": "awaiting_editorial_corroboration_and_rights_review",
-      "item_id": "4ff0ec87045136c8794a"
+      "item_id": "363698bbe819db64daac"
+    },
+    {
+      "source": "fda",
+      "section": "press_releases",
+      "feed_url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml",
+      "title": "FDA Approves Once-Weekly Generic Hormone Therapy Patch for Women",
+      "attribution": "U.S. Food and Drug Administration (FDA)",
+      "bylines": [
+        "FDA"
+      ],
+      "categories": [],
+      "guid": "http://www.fda.gov/news-events/press-announcements/fda-approves-once-weekly-generic-hormone-therapy-patch-women",
+      "raw_publication_dates": [
+        "Tue, 20 Oct 2026 11:57:36 EDT"
+      ],
+      "publication_date_basis": "publisher_feed_declared_date",
+      "content_use": "metadata_and_link_only",
+      "body_stored": false,
+      "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-once-weekly-generic-hormone-therapy-patch-women",
+      "published_at": "2026-10-20",
+      "publication_date_error": null,
+      "description": "Today, the U.S. Food and Drug Administration approved the first generic of Climara Pro (estradiol and levonorgestrel transdermal system, 0.045 mg per day/0.015 mg), a transdermal hormone therapy patch for women with an intact uterus applied once a week.",
+      "description_truncated": false,
+      "description_basis": "publisher_feed_summary_verbatim",
+      "sections": [
+        "press_releases"
+      ],
+      "index_evidence": [
+        {
+          "feed_url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml",
+          "body_sha256": "786a7254ab282e82315f75c1ec3a9725c2fd462de60032c3f282583c579e3db3",
+          "fetched_at": "2026-12-07T15:35:31.023050+00:00",
+          "http_status": 200,
+          "tls_verified": true
+        }
+      ],
+      "classification": {
+        "materiality": "excluded",
+        "relevant": false,
+        "segments": [],
+        "priority": 0,
+        "category": "single_product_approval",
+        "reason": "not_global_interest:single_product_approval",
+        "method": "direccion_global_interest_v1",
+        "ai_gate": {
+          "invoked": false,
+          "reason": "paid_ai_calls_contract_0"
+        }
+      },
+      "global_interest": {
+        "relevant": false,
+        "category": "single_product_approval",
+        "signals": [],
+        "reason": "not_global_interest:single_product_approval",
+        "method": "direccion_global_interest_v1",
+        "source": "fda"
+      },
+      "publication_ready": false,
+      "paid_tier_eligible": true,
+      "status": "rejected",
+      "reason": "not_global_interest:single_product_approval",
+      "item_id": "ee84b76236b7a64f00b0"
+    },
+    {
+      "source": "fda",
+      "section": "press_releases",
+      "feed_url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml",
+      "title": "FDA Approves First-of-Its-Kind Chronic Hepatitis B Treatment",
+      "attribution": "U.S. Food and Drug Administration (FDA)",
+      "bylines": [
+        "FDA"
+      ],
+      "categories": [],
+      "guid": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-its-kind-chronic-hepatitis-b-treatment",
+      "raw_publication_dates": [
+        "Tue, 20 Oct 2026 15:40:38 EDT"
+      ],
+      "publication_date_basis": "publisher_feed_declared_date",
+      "content_use": "metadata_and_link_only",
+      "body_stored": false,
+      "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-its-kind-chronic-hepatitis-b-treatment",
+      "published_at": "2026-10-20",
+      "publication_date_error": null,
+      "description": "FDA today approved Hibsago (bepirovirsen) injection, in combination with existing antiviral therapy, to treat chronic hepatitis B virus (HBV) infection in certain adults without cirrhosis.",
+      "description_truncated": false,
+      "description_basis": "publisher_feed_summary_verbatim",
+      "sections": [
+        "press_releases"
+      ],
+      "index_evidence": [
+        {
+          "feed_url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml",
+          "body_sha256": "786a7254ab282e82315f75c1ec3a9725c2fd462de60032c3f282583c579e3db3",
+          "fetched_at": "2026-12-07T15:35:31.023050+00:00",
+          "http_status": 200,
+          "tls_verified": true
+        }
+      ],
+      "classification": {
+        "materiality": "candidate",
+        "relevant": true,
+        "segments": [
+          "regulation"
+        ],
+        "priority": 73,
+        "category": "regulation",
+        "reason": "segment_keyword_match",
+        "method": "deterministic_rules_v1",
+        "ai_gate": {
+          "invoked": false,
+          "reason": "paid_ai_calls_contract_0"
+        },
+        "chile_transfer": "hypothesis_only"
+      },
+      "global_interest": {
+        "relevant": true,
+        "category": "new_technology",
+        "signals": [
+          "new_technology"
+        ],
+        "reason": "global_interest_signal",
+        "method": "direccion_global_interest_v1",
+        "source": "fda"
+      },
+      "publication_ready": false,
+      "paid_tier_eligible": true,
+      "status": "pending",
+      "reason": "awaiting_editorial_corroboration_and_rights_review",
+      "item_id": "e6174bc977b43ae3cc33"
+    },
+    {
+      "source": "fda",
+      "section": "press_releases",
+      "feed_url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml",
+      "title": "FDA Approves Immunotherapy That May Allow Certain Patients with Rectal Cancer to Avoid Chemotherapy, Radiation and Surgery",
+      "attribution": "U.S. Food and Drug Administration (FDA)",
+      "bylines": [
+        "FDA"
+      ],
+      "categories": [],
+      "guid": "http://www.fda.gov/news-events/press-announcements/fda-approves-immunotherapy-may-allow-certain-patients-rectal-cancer-avoid-chemotherapy-radiation-and",
+      "raw_publication_dates": [
+        "Mon, 19 Oct 2026 12:19:38 EDT"
+      ],
+      "publication_date_basis": "publisher_feed_declared_date",
+      "content_use": "metadata_and_link_only",
+      "body_stored": false,
+      "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-immunotherapy-may-allow-certain-patients-rectal-cancer-avoid-chemotherapy-radiation-and",
+      "published_at": "2026-10-19",
+      "publication_date_error": null,
+      "description": "The U.S. Food and Drug Administration today granted accelerated approval for a new use of the immunotherapy Jemperli (dostarlimab-gxly) that may allow some patients with locally advanced rectal cancer to avoid common treatments that can have a lasting impact on their daily life.",
+      "description_truncated": false,
+      "description_basis": "publisher_feed_summary_verbatim",
+      "sections": [
+        "press_releases"
+      ],
+      "index_evidence": [
+        {
+          "feed_url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml",
+          "body_sha256": "786a7254ab282e82315f75c1ec3a9725c2fd462de60032c3f282583c579e3db3",
+          "fetched_at": "2026-12-07T15:35:31.023050+00:00",
+          "http_status": 200,
+          "tls_verified": true
+        }
+      ],
+      "classification": {
+        "materiality": "excluded",
+        "relevant": false,
+        "segments": [],
+        "priority": 0,
+        "category": "single_product_approval",
+        "reason": "not_global_interest:single_product_approval",
+        "method": "direccion_global_interest_v1",
+        "ai_gate": {
+          "invoked": false,
+          "reason": "paid_ai_calls_contract_0"
+        }
+      },
+      "global_interest": {
+        "relevant": false,
+        "category": "single_product_approval",
+        "signals": [],
+        "reason": "not_global_interest:single_product_approval",
+        "method": "direccion_global_interest_v1",
+        "source": "fda"
+      },
+      "publication_ready": false,
+      "paid_tier_eligible": true,
+      "status": "rejected",
+      "reason": "not_global_interest:single_product_approval",
+      "item_id": "28430ea71391395f362e"
+    },
+    {
+      "source": "fda",
+      "section": "press_releases",
+      "feed_url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml",
+      "title": "FDA Launches the Rare Disease Framework Initiative to Develop a Holistic, Fit-For-Purpose Framework for Rare Disease Drug Development",
+      "attribution": "U.S. Food and Drug Administration (FDA)",
+      "bylines": [
+        "FDA"
+      ],
+      "categories": [],
+      "guid": "http://www.fda.gov/news-events/press-announcements/fda-launches-rare-disease-framework-initiative-develop-holistic-fit-purpose-framework-rare-disease",
+      "raw_publication_dates": [
+        "Wed, 14 Oct 2026 11:50:52 EDT"
+      ],
+      "publication_date_basis": "publisher_feed_declared_date",
+      "content_use": "metadata_and_link_only",
+      "body_stored": false,
+      "url": "https://www.fda.gov/news-events/press-announcements/fda-launches-rare-disease-framework-initiative-develop-holistic-fit-purpose-framework-rare-disease",
+      "published_at": "2026-10-14",
+      "publication_date_error": null,
+      "description": "The U.S. Food and Drug Administration, a division within the U.S. Department of Health and Human Services (HHS), today announced the Rare Disease Framework Initiative to reimagine the development of drugs and biologics for rare diseases.",
+      "description_truncated": false,
+      "description_basis": "publisher_feed_summary_verbatim",
+      "sections": [
+        "press_releases"
+      ],
+      "index_evidence": [
+        {
+          "feed_url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml",
+          "body_sha256": "786a7254ab282e82315f75c1ec3a9725c2fd462de60032c3f282583c579e3db3",
+          "fetched_at": "2026-12-07T15:35:31.023050+00:00",
+          "http_status": 200,
+          "tls_verified": true
+        }
+      ],
+      "classification": {
+        "materiality": "excluded",
+        "relevant": false,
+        "segments": [],
+        "priority": 0,
+        "category": "no_global_interest_signal",
+        "reason": "not_global_interest:no_global_interest_signal",
+        "method": "direccion_global_interest_v1",
+        "ai_gate": {
+          "invoked": false,
+          "reason": "paid_ai_calls_contract_0"
+        }
+      },
+      "global_interest": {
+        "relevant": false,
+        "category": "no_global_interest_signal",
+        "signals": [],
+        "reason": "not_global_interest:no_global_interest_signal",
+        "method": "direccion_global_interest_v1",
+        "source": "fda"
+      },
+      "publication_ready": false,
+      "paid_tier_eligible": true,
+      "status": "rejected",
+      "reason": "not_global_interest:no_global_interest_signal",
+      "item_id": "bfdc0202ba06f9e6b9ab"
+    },
+    {
+      "source": "fda",
+      "section": "press_releases",
+      "feed_url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml",
+      "title": "FDA Approves First Treatment for Certain People With BCG-Unresponsive Bladder Cancer",
+      "attribution": "U.S. Food and Drug Administration (FDA)",
+      "bylines": [
+        "FDA"
+      ],
+      "categories": [],
+      "guid": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-certain-people-bcg-unresponsive-bladder-cancer",
+      "raw_publication_dates": [
+        "Wed, 14 Oct 2026 11:14:51 EDT"
+      ],
+      "publication_date_basis": "publisher_feed_declared_date",
+      "content_use": "metadata_and_link_only",
+      "body_stored": false,
+      "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-certain-people-bcg-unresponsive-bladder-cancer",
+      "published_at": "2026-10-14",
+      "publication_date_error": null,
+      "description": "FDA Approves First Treatment for Certain People With BCG-Unresponsive Bladder Cancer",
+      "description_truncated": false,
+      "description_basis": "publisher_feed_summary_verbatim",
+      "sections": [
+        "press_releases"
+      ],
+      "index_evidence": [
+        {
+          "feed_url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml",
+          "body_sha256": "786a7254ab282e82315f75c1ec3a9725c2fd462de60032c3f282583c579e3db3",
+          "fetched_at": "2026-12-07T15:35:31.023050+00:00",
+          "http_status": 200,
+          "tls_verified": true
+        }
+      ],
+      "classification": {
+        "materiality": "candidate",
+        "relevant": true,
+        "segments": [
+          "regulation"
+        ],
+        "priority": 73,
+        "category": "regulation",
+        "reason": "segment_keyword_match",
+        "method": "deterministic_rules_v1",
+        "ai_gate": {
+          "invoked": false,
+          "reason": "paid_ai_calls_contract_0"
+        },
+        "chile_transfer": "hypothesis_only"
+      },
+      "global_interest": {
+        "relevant": true,
+        "category": "new_technology",
+        "signals": [
+          "new_technology"
+        ],
+        "reason": "global_interest_signal",
+        "method": "direccion_global_interest_v1",
+        "source": "fda"
+      },
+      "publication_ready": false,
+      "paid_tier_eligible": true,
+      "status": "pending",
+      "reason": "awaiting_editorial_corroboration_and_rights_review",
+      "item_id": "6129483e4257e705dcf4"
+    },
+    {
+      "source": "fda",
+      "section": "press_releases",
+      "feed_url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml",
+      "title": "FDA Seeks Public Input to Support Ibogaine Research",
+      "attribution": "U.S. Food and Drug Administration (FDA)",
+      "bylines": [
+        "FDA"
+      ],
+      "categories": [],
+      "guid": "http://www.fda.gov/news-events/press-announcements/fda-seeks-public-input-support-ibogaine-research",
+      "raw_publication_dates": [
+        "Mon, 05 Oct 2026 09:02:06 EDT"
+      ],
+      "publication_date_basis": "publisher_feed_declared_date",
+      "content_use": "metadata_and_link_only",
+      "body_stored": false,
+      "url": "https://www.fda.gov/news-events/press-announcements/fda-seeks-public-input-support-ibogaine-research",
+      "published_at": "2026-10-05",
+      "publication_date_error": null,
+      "description": "The U.S. Food and Drug Administration today announced a request for information (RFI) describing approaches the agency is considering for the design of early-phase clinical trials of ibogaine drug products and seeking public input on those approaches.",
+      "description_truncated": false,
+      "description_basis": "publisher_feed_summary_verbatim",
+      "sections": [
+        "press_releases"
+      ],
+      "index_evidence": [
+        {
+          "feed_url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml",
+          "body_sha256": "786a7254ab282e82315f75c1ec3a9725c2fd462de60032c3f282583c579e3db3",
+          "fetched_at": "2026-12-07T15:35:31.023050+00:00",
+          "http_status": 200,
+          "tls_verified": true
+        }
+      ],
+      "classification": {
+        "materiality": "excluded",
+        "relevant": false,
+        "segments": [],
+        "priority": 0,
+        "category": "no_global_interest_signal",
+        "reason": "not_global_interest:no_global_interest_signal",
+        "method": "direccion_global_interest_v1",
+        "ai_gate": {
+          "invoked": false,
+          "reason": "paid_ai_calls_contract_0"
+        }
+      },
+      "global_interest": {
+        "relevant": false,
+        "category": "no_global_interest_signal",
+        "signals": [],
+        "reason": "not_global_interest:no_global_interest_signal",
+        "method": "direccion_global_interest_v1",
+        "source": "fda"
+      },
+      "publication_ready": false,
+      "paid_tier_eligible": true,
+      "status": "rejected",
+      "reason": "not_global_interest:no_global_interest_signal",
+      "item_id": "61b4373c4f6f06824faf"
+    },
+    {
+      "source": "fda",
+      "section": "press_releases",
+      "feed_url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml",
+      "title": "FDA Approves First Heart Valve Designed to Grow with Children",
+      "attribution": "U.S. Food and Drug Administration (FDA)",
+      "bylines": [
+        "FDA"
+      ],
+      "categories": [],
+      "guid": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-heart-valve-designed-grow-children",
+      "raw_publication_dates": [
+        "Thu, 01 Oct 2026 15:02:08 EDT"
+      ],
+      "publication_date_basis": "publisher_feed_declared_date",
+      "content_use": "metadata_and_link_only",
+      "body_stored": false,
+      "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-heart-valve-designed-grow-children",
+      "published_at": "2026-10-01",
+      "publication_date_error": null,
+      "description": "The U.S. Food and Drug Administration today approved the Autus Size-Adjustable Valve, a surgically implanted pulmonary heart valve for pediatric patients with congenital pulmonary valve disease.",
+      "description_truncated": false,
+      "description_basis": "publisher_feed_summary_verbatim",
+      "sections": [
+        "press_releases"
+      ],
+      "index_evidence": [
+        {
+          "feed_url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml",
+          "body_sha256": "786a7254ab282e82315f75c1ec3a9725c2fd462de60032c3f282583c579e3db3",
+          "fetched_at": "2026-12-07T15:35:31.023050+00:00",
+          "http_status": 200,
+          "tls_verified": true
+        }
+      ],
+      "classification": {
+        "materiality": "excluded",
+        "relevant": false,
+        "segments": [],
+        "priority": 0,
+        "category": "single_product_approval",
+        "reason": "not_global_interest:single_product_approval",
+        "method": "direccion_global_interest_v1",
+        "ai_gate": {
+          "invoked": false,
+          "reason": "paid_ai_calls_contract_0"
+        }
+      },
+      "global_interest": {
+        "relevant": false,
+        "category": "single_product_approval",
+        "signals": [],
+        "reason": "not_global_interest:single_product_approval",
+        "method": "direccion_global_interest_v1",
+        "source": "fda"
+      },
+      "publication_ready": false,
+      "paid_tier_eligible": true,
+      "status": "rejected",
+      "reason": "not_global_interest:single_product_approval",
+      "item_id": "83e34b9db61bc9cc1f9b"
+    },
+    {
+      "source": "fda",
+      "section": "press_releases",
+      "feed_url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml",
+      "title": "FDA Launches Nationwide Effort to Expand Scientific Expertise and Consumer Voices to Advisory Committees",
+      "attribution": "U.S. Food and Drug Administration (FDA)",
+      "bylines": [
+        "FDA"
+      ],
+      "categories": [],
+      "guid": "http://www.fda.gov/news-events/press-announcements/fda-launches-nationwide-effort-expand-scientific-expertise-and-consumer-voices-advisory-committees",
+      "raw_publication_dates": [
+        "Wed, 30 Sep 2026 09:26:33 EDT"
+      ],
+      "publication_date_basis": "publisher_feed_declared_date",
+      "content_use": "metadata_and_link_only",
+      "body_stored": false,
+      "url": "https://www.fda.gov/news-events/press-announcements/fda-launches-nationwide-effort-expand-scientific-expertise-and-consumer-voices-advisory-committees",
+      "published_at": "2026-09-30",
+      "publication_date_error": null,
+      "description": "The U.S. Food and Drug Administration today announced a broad, nationwide recruitment effort to expand the range of qualified voices and perspectives on its advisory committees— the independent bodies that inform some of the most consequential decisions in American public health.",
+      "description_truncated": false,
+      "description_basis": "publisher_feed_summary_verbatim",
+      "sections": [
+        "press_releases"
+      ],
+      "index_evidence": [
+        {
+          "feed_url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml",
+          "body_sha256": "786a7254ab282e82315f75c1ec3a9725c2fd462de60032c3f282583c579e3db3",
+          "fetched_at": "2026-12-07T15:35:31.023050+00:00",
+          "http_status": 200,
+          "tls_verified": true
+        }
+      ],
+      "classification": {
+        "materiality": "excluded",
+        "relevant": false,
+        "segments": [],
+        "priority": 0,
+        "category": "no_global_interest_signal",
+        "reason": "not_global_interest:no_global_interest_signal",
+        "method": "direccion_global_interest_v1",
+        "ai_gate": {
+          "invoked": false,
+          "reason": "paid_ai_calls_contract_0"
+        }
+      },
+      "global_interest": {
+        "relevant": false,
+        "category": "no_global_interest_signal",
+        "signals": [],
+        "reason": "not_global_interest:no_global_interest_signal",
+        "method": "direccion_global_interest_v1",
+        "source": "fda"
+      },
+      "publication_ready": false,
+      "paid_tier_eligible": true,
+      "status": "rejected",
+      "reason": "not_global_interest:no_global_interest_signal",
+      "item_id": "91bde3dd942935c2a53e"
+    },
+    {
+      "source": "ema",
+      "section": "news",
+      "feed_url": "https://www.ema.europa.eu/en/news.xml",
+      "title": "New report provides first EU-level analysis of antimicrobial use by animal species",
+      "attribution": "European Medicines Agency (EMA)",
+      "bylines": [],
+      "categories": [],
+      "guid": "https://www.ema.europa.eu/en/news/new-report-provides-first-eu-level-analysis-antimicrobial-use-animal-species",
+      "raw_publication_dates": [
+        "Mon, 07 Dec 2026 22:10:28 +0100"
+      ],
+      "publication_date_basis": "publisher_feed_declared_date",
+      "content_use": "metadata_and_link_only",
+      "body_stored": false,
+      "url": "https://www.ema.europa.eu/en/news/new-report-provides-first-eu-level-analysis-antimicrobial-use-animal-species",
+      "published_at": "2026-12-07",
+      "publication_date_error": null,
+      "description": "The European Medicines Agency (EMA) has published the third European Sales and Use of Antimicrobials for Veterinary Medicine (ESUAvet) report with data covering 2025. …",
+      "description_truncated": true,
+      "description_basis": "publisher_feed_summary_excerpt",
+      "sections": [
+        "news"
+      ],
+      "index_evidence": [
+        {
+          "feed_url": "https://www.ema.europa.eu/en/news.xml",
+          "body_sha256": "90566cfcd759df525ced2af0ff16de89de80563a8d887b67cf2d33f97394d4c5",
+          "fetched_at": "2026-12-07T15:35:27.803692+00:00",
+          "http_status": 200,
+          "tls_verified": true
+        }
+      ],
+      "classification": {
+        "materiality": "candidate",
+        "relevant": true,
+        "segments": [
+          "pharma"
+        ],
+        "priority": 68,
+        "category": "pharma",
+        "reason": "segment_keyword_match",
+        "method": "deterministic_rules_v1",
+        "ai_gate": {
+          "invoked": false,
+          "reason": "paid_ai_calls_contract_0"
+        },
+        "chile_transfer": "hypothesis_only"
+      },
+      "global_interest": {
+        "relevant": true,
+        "category": "international_study_or_trend",
+        "signals": [
+          "international_study_or_trend"
+        ],
+        "reason": "global_interest_signal",
+        "method": "direccion_global_interest_v1",
+        "source": "ema"
+      },
+      "publication_ready": false,
+      "paid_tier_eligible": true,
+      "status": "pending",
+      "reason": "awaiting_editorial_corroboration_and_rights_review",
+      "item_id": "72ced5dc04e75eab8556"
     },
     {
       "source": "ema",
@@ -40405,8 +41760,8 @@
       "index_evidence": [
         {
           "feed_url": "https://www.ema.europa.eu/en/news.xml",
-          "body_sha256": "0d50eaecec2d249727adcdf9eea38a15a06a2963d3807afeeba1f35768a7d6c6",
-          "fetched_at": "2026-12-06T19:56:34.730871+00:00",
+          "body_sha256": "90566cfcd759df525ced2af0ff16de89de80563a8d887b67cf2d33f97394d4c5",
+          "fetched_at": "2026-12-07T15:35:27.803692+00:00",
           "http_status": 200,
           "tls_verified": true
         }
@@ -40472,8 +41827,8 @@
       "index_evidence": [
         {
           "feed_url": "https://www.ema.europa.eu/en/news.xml",
-          "body_sha256": "0d50eaecec2d249727adcdf9eea38a15a06a2963d3807afeeba1f35768a7d6c6",
-          "fetched_at": "2026-12-06T19:56:34.730871+00:00",
+          "body_sha256": "90566cfcd759df525ced2af0ff16de89de80563a8d887b67cf2d33f97394d4c5",
+          "fetched_at": "2026-12-07T15:35:27.803692+00:00",
           "http_status": 200,
           "tls_verified": true
         }
@@ -40538,8 +41893,8 @@
       "index_evidence": [
         {
           "feed_url": "https://www.ema.europa.eu/en/news.xml",
-          "body_sha256": "0d50eaecec2d249727adcdf9eea38a15a06a2963d3807afeeba1f35768a7d6c6",
-          "fetched_at": "2026-12-06T19:56:34.730871+00:00",
+          "body_sha256": "90566cfcd759df525ced2af0ff16de89de80563a8d887b67cf2d33f97394d4c5",
+          "fetched_at": "2026-12-07T15:35:27.803692+00:00",
           "http_status": 200,
           "tls_verified": true
         }
@@ -40603,8 +41958,8 @@
       "index_evidence": [
         {
           "feed_url": "https://www.ema.europa.eu/en/news.xml",
-          "body_sha256": "0d50eaecec2d249727adcdf9eea38a15a06a2963d3807afeeba1f35768a7d6c6",
-          "fetched_at": "2026-12-06T19:56:34.730871+00:00",
+          "body_sha256": "90566cfcd759df525ced2af0ff16de89de80563a8d887b67cf2d33f97394d4c5",
+          "fetched_at": "2026-12-07T15:35:27.803692+00:00",
           "http_status": 200,
           "tls_verified": true
         }
@@ -40664,8 +42019,8 @@
       "index_evidence": [
         {
           "feed_url": "https://www.ema.europa.eu/en/news.xml",
-          "body_sha256": "0d50eaecec2d249727adcdf9eea38a15a06a2963d3807afeeba1f35768a7d6c6",
-          "fetched_at": "2026-12-06T19:56:34.730871+00:00",
+          "body_sha256": "90566cfcd759df525ced2af0ff16de89de80563a8d887b67cf2d33f97394d4c5",
+          "fetched_at": "2026-12-07T15:35:27.803692+00:00",
           "http_status": 200,
           "tls_verified": true
         }
@@ -40724,8 +42079,8 @@
       "index_evidence": [
         {
           "feed_url": "https://www.ema.europa.eu/en/news.xml",
-          "body_sha256": "0d50eaecec2d249727adcdf9eea38a15a06a2963d3807afeeba1f35768a7d6c6",
-          "fetched_at": "2026-12-06T19:56:34.730871+00:00",
+          "body_sha256": "90566cfcd759df525ced2af0ff16de89de80563a8d887b67cf2d33f97394d4c5",
+          "fetched_at": "2026-12-07T15:35:27.803692+00:00",
           "http_status": 200,
           "tls_verified": true
         }
@@ -40784,8 +42139,8 @@
       "index_evidence": [
         {
           "feed_url": "https://www.ema.europa.eu/en/news.xml",
-          "body_sha256": "0d50eaecec2d249727adcdf9eea38a15a06a2963d3807afeeba1f35768a7d6c6",
-          "fetched_at": "2026-12-06T19:56:34.730871+00:00",
+          "body_sha256": "90566cfcd759df525ced2af0ff16de89de80563a8d887b67cf2d33f97394d4c5",
+          "fetched_at": "2026-12-07T15:35:27.803692+00:00",
           "http_status": 200,
           "tls_verified": true
         }
@@ -40845,8 +42200,8 @@
       "index_evidence": [
         {
           "feed_url": "https://www.ema.europa.eu/en/new-human-medicine-new.xml",
-          "body_sha256": "02a2402f316afc3b5261c1b9cff2b251d9561da0ad4e506ea1124cb2bc9d390c",
-          "fetched_at": "2026-12-06T19:56:35.841284+00:00",
+          "body_sha256": "4ce5b5249207066f999fc9a0c4defffb56b70f58b085a5ebc34ddefe6e189ac7",
+          "fetched_at": "2026-12-07T15:35:28.851155+00:00",
           "http_status": 200,
           "tls_verified": true
         }
@@ -40906,8 +42261,8 @@
       "index_evidence": [
         {
           "feed_url": "https://www.ema.europa.eu/en/new-human-medicine-new.xml",
-          "body_sha256": "02a2402f316afc3b5261c1b9cff2b251d9561da0ad4e506ea1124cb2bc9d390c",
-          "fetched_at": "2026-12-06T19:56:35.841284+00:00",
+          "body_sha256": "4ce5b5249207066f999fc9a0c4defffb56b70f58b085a5ebc34ddefe6e189ac7",
+          "fetched_at": "2026-12-07T15:35:28.851155+00:00",
           "http_status": 200,
           "tls_verified": true
         }
@@ -40967,8 +42322,8 @@
       "index_evidence": [
         {
           "feed_url": "https://www.ema.europa.eu/en/new-human-medicine-new.xml",
-          "body_sha256": "02a2402f316afc3b5261c1b9cff2b251d9561da0ad4e506ea1124cb2bc9d390c",
-          "fetched_at": "2026-12-06T19:56:35.841284+00:00",
+          "body_sha256": "4ce5b5249207066f999fc9a0c4defffb56b70f58b085a5ebc34ddefe6e189ac7",
+          "fetched_at": "2026-12-07T15:35:28.851155+00:00",
           "http_status": 200,
           "tls_verified": true
         }
@@ -41028,8 +42383,8 @@
       "index_evidence": [
         {
           "feed_url": "https://www.ema.europa.eu/en/new-human-medicine-new.xml",
-          "body_sha256": "02a2402f316afc3b5261c1b9cff2b251d9561da0ad4e506ea1124cb2bc9d390c",
-          "fetched_at": "2026-12-06T19:56:35.841284+00:00",
+          "body_sha256": "4ce5b5249207066f999fc9a0c4defffb56b70f58b085a5ebc34ddefe6e189ac7",
+          "fetched_at": "2026-12-07T15:35:28.851155+00:00",
           "http_status": 200,
           "tls_verified": true
         }
@@ -41089,8 +42444,8 @@
       "index_evidence": [
         {
           "feed_url": "https://www.ema.europa.eu/en/new-human-medicine-new.xml",
-          "body_sha256": "02a2402f316afc3b5261c1b9cff2b251d9561da0ad4e506ea1124cb2bc9d390c",
-          "fetched_at": "2026-12-06T19:56:35.841284+00:00",
+          "body_sha256": "4ce5b5249207066f999fc9a0c4defffb56b70f58b085a5ebc34ddefe6e189ac7",
+          "fetched_at": "2026-12-07T15:35:28.851155+00:00",
           "http_status": 200,
           "tls_verified": true
         }
@@ -41150,8 +42505,8 @@
       "index_evidence": [
         {
           "feed_url": "https://www.ema.europa.eu/en/new-human-medicine-new.xml",
-          "body_sha256": "02a2402f316afc3b5261c1b9cff2b251d9561da0ad4e506ea1124cb2bc9d390c",
-          "fetched_at": "2026-12-06T19:56:35.841284+00:00",
+          "body_sha256": "4ce5b5249207066f999fc9a0c4defffb56b70f58b085a5ebc34ddefe6e189ac7",
+          "fetched_at": "2026-12-07T15:35:28.851155+00:00",
           "http_status": 200,
           "tls_verified": true
         }
@@ -41211,8 +42566,8 @@
       "index_evidence": [
         {
           "feed_url": "https://www.ema.europa.eu/en/new-human-medicine-new.xml",
-          "body_sha256": "02a2402f316afc3b5261c1b9cff2b251d9561da0ad4e506ea1124cb2bc9d390c",
-          "fetched_at": "2026-12-06T19:56:35.841284+00:00",
+          "body_sha256": "4ce5b5249207066f999fc9a0c4defffb56b70f58b085a5ebc34ddefe6e189ac7",
+          "fetched_at": "2026-12-07T15:35:28.851155+00:00",
           "http_status": 200,
           "tls_verified": true
         }
@@ -41272,8 +42627,8 @@
       "index_evidence": [
         {
           "feed_url": "https://www.ema.europa.eu/en/new-human-medicine-new.xml",
-          "body_sha256": "02a2402f316afc3b5261c1b9cff2b251d9561da0ad4e506ea1124cb2bc9d390c",
-          "fetched_at": "2026-12-06T19:56:35.841284+00:00",
+          "body_sha256": "4ce5b5249207066f999fc9a0c4defffb56b70f58b085a5ebc34ddefe6e189ac7",
+          "fetched_at": "2026-12-07T15:35:28.851155+00:00",
           "http_status": 200,
           "tls_verified": true
         }
@@ -41307,34 +42662,36 @@
       "item_id": "81e0058d2c5c512c2f17"
     },
     {
-      "source": "ema",
-      "section": "news",
-      "feed_url": "https://www.ema.europa.eu/en/news.xml",
-      "title": "Meeting highlights from the Committee for Veterinary Medicinal Products (CVMP) 3-5 November 2026",
-      "attribution": "European Medicines Agency (EMA)",
-      "bylines": [],
+      "source": "ecdc",
+      "section": "publications",
+      "feed_url": "https://www.ecdc.europa.eu/en/taxonomy/term/1244/feed",
+      "title": "Rapid review of population-level impact and real-world effectiveness of respiratory syncytial virus immunisation strategies",
+      "attribution": "European Centre for Disease Prevention and Control (ECDC)",
+      "bylines": [
+        "ECDC"
+      ],
       "categories": [],
-      "guid": "https://www.ema.europa.eu/en/news/meeting-highlights-committee-veterinary-medicinal-products-cvmp-3-5-november-2026",
+      "guid": "https://www.ecdc.europa.eu/en/publications-data/rsv-immunisation-rapid-review-population-level-impact",
       "raw_publication_dates": [
-        "Fri, 06 Nov 2026 14:20:00 +0100"
+        "Mon, 07 Dec 2026 10:50:40 +0100"
       ],
       "publication_date_basis": "publisher_feed_declared_date",
       "content_use": "metadata_and_link_only",
       "body_stored": false,
-      "url": "https://www.ema.europa.eu/en/news/meeting-highlights-committee-veterinary-medicinal-products-cvmp-3-5-november-2026",
-      "published_at": "2026-11-06",
+      "url": "https://www.ecdc.europa.eu/en/publications-data/rsv-immunisation-rapid-review-population-level-impact",
+      "published_at": "2026-12-07",
       "publication_date_error": null,
-      "description": "CVMP opinions on veterinary medicinal products Further to the re-examination of the opinion adopted by the Committee during its June 2026 meeting, the Committee adopted a…",
+      "description": "This rapid review synthesises real-world evidence on the population-level impact and effectiveness of respiratory syncytial virus (RSV) immunisation strategies for infants, young children (<2 years), and older adults.",
       "description_truncated": false,
       "description_basis": "publisher_feed_summary_verbatim",
       "sections": [
-        "news"
+        "publications"
       ],
       "index_evidence": [
         {
-          "feed_url": "https://www.ema.europa.eu/en/news.xml",
-          "body_sha256": "0d50eaecec2d249727adcdf9eea38a15a06a2963d3807afeeba1f35768a7d6c6",
-          "fetched_at": "2026-12-06T19:56:34.730871+00:00",
+          "feed_url": "https://www.ecdc.europa.eu/en/taxonomy/term/1244/feed",
+          "body_sha256": "7ad57f50a7289e00e1d1fe946839e369995a6d919a84f9508cfd4c8c04c8e0c1",
+          "fetched_at": "2026-12-07T15:35:40.596298+00:00",
           "http_status": 200,
           "tls_verified": true
         }
@@ -41344,9 +42701,9 @@
         "relevant": false,
         "segments": [],
         "priority": 0,
-        "category": "source_rule_exclusion",
-        "reason": "not_global_interest:source_rule_exclusion",
-        "method": "direccion_global_interest_v1",
+        "category": "no_segment_match",
+        "reason": "irrelevant_for_chilean_health_executives:no_segment_match",
+        "method": "deterministic_rules_v1",
         "ai_gate": {
           "invoked": false,
           "reason": "paid_ai_calls_contract_0"
@@ -41354,18 +42711,17 @@
       },
       "global_interest": {
         "relevant": false,
-        "category": "source_rule_exclusion",
+        "category": "no_global_interest_signal",
         "signals": [],
-        "pattern": "\\bmeeting highlights\\b",
-        "reason": "not_global_interest:source_rule_exclusion",
+        "reason": "not_global_interest:no_global_interest_signal",
         "method": "direccion_global_interest_v1",
-        "source": "ema"
+        "source": "ecdc"
       },
       "publication_ready": false,
       "paid_tier_eligible": true,
       "status": "rejected",
-      "reason": "not_global_interest:source_rule_exclusion",
-      "item_id": "ce70ee16b05ec2e3dba3"
+      "reason": "irrelevant_for_chilean_health_executives:no_segment_match",
+      "item_id": "0ae13bf2647d51f10457"
     },
     {
       "source": "ecdc",
@@ -41396,8 +42752,8 @@
       "index_evidence": [
         {
           "feed_url": "https://www.ecdc.europa.eu/en/taxonomy/term/1244/feed",
-          "body_sha256": "6f6c26b603afb66a07d24599c270a0fff43e858673e6f7ac24aee140b647219a",
-          "fetched_at": "2026-12-06T19:56:46.195443+00:00",
+          "body_sha256": "7ad57f50a7289e00e1d1fe946839e369995a6d919a84f9508cfd4c8c04c8e0c1",
+          "fetched_at": "2026-12-07T15:35:40.596298+00:00",
           "http_status": 200,
           "tls_verified": true
         }
@@ -41459,8 +42815,8 @@
       "index_evidence": [
         {
           "feed_url": "https://www.ecdc.europa.eu/en/taxonomy/term/1244/feed",
-          "body_sha256": "6f6c26b603afb66a07d24599c270a0fff43e858673e6f7ac24aee140b647219a",
-          "fetched_at": "2026-12-06T19:56:46.195443+00:00",
+          "body_sha256": "7ad57f50a7289e00e1d1fe946839e369995a6d919a84f9508cfd4c8c04c8e0c1",
+          "fetched_at": "2026-12-07T15:35:40.596298+00:00",
           "http_status": 200,
           "tls_verified": true
         }
@@ -41521,8 +42877,8 @@
       "index_evidence": [
         {
           "feed_url": "https://www.ecdc.europa.eu/en/taxonomy/term/1244/feed",
-          "body_sha256": "6f6c26b603afb66a07d24599c270a0fff43e858673e6f7ac24aee140b647219a",
-          "fetched_at": "2026-12-06T19:56:46.195443+00:00",
+          "body_sha256": "7ad57f50a7289e00e1d1fe946839e369995a6d919a84f9508cfd4c8c04c8e0c1",
+          "fetched_at": "2026-12-07T15:35:40.596298+00:00",
           "http_status": 200,
           "tls_verified": true
         }
@@ -41584,7 +42940,7 @@
         {
           "feed_url": "https://www.ecdc.europa.eu/en/taxonomy/term/1307/feed",
           "body_sha256": "58cbbf3f305a70d4eedff5554cafa1cc70fd7a5d266c2a1c4528598a72c82020",
-          "fetched_at": "2026-12-06T19:56:45.084495+00:00",
+          "fetched_at": "2026-12-07T15:35:39.481101+00:00",
           "http_status": 200,
           "tls_verified": true
         }
@@ -41646,8 +43002,8 @@
       "index_evidence": [
         {
           "feed_url": "https://www.ecdc.europa.eu/en/taxonomy/term/1244/feed",
-          "body_sha256": "6f6c26b603afb66a07d24599c270a0fff43e858673e6f7ac24aee140b647219a",
-          "fetched_at": "2026-12-06T19:56:46.195443+00:00",
+          "body_sha256": "7ad57f50a7289e00e1d1fe946839e369995a6d919a84f9508cfd4c8c04c8e0c1",
+          "fetched_at": "2026-12-07T15:35:40.596298+00:00",
           "http_status": 200,
           "tls_verified": true
         }
@@ -41711,8 +43067,8 @@
       "index_evidence": [
         {
           "feed_url": "https://www.ecdc.europa.eu/en/taxonomy/term/1244/feed",
-          "body_sha256": "6f6c26b603afb66a07d24599c270a0fff43e858673e6f7ac24aee140b647219a",
-          "fetched_at": "2026-12-06T19:56:46.195443+00:00",
+          "body_sha256": "7ad57f50a7289e00e1d1fe946839e369995a6d919a84f9508cfd4c8c04c8e0c1",
+          "fetched_at": "2026-12-07T15:35:40.596298+00:00",
           "http_status": 200,
           "tls_verified": true
         }
@@ -41776,8 +43132,8 @@
       "index_evidence": [
         {
           "feed_url": "https://www.ecdc.europa.eu/en/taxonomy/term/1244/feed",
-          "body_sha256": "6f6c26b603afb66a07d24599c270a0fff43e858673e6f7ac24aee140b647219a",
-          "fetched_at": "2026-12-06T19:56:46.195443+00:00",
+          "body_sha256": "7ad57f50a7289e00e1d1fe946839e369995a6d919a84f9508cfd4c8c04c8e0c1",
+          "fetched_at": "2026-12-07T15:35:40.596298+00:00",
           "http_status": 200,
           "tls_verified": true
         }
@@ -41813,70 +43169,6 @@
       "source": "ecdc",
       "section": "publications",
       "feed_url": "https://www.ecdc.europa.eu/en/taxonomy/term/1244/feed",
-      "title": "Pre-exposure prophylaxis for HIV prevention in Europe and Central Asia: Monitoring the implementation of the Dublin Declaration on partnership to fight HIV/AIDS in Europe and Central Asia: 2026 progress report (2025 data)",
-      "attribution": "European Centre for Disease Prevention and Control (ECDC)",
-      "bylines": [
-        "ECDC"
-      ],
-      "categories": [],
-      "guid": "https://www.ecdc.europa.eu/en/publications-data/pre-exposure-prophylaxis-hiv-prevention-europe-and-central-asia-monitoring-0",
-      "raw_publication_dates": [
-        "Mon, 30 Nov 2026 06:00:07 +0100"
-      ],
-      "publication_date_basis": "publisher_feed_declared_date",
-      "content_use": "metadata_and_link_only",
-      "body_stored": false,
-      "url": "https://www.ecdc.europa.eu/en/publications-data/pre-exposure-prophylaxis-hiv-prevention-europe-and-central-asia-monitoring-0",
-      "published_at": "2026-11-30",
-      "publication_date_error": null,
-      "description": "This thematic report summarises key issues and priorities for action in Europe and Central Asia on pre-exposure prophylaxis (PrEP) for HIV prevention.",
-      "description_truncated": false,
-      "description_basis": "publisher_feed_summary_verbatim",
-      "sections": [
-        "publications"
-      ],
-      "index_evidence": [
-        {
-          "feed_url": "https://www.ecdc.europa.eu/en/taxonomy/term/1244/feed",
-          "body_sha256": "6f6c26b603afb66a07d24599c270a0fff43e858673e6f7ac24aee140b647219a",
-          "fetched_at": "2026-12-06T19:56:46.195443+00:00",
-          "http_status": 200,
-          "tls_verified": true
-        }
-      ],
-      "classification": {
-        "materiality": "excluded",
-        "relevant": false,
-        "segments": [],
-        "priority": 0,
-        "category": "no_segment_match",
-        "reason": "irrelevant_for_chilean_health_executives:no_segment_match",
-        "method": "deterministic_rules_v1",
-        "ai_gate": {
-          "invoked": false,
-          "reason": "paid_ai_calls_contract_0"
-        }
-      },
-      "global_interest": {
-        "relevant": true,
-        "category": "international_study_or_trend",
-        "signals": [
-          "international_study_or_trend"
-        ],
-        "reason": "global_interest_signal",
-        "method": "direccion_global_interest_v1",
-        "source": "ecdc"
-      },
-      "publication_ready": false,
-      "paid_tier_eligible": true,
-      "status": "rejected",
-      "reason": "irrelevant_for_chilean_health_executives:no_segment_match",
-      "item_id": "266b60a8699fd26eff3b"
-    },
-    {
-      "source": "ecdc",
-      "section": "publications",
-      "feed_url": "https://www.ecdc.europa.eu/en/taxonomy/term/1244/feed",
       "title": "Joint animal and public health risk assessment of Shamonda virus in the European Union",
       "attribution": "European Centre for Disease Prevention and Control (ECDC)",
       "bylines": [
@@ -41902,8 +43194,8 @@
       "index_evidence": [
         {
           "feed_url": "https://www.ecdc.europa.eu/en/taxonomy/term/1244/feed",
-          "body_sha256": "6f6c26b603afb66a07d24599c270a0fff43e858673e6f7ac24aee140b647219a",
-          "fetched_at": "2026-12-06T19:56:46.195443+00:00",
+          "body_sha256": "7ad57f50a7289e00e1d1fe946839e369995a6d919a84f9508cfd4c8c04c8e0c1",
+          "fetched_at": "2026-12-07T15:35:40.596298+00:00",
           "http_status": 200,
           "tls_verified": true
         }
@@ -41964,8 +43256,8 @@
       "index_evidence": [
         {
           "feed_url": "https://www.ecdc.europa.eu/en/taxonomy/term/1244/feed",
-          "body_sha256": "6f6c26b603afb66a07d24599c270a0fff43e858673e6f7ac24aee140b647219a",
-          "fetched_at": "2026-12-06T19:56:46.195443+00:00",
+          "body_sha256": "7ad57f50a7289e00e1d1fe946839e369995a6d919a84f9508cfd4c8c04c8e0c1",
+          "fetched_at": "2026-12-07T15:35:40.596298+00:00",
           "http_status": 200,
           "tls_verified": true
         }
@@ -42026,8 +43318,8 @@
       "index_evidence": [
         {
           "feed_url": "https://www.ecdc.europa.eu/en/taxonomy/term/1244/feed",
-          "body_sha256": "6f6c26b603afb66a07d24599c270a0fff43e858673e6f7ac24aee140b647219a",
-          "fetched_at": "2026-12-06T19:56:46.195443+00:00",
+          "body_sha256": "7ad57f50a7289e00e1d1fe946839e369995a6d919a84f9508cfd4c8c04c8e0c1",
+          "fetched_at": "2026-12-07T15:35:40.596298+00:00",
           "http_status": 200,
           "tls_verified": true
         }
@@ -42091,7 +43383,7 @@
         {
           "feed_url": "https://www.ecdc.europa.eu/en/taxonomy/term/1307/feed",
           "body_sha256": "58cbbf3f305a70d4eedff5554cafa1cc70fd7a5d266c2a1c4528598a72c82020",
-          "fetched_at": "2026-12-06T19:56:45.084495+00:00",
+          "fetched_at": "2026-12-07T15:35:39.481101+00:00",
           "http_status": 200,
           "tls_verified": true
         }
@@ -42153,7 +43445,7 @@
         {
           "feed_url": "https://www.ecdc.europa.eu/en/taxonomy/term/1307/feed",
           "body_sha256": "58cbbf3f305a70d4eedff5554cafa1cc70fd7a5d266c2a1c4528598a72c82020",
-          "fetched_at": "2026-12-06T19:56:45.084495+00:00",
+          "fetched_at": "2026-12-07T15:35:39.481101+00:00",
           "http_status": 200,
           "tls_verified": true
         }
@@ -42215,7 +43507,7 @@
         {
           "feed_url": "https://www.ecdc.europa.eu/en/taxonomy/term/1307/feed",
           "body_sha256": "58cbbf3f305a70d4eedff5554cafa1cc70fd7a5d266c2a1c4528598a72c82020",
-          "fetched_at": "2026-12-06T19:56:45.084495+00:00",
+          "fetched_at": "2026-12-07T15:35:39.481101+00:00",
           "http_status": 200,
           "tls_verified": true
         }
@@ -42277,7 +43569,7 @@
         {
           "feed_url": "https://www.ecdc.europa.eu/en/taxonomy/term/1307/feed",
           "body_sha256": "58cbbf3f305a70d4eedff5554cafa1cc70fd7a5d266c2a1c4528598a72c82020",
-          "fetched_at": "2026-12-06T19:56:45.084495+00:00",
+          "fetched_at": "2026-12-07T15:35:39.481101+00:00",
           "http_status": 200,
           "tls_verified": true
         }
@@ -42339,7 +43631,7 @@
         {
           "feed_url": "https://www.ecdc.europa.eu/en/taxonomy/term/1307/feed",
           "body_sha256": "58cbbf3f305a70d4eedff5554cafa1cc70fd7a5d266c2a1c4528598a72c82020",
-          "fetched_at": "2026-12-06T19:56:45.084495+00:00",
+          "fetched_at": "2026-12-07T15:35:39.481101+00:00",
           "http_status": 200,
           "tls_verified": true
         }
@@ -42401,7 +43693,7 @@
         {
           "feed_url": "https://www.ecdc.europa.eu/en/taxonomy/term/1307/feed",
           "body_sha256": "58cbbf3f305a70d4eedff5554cafa1cc70fd7a5d266c2a1c4528598a72c82020",
-          "fetched_at": "2026-12-06T19:56:45.084495+00:00",
+          "fetched_at": "2026-12-07T15:35:39.481101+00:00",
           "http_status": 200,
           "tls_verified": true
         }
@@ -42465,7 +43757,7 @@
         {
           "feed_url": "https://www.ecdc.europa.eu/en/taxonomy/term/1307/feed",
           "body_sha256": "58cbbf3f305a70d4eedff5554cafa1cc70fd7a5d266c2a1c4528598a72c82020",
-          "fetched_at": "2026-12-06T19:56:45.084495+00:00",
+          "fetched_at": "2026-12-07T15:35:39.481101+00:00",
           "http_status": 200,
           "tls_verified": true
         }
@@ -42527,7 +43819,7 @@
         {
           "feed_url": "https://www.ecdc.europa.eu/en/taxonomy/term/1307/feed",
           "body_sha256": "58cbbf3f305a70d4eedff5554cafa1cc70fd7a5d266c2a1c4528598a72c82020",
-          "fetched_at": "2026-12-06T19:56:45.084495+00:00",
+          "fetched_at": "2026-12-07T15:35:39.481101+00:00",
           "http_status": 200,
           "tls_verified": true
         }
@@ -42589,7 +43881,7 @@
         {
           "feed_url": "https://www.ecdc.europa.eu/en/taxonomy/term/1307/feed",
           "body_sha256": "58cbbf3f305a70d4eedff5554cafa1cc70fd7a5d266c2a1c4528598a72c82020",
-          "fetched_at": "2026-12-06T19:56:45.084495+00:00",
+          "fetched_at": "2026-12-07T15:35:39.481101+00:00",
           "http_status": 200,
           "tls_verified": true
         }
@@ -42630,6 +43922,202 @@
       "source": "ec_health",
       "section": "latest_updates",
       "feed_url": "https://health.ec.europa.eu/node/2/rss_en",
+      "title": "New Field Safety Corrective Action form – FSCA 4.0 PDF mandatory from 1st April 2027",
+      "attribution": "European Commission – Public Health (DG SANTE)",
+      "bylines": [],
+      "categories": [
+        "Directorate-General for Health and Food Safety",
+        "Medical Devices - Sector",
+        "News announcement",
+        "News article",
+        "medical device"
+      ],
+      "guid": "https://health.ec.europa.eu/medical-devices-sector/new-regulations/guidance-mdcg-endorsed-documents-and-other-guidance/pmsv-reporting-forms_en#fsca-pdf-40",
+      "raw_publication_dates": [
+        "Mon, 07 Dec 2026 00:00:00 +0100"
+      ],
+      "publication_date_basis": "publisher_feed_declared_date",
+      "content_use": "metadata_and_link_only",
+      "body_stored": false,
+      "url": "https://health.ec.europa.eu/medical-devices-sector/new-regulations/guidance-mdcg-endorsed-documents-and-other-guidance/pmsv-reporting-forms_en",
+      "published_at": "2026-12-07",
+      "publication_date_error": null,
+      "description": "New Field Safety Corrective Action form – FSCA 4.0 PDF mandatory from 1st April 2027",
+      "description_truncated": false,
+      "description_basis": "publisher_feed_summary_verbatim",
+      "sections": [
+        "latest_updates"
+      ],
+      "index_evidence": [
+        {
+          "feed_url": "https://health.ec.europa.eu/node/2/rss_en",
+          "body_sha256": "9cea7f4e9abafee9cf83f2053c5c8fc964e26933d31b855e25b9c8d7b5d1d523",
+          "fetched_at": "2026-12-07T15:35:43.007673+00:00",
+          "http_status": 200,
+          "tls_verified": true
+        }
+      ],
+      "classification": {
+        "materiality": "excluded",
+        "relevant": false,
+        "segments": [],
+        "priority": 0,
+        "category": "safety_alert_or_recall",
+        "reason": "not_global_interest:safety_alert_or_recall",
+        "method": "direccion_global_interest_v1",
+        "ai_gate": {
+          "invoked": false,
+          "reason": "paid_ai_calls_contract_0"
+        }
+      },
+      "global_interest": {
+        "relevant": false,
+        "category": "safety_alert_or_recall",
+        "signals": [],
+        "reason": "not_global_interest:safety_alert_or_recall",
+        "method": "direccion_global_interest_v1",
+        "source": "ec_health"
+      },
+      "publication_ready": false,
+      "paid_tier_eligible": true,
+      "status": "rejected",
+      "reason": "not_global_interest:safety_alert_or_recall",
+      "item_id": "8803465c02e897900e74"
+    },
+    {
+      "source": "ec_health",
+      "section": "latest_updates",
+      "feed_url": "https://health.ec.europa.eu/node/2/rss_en",
+      "title": "SCHEER - Final Opinion on an environmental quality standard for copper in surface waters under the Water Framework Directive",
+      "attribution": "European Commission – Public Health (DG SANTE)",
+      "bylines": [],
+      "categories": [
+        "Directorate-General for Health and Food Safety",
+        "News announcement",
+        "Scientific committees",
+        "scientific committee (EU)"
+      ],
+      "guid": "https://health.ec.europa.eu/latest-updates/scheer-final-opinion-environmental-quality-standard-copper-surface-waters-under-water-framework-2026-12-07_en",
+      "raw_publication_dates": [
+        "Mon, 07 Dec 2026 00:00:00 +0100"
+      ],
+      "publication_date_basis": "publisher_feed_declared_date",
+      "content_use": "metadata_and_link_only",
+      "body_stored": false,
+      "url": "https://health.ec.europa.eu/latest-updates/scheer-final-opinion-environmental-quality-standard-copper-surface-waters-under-water-framework-2026-12-07_en",
+      "published_at": "2026-12-07",
+      "publication_date_error": null,
+      "description": "SCHEER - Final Opinion on an environmental quality standard for copper in surface waters under the Water Framework Directive",
+      "description_truncated": false,
+      "description_basis": "publisher_feed_summary_verbatim",
+      "sections": [
+        "latest_updates"
+      ],
+      "index_evidence": [
+        {
+          "feed_url": "https://health.ec.europa.eu/node/2/rss_en",
+          "body_sha256": "9cea7f4e9abafee9cf83f2053c5c8fc964e26933d31b855e25b9c8d7b5d1d523",
+          "fetched_at": "2026-12-07T15:35:43.007673+00:00",
+          "http_status": 200,
+          "tls_verified": true
+        }
+      ],
+      "classification": {
+        "materiality": "excluded",
+        "relevant": false,
+        "segments": [],
+        "priority": 0,
+        "category": "no_segment_match",
+        "reason": "irrelevant_for_chilean_health_executives:no_segment_match",
+        "method": "deterministic_rules_v1",
+        "ai_gate": {
+          "invoked": false,
+          "reason": "paid_ai_calls_contract_0"
+        }
+      },
+      "global_interest": {
+        "relevant": false,
+        "category": "no_global_interest_signal",
+        "signals": [],
+        "reason": "not_global_interest:no_global_interest_signal",
+        "method": "direccion_global_interest_v1",
+        "source": "ec_health"
+      },
+      "publication_ready": false,
+      "paid_tier_eligible": true,
+      "status": "rejected",
+      "reason": "irrelevant_for_chilean_health_executives:no_segment_match",
+      "item_id": "f140c74591ce3f0f53b6"
+    },
+    {
+      "source": "ec_health",
+      "section": "latest_updates",
+      "feed_url": "https://health.ec.europa.eu/node/2/rss_en",
+      "title": "Commission officially launched the RAMP UP initiative",
+      "attribution": "European Commission – Public Health (DG SANTE)",
+      "bylines": [],
+      "categories": [
+        "Health Emergency Preparedness and Response (HERA)",
+        "Health Emergency Preparedness and Response Authority",
+        "News announcement",
+        "preparedness"
+      ],
+      "guid": "https://health.ec.europa.eu/latest-updates/commission-officially-launched-ramp-initiative-2026-12-07_en",
+      "raw_publication_dates": [
+        "Mon, 07 Dec 2026 00:00:00 +0100"
+      ],
+      "publication_date_basis": "publisher_feed_declared_date",
+      "content_use": "metadata_and_link_only",
+      "body_stored": false,
+      "url": "https://health.ec.europa.eu/latest-updates/commission-officially-launched-ramp-initiative-2026-12-07_en",
+      "published_at": "2026-12-07",
+      "publication_date_error": null,
+      "description": "Commission officially launched the RAMP UP initiative",
+      "description_truncated": false,
+      "description_basis": "publisher_feed_summary_verbatim",
+      "sections": [
+        "latest_updates"
+      ],
+      "index_evidence": [
+        {
+          "feed_url": "https://health.ec.europa.eu/node/2/rss_en",
+          "body_sha256": "9cea7f4e9abafee9cf83f2053c5c8fc964e26933d31b855e25b9c8d7b5d1d523",
+          "fetched_at": "2026-12-07T15:35:43.007673+00:00",
+          "http_status": 200,
+          "tls_verified": true
+        }
+      ],
+      "classification": {
+        "materiality": "excluded",
+        "relevant": false,
+        "segments": [],
+        "priority": 0,
+        "category": "no_segment_match",
+        "reason": "irrelevant_for_chilean_health_executives:no_segment_match",
+        "method": "deterministic_rules_v1",
+        "ai_gate": {
+          "invoked": false,
+          "reason": "paid_ai_calls_contract_0"
+        }
+      },
+      "global_interest": {
+        "relevant": false,
+        "category": "no_global_interest_signal",
+        "signals": [],
+        "reason": "not_global_interest:no_global_interest_signal",
+        "method": "direccion_global_interest_v1",
+        "source": "ec_health"
+      },
+      "publication_ready": false,
+      "paid_tier_eligible": true,
+      "status": "rejected",
+      "reason": "irrelevant_for_chilean_health_executives:no_segment_match",
+      "item_id": "347ed660fc36d71a97cb"
+    },
+    {
+      "source": "ec_health",
+      "section": "latest_updates",
+      "feed_url": "https://health.ec.europa.eu/node/2/rss_en",
       "title": "SCHEER - Minutes of the Working Group meeting on Brain stimulators of 17 November 2026",
       "attribution": "European Commission – Public Health (DG SANTE)",
       "bylines": [],
@@ -42658,8 +44146,8 @@
       "index_evidence": [
         {
           "feed_url": "https://health.ec.europa.eu/node/2/rss_en",
-          "body_sha256": "2db6e6a0eff506102d0b9a96d85711651113fd6b6ae8960a8923ddb6dc9ecfef",
-          "fetched_at": "2026-12-06T19:56:48.515050+00:00",
+          "body_sha256": "9cea7f4e9abafee9cf83f2053c5c8fc964e26933d31b855e25b9c8d7b5d1d523",
+          "fetched_at": "2026-12-07T15:35:43.007673+00:00",
           "http_status": 200,
           "tls_verified": true
         }
@@ -42724,8 +44212,8 @@
       "index_evidence": [
         {
           "feed_url": "https://health.ec.europa.eu/node/2/rss_en",
-          "body_sha256": "2db6e6a0eff506102d0b9a96d85711651113fd6b6ae8960a8923ddb6dc9ecfef",
-          "fetched_at": "2026-12-06T19:56:48.515050+00:00",
+          "body_sha256": "9cea7f4e9abafee9cf83f2053c5c8fc964e26933d31b855e25b9c8d7b5d1d523",
+          "fetched_at": "2026-12-07T15:35:43.007673+00:00",
           "http_status": 200,
           "tls_verified": true
         }
@@ -42791,8 +44279,8 @@
       "index_evidence": [
         {
           "feed_url": "https://health.ec.europa.eu/node/2/rss_en",
-          "body_sha256": "2db6e6a0eff506102d0b9a96d85711651113fd6b6ae8960a8923ddb6dc9ecfef",
-          "fetched_at": "2026-12-06T19:56:48.515050+00:00",
+          "body_sha256": "9cea7f4e9abafee9cf83f2053c5c8fc964e26933d31b855e25b9c8d7b5d1d523",
+          "fetched_at": "2026-12-07T15:35:43.007673+00:00",
           "http_status": 200,
           "tls_verified": true
         }
@@ -42865,8 +44353,8 @@
       "index_evidence": [
         {
           "feed_url": "https://health.ec.europa.eu/node/2/rss_en",
-          "body_sha256": "2db6e6a0eff506102d0b9a96d85711651113fd6b6ae8960a8923ddb6dc9ecfef",
-          "fetched_at": "2026-12-06T19:56:48.515050+00:00",
+          "body_sha256": "9cea7f4e9abafee9cf83f2053c5c8fc964e26933d31b855e25b9c8d7b5d1d523",
+          "fetched_at": "2026-12-07T15:35:43.007673+00:00",
           "http_status": 200,
           "tls_verified": true
         }
@@ -42937,8 +44425,8 @@
       "index_evidence": [
         {
           "feed_url": "https://health.ec.europa.eu/node/2/rss_en",
-          "body_sha256": "2db6e6a0eff506102d0b9a96d85711651113fd6b6ae8960a8923ddb6dc9ecfef",
-          "fetched_at": "2026-12-06T19:56:48.515050+00:00",
+          "body_sha256": "9cea7f4e9abafee9cf83f2053c5c8fc964e26933d31b855e25b9c8d7b5d1d523",
+          "fetched_at": "2026-12-07T15:35:43.007673+00:00",
           "http_status": 200,
           "tls_verified": true
         }
@@ -43011,8 +44499,8 @@
       "index_evidence": [
         {
           "feed_url": "https://health.ec.europa.eu/node/2/rss_en",
-          "body_sha256": "2db6e6a0eff506102d0b9a96d85711651113fd6b6ae8960a8923ddb6dc9ecfef",
-          "fetched_at": "2026-12-06T19:56:48.515050+00:00",
+          "body_sha256": "9cea7f4e9abafee9cf83f2053c5c8fc964e26933d31b855e25b9c8d7b5d1d523",
+          "fetched_at": "2026-12-07T15:35:43.007673+00:00",
           "http_status": 200,
           "tls_verified": true
         }
@@ -43079,8 +44567,8 @@
       "index_evidence": [
         {
           "feed_url": "https://health.ec.europa.eu/node/2/rss_en",
-          "body_sha256": "2db6e6a0eff506102d0b9a96d85711651113fd6b6ae8960a8923ddb6dc9ecfef",
-          "fetched_at": "2026-12-06T19:56:48.515050+00:00",
+          "body_sha256": "9cea7f4e9abafee9cf83f2053c5c8fc964e26933d31b855e25b9c8d7b5d1d523",
+          "fetched_at": "2026-12-07T15:35:43.007673+00:00",
           "http_status": 200,
           "tls_verified": true
         }
@@ -43148,8 +44636,8 @@
       "index_evidence": [
         {
           "feed_url": "https://health.ec.europa.eu/node/2/rss_en",
-          "body_sha256": "2db6e6a0eff506102d0b9a96d85711651113fd6b6ae8960a8923ddb6dc9ecfef",
-          "fetched_at": "2026-12-06T19:56:48.515050+00:00",
+          "body_sha256": "9cea7f4e9abafee9cf83f2053c5c8fc964e26933d31b855e25b9c8d7b5d1d523",
+          "fetched_at": "2026-12-07T15:35:43.007673+00:00",
           "http_status": 200,
           "tls_verified": true
         }
@@ -43221,8 +44709,8 @@
       "index_evidence": [
         {
           "feed_url": "https://health.ec.europa.eu/node/2/rss_en",
-          "body_sha256": "2db6e6a0eff506102d0b9a96d85711651113fd6b6ae8960a8923ddb6dc9ecfef",
-          "fetched_at": "2026-12-06T19:56:48.515050+00:00",
+          "body_sha256": "9cea7f4e9abafee9cf83f2053c5c8fc964e26933d31b855e25b9c8d7b5d1d523",
+          "fetched_at": "2026-12-07T15:35:43.007673+00:00",
           "http_status": 200,
           "tls_verified": true
         }
@@ -43294,8 +44782,8 @@
       "index_evidence": [
         {
           "feed_url": "https://health.ec.europa.eu/node/2/rss_en",
-          "body_sha256": "2db6e6a0eff506102d0b9a96d85711651113fd6b6ae8960a8923ddb6dc9ecfef",
-          "fetched_at": "2026-12-06T19:56:48.515050+00:00",
+          "body_sha256": "9cea7f4e9abafee9cf83f2053c5c8fc964e26933d31b855e25b9c8d7b5d1d523",
+          "fetched_at": "2026-12-07T15:35:43.007673+00:00",
           "http_status": 200,
           "tls_verified": true
         }
@@ -43360,8 +44848,8 @@
       "index_evidence": [
         {
           "feed_url": "https://health.ec.europa.eu/node/2/rss_en",
-          "body_sha256": "2db6e6a0eff506102d0b9a96d85711651113fd6b6ae8960a8923ddb6dc9ecfef",
-          "fetched_at": "2026-12-06T19:56:48.515050+00:00",
+          "body_sha256": "9cea7f4e9abafee9cf83f2053c5c8fc964e26933d31b855e25b9c8d7b5d1d523",
+          "fetched_at": "2026-12-07T15:35:43.007673+00:00",
           "http_status": 200,
           "tls_verified": true
         }
@@ -43433,8 +44921,8 @@
       "index_evidence": [
         {
           "feed_url": "https://health.ec.europa.eu/node/2/rss_en",
-          "body_sha256": "2db6e6a0eff506102d0b9a96d85711651113fd6b6ae8960a8923ddb6dc9ecfef",
-          "fetched_at": "2026-12-06T19:56:48.515050+00:00",
+          "body_sha256": "9cea7f4e9abafee9cf83f2053c5c8fc964e26933d31b855e25b9c8d7b5d1d523",
+          "fetched_at": "2026-12-07T15:35:43.007673+00:00",
           "http_status": 200,
           "tls_verified": true
         }
@@ -43498,8 +44986,8 @@
       "index_evidence": [
         {
           "feed_url": "https://health.ec.europa.eu/node/2/rss_en",
-          "body_sha256": "2db6e6a0eff506102d0b9a96d85711651113fd6b6ae8960a8923ddb6dc9ecfef",
-          "fetched_at": "2026-12-06T19:56:48.515050+00:00",
+          "body_sha256": "9cea7f4e9abafee9cf83f2053c5c8fc964e26933d31b855e25b9c8d7b5d1d523",
+          "fetched_at": "2026-12-07T15:35:43.007673+00:00",
           "http_status": 200,
           "tls_verified": true
         }
@@ -43571,8 +45059,8 @@
       "index_evidence": [
         {
           "feed_url": "https://health.ec.europa.eu/node/2/rss_en",
-          "body_sha256": "2db6e6a0eff506102d0b9a96d85711651113fd6b6ae8960a8923ddb6dc9ecfef",
-          "fetched_at": "2026-12-06T19:56:48.515050+00:00",
+          "body_sha256": "9cea7f4e9abafee9cf83f2053c5c8fc964e26933d31b855e25b9c8d7b5d1d523",
+          "fetched_at": "2026-12-07T15:35:43.007673+00:00",
           "http_status": 200,
           "tls_verified": true
         }
@@ -43645,8 +45133,8 @@
       "index_evidence": [
         {
           "feed_url": "https://health.ec.europa.eu/node/2/rss_en",
-          "body_sha256": "2db6e6a0eff506102d0b9a96d85711651113fd6b6ae8960a8923ddb6dc9ecfef",
-          "fetched_at": "2026-12-06T19:56:48.515050+00:00",
+          "body_sha256": "9cea7f4e9abafee9cf83f2053c5c8fc964e26933d31b855e25b9c8d7b5d1d523",
+          "fetched_at": "2026-12-07T15:35:43.007673+00:00",
           "http_status": 200,
           "tls_verified": true
         }
@@ -43713,8 +45201,8 @@
       "index_evidence": [
         {
           "feed_url": "https://health.ec.europa.eu/node/2/rss_en",
-          "body_sha256": "2db6e6a0eff506102d0b9a96d85711651113fd6b6ae8960a8923ddb6dc9ecfef",
-          "fetched_at": "2026-12-06T19:56:48.515050+00:00",
+          "body_sha256": "9cea7f4e9abafee9cf83f2053c5c8fc964e26933d31b855e25b9c8d7b5d1d523",
+          "fetched_at": "2026-12-07T15:35:43.007673+00:00",
           "http_status": 200,
           "tls_verified": true
         }
@@ -43780,8 +45268,8 @@
       "index_evidence": [
         {
           "feed_url": "https://health.ec.europa.eu/node/2/rss_en",
-          "body_sha256": "2db6e6a0eff506102d0b9a96d85711651113fd6b6ae8960a8923ddb6dc9ecfef",
-          "fetched_at": "2026-12-06T19:56:48.515050+00:00",
+          "body_sha256": "9cea7f4e9abafee9cf83f2053c5c8fc964e26933d31b855e25b9c8d7b5d1d523",
+          "fetched_at": "2026-12-07T15:35:43.007673+00:00",
           "http_status": 200,
           "tls_verified": true
         }
@@ -43846,8 +45334,8 @@
       "index_evidence": [
         {
           "feed_url": "https://health.ec.europa.eu/node/2/rss_en",
-          "body_sha256": "2db6e6a0eff506102d0b9a96d85711651113fd6b6ae8960a8923ddb6dc9ecfef",
-          "fetched_at": "2026-12-06T19:56:48.515050+00:00",
+          "body_sha256": "9cea7f4e9abafee9cf83f2053c5c8fc964e26933d31b855e25b9c8d7b5d1d523",
+          "fetched_at": "2026-12-07T15:35:43.007673+00:00",
           "http_status": 200,
           "tls_verified": true
         }
@@ -43919,8 +45407,8 @@
       "index_evidence": [
         {
           "feed_url": "https://health.ec.europa.eu/node/2/rss_en",
-          "body_sha256": "2db6e6a0eff506102d0b9a96d85711651113fd6b6ae8960a8923ddb6dc9ecfef",
-          "fetched_at": "2026-12-06T19:56:48.515050+00:00",
+          "body_sha256": "9cea7f4e9abafee9cf83f2053c5c8fc964e26933d31b855e25b9c8d7b5d1d523",
+          "fetched_at": "2026-12-07T15:35:43.007673+00:00",
           "http_status": 200,
           "tls_verified": true
         }
@@ -43984,8 +45472,8 @@
       "index_evidence": [
         {
           "feed_url": "https://health.ec.europa.eu/node/2/rss_en",
-          "body_sha256": "2db6e6a0eff506102d0b9a96d85711651113fd6b6ae8960a8923ddb6dc9ecfef",
-          "fetched_at": "2026-12-06T19:56:48.515050+00:00",
+          "body_sha256": "9cea7f4e9abafee9cf83f2053c5c8fc964e26933d31b855e25b9c8d7b5d1d523",
+          "fetched_at": "2026-12-07T15:35:43.007673+00:00",
           "http_status": 200,
           "tls_verified": true
         }
@@ -44051,8 +45539,8 @@
       "index_evidence": [
         {
           "feed_url": "https://health.ec.europa.eu/node/2/rss_en",
-          "body_sha256": "2db6e6a0eff506102d0b9a96d85711651113fd6b6ae8960a8923ddb6dc9ecfef",
-          "fetched_at": "2026-12-06T19:56:48.515050+00:00",
+          "body_sha256": "9cea7f4e9abafee9cf83f2053c5c8fc964e26933d31b855e25b9c8d7b5d1d523",
+          "fetched_at": "2026-12-07T15:35:43.007673+00:00",
           "http_status": 200,
           "tls_verified": true
         }
@@ -44117,8 +45605,8 @@
       "index_evidence": [
         {
           "feed_url": "https://health.ec.europa.eu/node/2/rss_en",
-          "body_sha256": "2db6e6a0eff506102d0b9a96d85711651113fd6b6ae8960a8923ddb6dc9ecfef",
-          "fetched_at": "2026-12-06T19:56:48.515050+00:00",
+          "body_sha256": "9cea7f4e9abafee9cf83f2053c5c8fc964e26933d31b855e25b9c8d7b5d1d523",
+          "fetched_at": "2026-12-07T15:35:43.007673+00:00",
           "http_status": 200,
           "tls_verified": true
         }
@@ -44188,8 +45676,8 @@
       "index_evidence": [
         {
           "feed_url": "https://health.ec.europa.eu/node/2/rss_en",
-          "body_sha256": "2db6e6a0eff506102d0b9a96d85711651113fd6b6ae8960a8923ddb6dc9ecfef",
-          "fetched_at": "2026-12-06T19:56:48.515050+00:00",
+          "body_sha256": "9cea7f4e9abafee9cf83f2053c5c8fc964e26933d31b855e25b9c8d7b5d1d523",
+          "fetched_at": "2026-12-07T15:35:43.007673+00:00",
           "http_status": 200,
           "tls_verified": true
         }
@@ -44258,8 +45746,8 @@
       "index_evidence": [
         {
           "feed_url": "https://health.ec.europa.eu/node/2/rss_en",
-          "body_sha256": "2db6e6a0eff506102d0b9a96d85711651113fd6b6ae8960a8923ddb6dc9ecfef",
-          "fetched_at": "2026-12-06T19:56:48.515050+00:00",
+          "body_sha256": "9cea7f4e9abafee9cf83f2053c5c8fc964e26933d31b855e25b9c8d7b5d1d523",
+          "fetched_at": "2026-12-07T15:35:43.007673+00:00",
           "http_status": 200,
           "tls_verified": true
         }
@@ -44325,8 +45813,8 @@
       "index_evidence": [
         {
           "feed_url": "https://health.ec.europa.eu/node/2/rss_en",
-          "body_sha256": "2db6e6a0eff506102d0b9a96d85711651113fd6b6ae8960a8923ddb6dc9ecfef",
-          "fetched_at": "2026-12-06T19:56:48.515050+00:00",
+          "body_sha256": "9cea7f4e9abafee9cf83f2053c5c8fc964e26933d31b855e25b9c8d7b5d1d523",
+          "fetched_at": "2026-12-07T15:35:43.007673+00:00",
           "http_status": 200,
           "tls_verified": true
         }
@@ -44392,8 +45880,8 @@
       "index_evidence": [
         {
           "feed_url": "https://health.ec.europa.eu/node/2/rss_en",
-          "body_sha256": "2db6e6a0eff506102d0b9a96d85711651113fd6b6ae8960a8923ddb6dc9ecfef",
-          "fetched_at": "2026-12-06T19:56:48.515050+00:00",
+          "body_sha256": "9cea7f4e9abafee9cf83f2053c5c8fc964e26933d31b855e25b9c8d7b5d1d523",
+          "fetched_at": "2026-12-07T15:35:43.007673+00:00",
           "http_status": 200,
           "tls_verified": true
         }
@@ -44457,8 +45945,8 @@
       "index_evidence": [
         {
           "feed_url": "https://health.ec.europa.eu/node/2/rss_en",
-          "body_sha256": "2db6e6a0eff506102d0b9a96d85711651113fd6b6ae8960a8923ddb6dc9ecfef",
-          "fetched_at": "2026-12-06T19:56:48.515050+00:00",
+          "body_sha256": "9cea7f4e9abafee9cf83f2053c5c8fc964e26933d31b855e25b9c8d7b5d1d523",
+          "fetched_at": "2026-12-07T15:35:43.007673+00:00",
           "http_status": 200,
           "tls_verified": true
         }
@@ -44489,211 +45977,6 @@
       "status": "rejected",
       "reason": "irrelevant_for_chilean_health_executives:no_segment_match",
       "item_id": "1cd898ffcd669451e869"
-    },
-    {
-      "source": "ec_health",
-      "section": "latest_updates",
-      "feed_url": "https://health.ec.europa.eu/node/2/rss_en",
-      "title": "SCCS - Minutes of the Working Group meeting on Cosmetic Ingredients of 27 October 2026",
-      "attribution": "European Commission – Public Health (DG SANTE)",
-      "bylines": [],
-      "categories": [
-        "Directorate-General for Health and Food Safety",
-        "News announcement",
-        "Scientific committees",
-        "scientific committee (EU)"
-      ],
-      "guid": "https://health.ec.europa.eu/latest-updates/sccs-minutes-working-group-meeting-cosmetic-ingredients-27-october-2026-2026-11-13_en",
-      "raw_publication_dates": [
-        "Fri, 13 Nov 2026 00:00:00 +0100"
-      ],
-      "publication_date_basis": "publisher_feed_declared_date",
-      "content_use": "metadata_and_link_only",
-      "body_stored": false,
-      "url": "https://health.ec.europa.eu/latest-updates/sccs-minutes-working-group-meeting-cosmetic-ingredients-27-october-2026-2026-11-13_en",
-      "published_at": "2026-11-13",
-      "publication_date_error": null,
-      "description": "SCCS - Minutes of the Working Group meeting on Cosmetic Ingredients of 27 October 2026",
-      "description_truncated": false,
-      "description_basis": "publisher_feed_summary_verbatim",
-      "sections": [
-        "latest_updates"
-      ],
-      "index_evidence": [
-        {
-          "feed_url": "https://health.ec.europa.eu/node/2/rss_en",
-          "body_sha256": "2db6e6a0eff506102d0b9a96d85711651113fd6b6ae8960a8923ddb6dc9ecfef",
-          "fetched_at": "2026-12-06T19:56:48.515050+00:00",
-          "http_status": 200,
-          "tls_verified": true
-        }
-      ],
-      "classification": {
-        "materiality": "excluded",
-        "relevant": false,
-        "segments": [],
-        "priority": 0,
-        "category": "out_of_scope_consumer_product",
-        "reason": "irrelevant_for_chilean_health_executives:out_of_scope_consumer_product",
-        "method": "deterministic_rules_v1",
-        "ai_gate": {
-          "invoked": false,
-          "reason": "paid_ai_calls_contract_0"
-        }
-      },
-      "global_interest": {
-        "relevant": false,
-        "category": "no_global_interest_signal",
-        "signals": [],
-        "reason": "not_global_interest:no_global_interest_signal",
-        "method": "direccion_global_interest_v1",
-        "source": "ec_health"
-      },
-      "publication_ready": false,
-      "paid_tier_eligible": true,
-      "status": "rejected",
-      "reason": "irrelevant_for_chilean_health_executives:out_of_scope_consumer_product",
-      "item_id": "36ba90aac83f43909b3f"
-    },
-    {
-      "source": "ec_health",
-      "section": "latest_updates",
-      "feed_url": "https://health.ec.europa.eu/node/2/rss_en",
-      "title": "Agenda - SoHO Coordination Board (SCB) (26-27 November 2026)",
-      "attribution": "European Commission – Public Health (DG SANTE)",
-      "bylines": [],
-      "categories": [
-        "Blood, tissues, cells and organs",
-        "Directorate-General for Health and Food Safety",
-        "News announcement",
-        "substances of human origin"
-      ],
-      "guid": "https://health.ec.europa.eu/latest-updates/agenda-soho-coordination-board-scb-26-27-november-2026-2026-11-13_en",
-      "raw_publication_dates": [
-        "Fri, 13 Nov 2026 00:00:00 +0100"
-      ],
-      "publication_date_basis": "publisher_feed_declared_date",
-      "content_use": "metadata_and_link_only",
-      "body_stored": false,
-      "url": "https://health.ec.europa.eu/latest-updates/agenda-soho-coordination-board-scb-26-27-november-2026-2026-11-13_en",
-      "published_at": "2026-11-13",
-      "publication_date_error": null,
-      "description": "Agenda - SoHO Coordination Board (SCB) (26-27 November 2026)",
-      "description_truncated": false,
-      "description_basis": "publisher_feed_summary_verbatim",
-      "sections": [
-        "latest_updates"
-      ],
-      "index_evidence": [
-        {
-          "feed_url": "https://health.ec.europa.eu/node/2/rss_en",
-          "body_sha256": "2db6e6a0eff506102d0b9a96d85711651113fd6b6ae8960a8923ddb6dc9ecfef",
-          "fetched_at": "2026-12-06T19:56:48.515050+00:00",
-          "http_status": 200,
-          "tls_verified": true
-        }
-      ],
-      "classification": {
-        "materiality": "excluded",
-        "relevant": false,
-        "segments": [],
-        "priority": 0,
-        "category": "institutional_routine",
-        "reason": "irrelevant_for_chilean_health_executives:institutional_routine",
-        "method": "deterministic_rules_v1",
-        "ai_gate": {
-          "invoked": false,
-          "reason": "paid_ai_calls_contract_0"
-        }
-      },
-      "global_interest": {
-        "relevant": false,
-        "category": "no_global_interest_signal",
-        "signals": [],
-        "reason": "not_global_interest:no_global_interest_signal",
-        "method": "direccion_global_interest_v1",
-        "source": "ec_health"
-      },
-      "publication_ready": false,
-      "paid_tier_eligible": true,
-      "status": "rejected",
-      "reason": "irrelevant_for_chilean_health_executives:institutional_routine",
-      "item_id": "3188cd4b907881275fa3"
-    },
-    {
-      "source": "ec_health",
-      "section": "latest_updates",
-      "feed_url": "https://health.ec.europa.eu/node/2/rss_en",
-      "title": "Watch it back! Webinar on pilot coordinated assessment for medical devices",
-      "attribution": "European Commission – Public Health (DG SANTE)",
-      "bylines": [],
-      "categories": [
-        "Directorate-General for Health and Food Safety",
-        "Home page",
-        "Medical Devices - Clinical investigation",
-        "Medical Devices - Dialogue between interested parties",
-        "Medical Devices - EUDAMED",
-        "Medical Devices - Expert Panels",
-        "Medical Devices - In Vitro Diagnostics",
-        "Medical Devices - New regulations",
-        "Medical Devices - Sector",
-        "Medical Devices - Topics of Interest",
-        "News announcement",
-        "medical device"
-      ],
-      "guid": "https://ec.europa.eu/newsroom/sante/newsletter-archives/81425",
-      "raw_publication_dates": [
-        "Fri, 13 Nov 2026 00:00:00 +0100"
-      ],
-      "publication_date_basis": "publisher_feed_declared_date",
-      "content_use": "metadata_and_link_only",
-      "body_stored": false,
-      "url": "https://ec.europa.eu/newsroom/sante/newsletter-archives/81425",
-      "published_at": "2026-11-13",
-      "publication_date_error": null,
-      "description": "Watch it back! Webinar on pilot coordinated assessment for medical devices",
-      "description_truncated": false,
-      "description_basis": "publisher_feed_summary_verbatim",
-      "sections": [
-        "latest_updates"
-      ],
-      "index_evidence": [
-        {
-          "feed_url": "https://health.ec.europa.eu/node/2/rss_en",
-          "body_sha256": "2db6e6a0eff506102d0b9a96d85711651113fd6b6ae8960a8923ddb6dc9ecfef",
-          "fetched_at": "2026-12-06T19:56:48.515050+00:00",
-          "http_status": 200,
-          "tls_verified": true
-        }
-      ],
-      "classification": {
-        "materiality": "excluded",
-        "relevant": false,
-        "segments": [],
-        "priority": 0,
-        "category": "institutional_routine",
-        "reason": "irrelevant_for_chilean_health_executives:institutional_routine",
-        "method": "deterministic_rules_v1",
-        "ai_gate": {
-          "invoked": false,
-          "reason": "paid_ai_calls_contract_0"
-        }
-      },
-      "global_interest": {
-        "relevant": true,
-        "category": "policy_or_system_reform",
-        "signals": [
-          "policy_or_system_reform"
-        ],
-        "reason": "global_interest_signal",
-        "method": "direccion_global_interest_v1",
-        "source": "ec_health"
-      },
-      "publication_ready": false,
-      "paid_tier_eligible": true,
-      "status": "rejected",
-      "reason": "irrelevant_for_chilean_health_executives:institutional_routine",
-      "item_id": "ad6b36c13d3c1f1438de"
     }
   ],
   "editorial_candidates": [
@@ -44816,6 +46099,82 @@
         "regulation"
       ],
       "priority": 89,
+      "status": "pending_editorial",
+      "publication_ready": false,
+      "chile_transfer": "hypothesis_only",
+      "requires": [
+        "verified_business_consequence",
+        "independent_corroboration",
+        "rights_review",
+        "editorial_approval"
+      ]
+    },
+    {
+      "item_id": "363698bbe819db64daac",
+      "source": "fda",
+      "attribution": "U.S. Food and Drug Administration (FDA)",
+      "bylines": [
+        "FDA"
+      ],
+      "url": "https://www.fda.gov/news-events/press-announcements/fda-issues-final-guidance-prescription-drug-apps-and-software",
+      "title": "FDA Issues Final Guidance on Prescription Drug Apps and Software",
+      "published_at": "2026-10-20",
+      "segments": [
+        "pharma",
+        "regulation",
+        "healthtech"
+      ],
+      "priority": 89,
+      "status": "pending_editorial",
+      "publication_ready": false,
+      "chile_transfer": "hypothesis_only",
+      "requires": [
+        "verified_business_consequence",
+        "independent_corroboration",
+        "rights_review",
+        "editorial_approval"
+      ]
+    },
+    {
+      "item_id": "d2218acae2e1760ff28e",
+      "source": "kff_health_news",
+      "attribution": "KFF Health News",
+      "bylines": [
+        "Dan Weissmann"
+      ],
+      "url": "https://kffhealthnews.org/podcast/50-years-healthcare-fights-history-lesson-romneycare-obamacare/",
+      "title": "50 Years of Healthcare Fights: A History Lesson",
+      "published_at": "2026-12-07",
+      "segments": [
+        "payers",
+        "regulation"
+      ],
+      "priority": 81,
+      "status": "pending_editorial",
+      "publication_ready": false,
+      "chile_transfer": "hypothesis_only",
+      "requires": [
+        "verified_business_consequence",
+        "independent_corroboration",
+        "rights_review",
+        "editorial_approval"
+      ]
+    },
+    {
+      "item_id": "f9478e9d5343d6fd0db0",
+      "source": "kff_health_news",
+      "attribution": "KFF Health News",
+      "bylines": [
+        "Christine Mai-Duc"
+      ],
+      "url": "https://kffhealthnews.org/medicaid/medicaid-employers-pay-fair-share-low-wage-workers-becerra-california-new-jersey/",
+      "title": "States Seek New Momentum for Businesses To Pay ‘Fair Share’ of Medicaid",
+      "published_at": "2026-12-07",
+      "segments": [
+        "payers",
+        "regulation"
+      ],
+      "priority": 81,
       "status": "pending_editorial",
       "publication_ready": false,
       "chile_transfer": "hypothesis_only",
@@ -44992,6 +46351,31 @@
       ]
     },
     {
+      "item_id": "7124b9d43bebc4d7c2ac",
+      "source": "fda",
+      "attribution": "U.S. Food and Drug Administration (FDA)",
+      "bylines": [
+        "FDA"
+      ],
+      "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-new-hormone-therapy-early-stage-breast-cancer-more-20-years",
+      "title": "FDA Approves First New Hormone Therapy for Early-Stage Breast Cancer in More Than 20 Years",
+      "published_at": "2026-11-23",
+      "segments": [
+        "pharma",
+        "regulation"
+      ],
+      "priority": 81,
+      "status": "pending_editorial",
+      "publication_ready": false,
+      "chile_transfer": "hypothesis_only",
+      "requires": [
+        "verified_business_consequence",
+        "independent_corroboration",
+        "rights_review",
+        "editorial_approval"
+      ]
+    },
+    {
       "item_id": "fb7a3efc1eae9895b662",
       "source": "ec_health",
       "attribution": "European Commission – Public Health (DG SANTE)",
@@ -45015,17 +46399,92 @@
       ]
     },
     {
-      "item_id": "4ff0ec87045136c8794a",
-      "source": "kff_health_news",
-      "attribution": "KFF Health News",
+      "item_id": "7eec4348157bd9a16eff",
+      "source": "fda",
+      "attribution": "U.S. Food and Drug Administration (FDA)",
       "bylines": [
-        "Julie Appleby"
+        "FDA"
       ],
-      "url": "https://kffhealthnews.org/elections/midterms-democratic-wins-aca-obamacare-purge-senate-insurance-investigation/",
-      "title": "Big Win Sets Up Democrats To Intensify Probe of Trump’s Obamacare Purge",
-      "published_at": "2026-11-20",
+      "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-drug-treat-neurological-symptoms-type-3-gaucher-disease",
+      "title": "FDA Approves First Drug to Treat Neurological Symptoms of Type 3 Gaucher Disease",
+      "published_at": "2026-11-18",
       "segments": [
-        "payers",
+        "pharma",
+        "regulation"
+      ],
+      "priority": 81,
+      "status": "pending_editorial",
+      "publication_ready": false,
+      "chile_transfer": "hypothesis_only",
+      "requires": [
+        "verified_business_consequence",
+        "independent_corroboration",
+        "rights_review",
+        "editorial_approval"
+      ]
+    },
+    {
+      "item_id": "f0eddf418fa3c40f23e3",
+      "source": "fda",
+      "attribution": "U.S. Food and Drug Administration (FDA)",
+      "bylines": [
+        "FDA"
+      ],
+      "url": "https://www.fda.gov/news-events/press-announcements/fda-launches-global-reliance-disclosure-program-expand-patient-access-medicines-worldwide",
+      "title": "FDA Launches the Global Reliance Disclosure Program to Expand Patient Access to Medicines Worldwide",
+      "published_at": "2026-11-17",
+      "segments": [
+        "pharma",
+        "regulation"
+      ],
+      "priority": 81,
+      "status": "pending_editorial",
+      "publication_ready": false,
+      "chile_transfer": "hypothesis_only",
+      "requires": [
+        "verified_business_consequence",
+        "independent_corroboration",
+        "rights_review",
+        "editorial_approval"
+      ]
+    },
+    {
+      "item_id": "aecb95a9c5d8c2746b1d",
+      "source": "fda",
+      "attribution": "U.S. Food and Drug Administration (FDA)",
+      "bylines": [
+        "FDA"
+      ],
+      "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-drug-shown-help-patients-infantile-onset-niemann-pick-disease-type-c-live-longer",
+      "title": "FDA Approves First Drug Shown to Help Patients with Infantile-Onset Niemann-Pick Disease Type C Live Longer",
+      "published_at": "2026-11-17",
+      "segments": [
+        "pharma",
+        "regulation"
+      ],
+      "priority": 81,
+      "status": "pending_editorial",
+      "publication_ready": false,
+      "chile_transfer": "hypothesis_only",
+      "requires": [
+        "verified_business_consequence",
+        "independent_corroboration",
+        "rights_review",
+        "editorial_approval"
+      ]
+    },
+    {
+      "item_id": "6041c398b60aaa07606b",
+      "source": "fda",
+      "attribution": "U.S. Food and Drug Administration (FDA)",
+      "bylines": [
+        "FDA"
+      ],
+      "url": "https://www.fda.gov/news-events/press-announcements/fda-provides-clarity-support-cell-and-gene-therapy-development-and-quality",
+      "title": "FDA Provides Clarity to Support Cell and Gene Therapy Development and Quality",
+      "published_at": "2026-11-02",
+      "segments": [
+        "pharma",
         "regulation"
       ],
       "priority": 81,
@@ -45122,6 +46581,100 @@
         "regulation"
       ],
       "priority": 73,
+      "status": "pending_editorial",
+      "publication_ready": false,
+      "chile_transfer": "hypothesis_only",
+      "requires": [
+        "verified_business_consequence",
+        "independent_corroboration",
+        "rights_review",
+        "editorial_approval"
+      ]
+    },
+    {
+      "item_id": "90bafe5ac66c1c4c62bc",
+      "source": "fda",
+      "attribution": "U.S. Food and Drug Administration (FDA)",
+      "bylines": [
+        "FDA"
+      ],
+      "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-limb-girdle-muscular-dystrophy-type-2ir9",
+      "title": "FDA Approves First Treatment for Limb-Girdle Muscular Dystrophy Type 2I/R9",
+      "published_at": "2026-11-23",
+      "segments": [
+        "regulation"
+      ],
+      "priority": 73,
+      "status": "pending_editorial",
+      "publication_ready": false,
+      "chile_transfer": "hypothesis_only",
+      "requires": [
+        "verified_business_consequence",
+        "independent_corroboration",
+        "rights_review",
+        "editorial_approval"
+      ]
+    },
+    {
+      "item_id": "e6174bc977b43ae3cc33",
+      "source": "fda",
+      "attribution": "U.S. Food and Drug Administration (FDA)",
+      "bylines": [
+        "FDA"
+      ],
+      "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-its-kind-chronic-hepatitis-b-treatment",
+      "title": "FDA Approves First-of-Its-Kind Chronic Hepatitis B Treatment",
+      "published_at": "2026-10-20",
+      "segments": [
+        "regulation"
+      ],
+      "priority": 73,
+      "status": "pending_editorial",
+      "publication_ready": false,
+      "chile_transfer": "hypothesis_only",
+      "requires": [
+        "verified_business_consequence",
+        "independent_corroboration",
+        "rights_review",
+        "editorial_approval"
+      ]
+    },
+    {
+      "item_id": "6129483e4257e705dcf4",
+      "source": "fda",
+      "attribution": "U.S. Food and Drug Administration (FDA)",
+      "bylines": [
+        "FDA"
+      ],
+      "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-certain-people-bcg-unresponsive-bladder-cancer",
+      "title": "FDA Approves First Treatment for Certain People With BCG-Unresponsive Bladder Cancer",
+      "published_at": "2026-10-14",
+      "segments": [
+        "regulation"
+      ],
+      "priority": 73,
+      "status": "pending_editorial",
+      "publication_ready": false,
+      "chile_transfer": "hypothesis_only",
+      "requires": [
+        "verified_business_consequence",
+        "independent_corroboration",
+        "rights_review",
+        "editorial_approval"
+      ]
+    },
+    {
+      "item_id": "72ced5dc04e75eab8556",
+      "source": "ema",
+      "attribution": "European Medicines Agency (EMA)",
+      "bylines": [],
+      "url": "https://www.ema.europa.eu/en/news/new-report-provides-first-eu-level-analysis-antimicrobial-use-animal-species",
+      "title": "New report provides first EU-level analysis of antimicrobial use by animal species",
+      "published_at": "2026-12-07",
+      "segments": [
+        "pharma"
+      ],
+      "priority": 68,
       "status": "pending_editorial",
       "publication_ready": false,
       "chile_transfer": "hypothesis_only",
