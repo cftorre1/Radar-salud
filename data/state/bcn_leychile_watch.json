@@ -8,8 +8,8 @@
       "label": "la Ley N° 19.966 (Régimen de Garantías Explícitas en Salud, GES)",
       "tipo": "ley",
       "numero": "19966",
-      "last_request_day": "2026-12-08",
-      "last_checked_at": "2026-12-08T12:38:01.411432+00:00",
+      "last_request_day": "2026-12-09",
+      "last_checked_at": "2026-12-09T06:03:24.570857+00:00",
       "last_http_status": 200,
       "last_sha256": "31e171c5675b4fedbe48f5b4afa723e1056d5f2b5c3e19553ffadc6df86c996a",
       "last_error": null,
@@ -45,13 +45,13 @@
       "label": "el DFL N° 1 de 2005 del Ministerio de Salud (texto refundido de Fonasa e Isapres)",
       "tipo": "decreto con fuerza de ley",
       "numero": "1",
-      "last_request_day": "2026-12-08",
-      "last_checked_at": "2026-12-08T12:38:01.552703+00:00",
+      "last_request_day": "2026-12-09",
+      "last_checked_at": "2026-12-09T06:03:25.797846+00:00",
       "last_error": null,
       "search": {
         "url": "https://www.leychile.cl/Consulta/obtxml?opt=61&cadena=texto%20refundido%20decreto%20ley%202763%20leyes%2018933%2018469",
-        "at": "2026-12-08T12:38:01.552714+00:00",
-        "sha256": "6853f836215924e2282c6847babed48c287f2140cf038628ddafb163a8b99cee",
+        "at": "2026-12-09T06:03:25.797855+00:00",
+        "sha256": "daec4997dbb0262dc1b08842e5fff1a2a14f0bdce437b67909e2b1bb46bb5804",
         "candidates": [
           {
             "id_norma": "1039480",
@@ -99,11 +99,11 @@
       "label": "la Ley N° 20.584 (derechos y deberes de las personas en su atención de salud)",
       "tipo": "ley",
       "numero": "20584",
-      "last_request_day": "2026-12-08",
-      "last_checked_at": "2026-12-08T12:38:01.699155+00:00",
-      "last_http_status": 200,
+      "last_request_day": "2026-12-09",
+      "last_checked_at": "2026-12-09T06:03:25.918184+00:00",
+      "last_http_status": 401,
       "last_sha256": "4a673a22b001e9b30aa03099c9fadfadf4630a39d37ec44fd6e263d5e8ffc2d8",
-      "last_error": null,
+      "last_error": "HTTPError: HTTP Error 401: Unauthorized",
       "id_norma": "1039348",
       "resolution_basis": "opt7_idLey_response_normaId",
       "resolved_at": "2026-11-04T00:13:31.869421+00:00",
@@ -137,13 +137,13 @@
       "label": "el Decreto Supremo N° 3 de 1984 del Ministerio de Salud (reglamento de licencias médicas)",
       "tipo": "decreto",
       "numero": "3",
-      "last_request_day": "2026-12-08",
-      "last_checked_at": "2026-12-08T12:38:02.851744+00:00",
+      "last_request_day": "2026-12-09",
+      "last_checked_at": "2026-12-09T06:03:26.829746+00:00",
       "last_error": null,
       "search": {
         "url": "https://www.leychile.cl/Consulta/obtxml?opt=61&cadena=reglamento%20autorizacion%20licencias%20medicas%20COMPIN%20instituciones%20de%20salud%20previsional",
-        "at": "2026-12-08T12:38:02.851755+00:00",
-        "sha256": "3d760c02da1ccecf57ec38d9e56b48aa01b243e5de3b32b856a4f3082bf1b552",
+        "at": "2026-12-09T06:03:26.829756+00:00",
+        "sha256": "7cd527168e12c96e77181c23b07c65c5130850b8072491cafe67942b6f032404",
         "candidates": [
           {
             "id_norma": "1050464",
@@ -191,11 +191,11 @@
       "label": "la Ley N° 21.674 (ley corta de Isapres)",
       "tipo": "ley",
       "numero": "21674",
-      "last_request_day": "2026-12-08",
-      "last_checked_at": "2026-12-08T12:38:03.870353+00:00",
-      "last_http_status": 200,
+      "last_request_day": "2026-12-09",
+      "last_checked_at": "2026-12-09T06:03:26.980164+00:00",
+      "last_http_status": 401,
       "last_sha256": "79f41ddb3a6ecbd35c1bf7026e0541c6ddaeb6c74ecf5c43b7ef0f2c5c41c4f5",
-      "last_error": null,
+      "last_error": "HTTPError: HTTP Error 401: Unauthorized",
       "id_norma": "1203779",
       "resolution_basis": "opt7_idLey_response_normaId",
       "resolved_at": "2026-11-04T00:13:35.054666+00:00",
@@ -226,7 +226,7 @@
     }
   },
   "candidates": [],
-  "last_run_day": "2026-12-08",
+  "last_run_day": "2026-12-09",
   "probe": {
     "passed": true,
     "at": "2026-11-04T00:13:12.163724+00:00",
@@ -858,6 +858,29 @@
       "changes": [],
       "errors": [],
       "status": "ok",
+      "robots": {
+        "www.leychile.cl": "parsed"
+      }
+    },
+    {
+      "day": "2026-12-09",
+      "at": "2026-12-09T06:03:22.190824+00:00",
+      "requests": 5,
+      "baselines": [],
+      "changes": [],
+      "errors": [
+        {
+          "norm": "ley_20584",
+          "error": "HTTPError: HTTP Error 401: Unauthorized",
+          "http_status": 401
+        },
+        {
+          "norm": "ley_21674",
+          "error": "HTTPError: HTTP Error 401: Unauthorized",
+          "http_status": 401
+        }
+      ],
+      "status": "ok_partial",
       "robots": {
         "www.leychile.cl": "parsed"
       }
