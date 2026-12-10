@@ -574,6 +574,44 @@
    },
    "final": true,
    "final_at": "2026-11-17T01:08:14.252567+00:00"
+  },
+  "https://www.superdesalud.gob.cl/normativa/resolucion-exenta-if-n14278/": {
+   "problems": [
+    "unparseable_model_output:model_call_failed:JSONDecodeError:Expecting value: line 1 column 1 (char 0)"
+   ],
+   "evidence_sha256": "aee20aca1655deb07b9b93d2fefbfa95e8548f479c0a84b8814984b053d5ddcb",
+   "at": "2026-12-10T19:30:10.836637+00:00",
+   "run_id": "48622514493",
+   "attempts": 3,
+   "runs": 1,
+   "last_draft": null
+  },
+  "https://www.superdesalud.gob.cl/normativa/circular-if-n542-emision-09-12-2026/": {
+   "problems": [
+    "quote_not_literal",
+    "quote_not_literal"
+   ],
+   "evidence_sha256": "b9c0c968b9e03b9d61907b57db8864225eb854df161d61c4e1ebe7239ebdb119",
+   "at": "2026-12-10T19:30:55.647211+00:00",
+   "run_id": "48622514493",
+   "attempts": 3,
+   "runs": 1,
+   "last_draft": {
+    "plain_language_title": "Circular IF/N°542 · Sistematiza instrucciones sobre elementos incorporados a la cotización",
+    "subject_terms": [
+     "elementos",
+     "cotización"
+    ],
+    "action_terms": [
+     "Sistematiza"
+    ],
+    "normative_context": "Se crea un nuevo Capítulo XV en el Compendio de Normas Administrativas en Materia de Procedimientos. El nuevo título reúne y ordena las normas administrativas vigentes sobre los elementos incorporados a la cotización. Las materias sometidas al conocimiento de los tribunales de justicia se mantienen vigentes y aplicables en tanto no exista pronunciamiento firme que disponga lo contrario.",
+    "evidence_quotes": [
+     "Se crea un nuevo Capítulo XV, denominado \"Normas contractuales derivadas de las sentencias de efectos generales de la Excma. Corte Suprema y Leyes Nº21.647 y Nº21.674\".",
+     "Este título reúne y ordena las normas administrativas vigentes impartidas por esta Superintendencia de Salud, sobre los elementos incorporados a la cotización en cumplimiento de las sentencias de efectos generales de la Excma. Corte Suprema y de las Leyes Nº21.647 y Nº21.674, con el objeto de facilitar su consulta.",
+     "Se excluyen de esta sistematización aquellas materias sometidas al conocimiento de los tribunales de justicia, las que se mantienen vigentes y aplicables en tanto no exista pronunciamiento firme que disponga lo contrario."
+    ]
+   }
   }
  },
  "acts": {
@@ -2253,6 +2291,124 @@
    ],
    "rejection_history": [],
    "last_run_id": "48404945183"
+  },
+  "https://www.superdesalud.gob.cl/normativa/resolucion-exenta-if-n14278/": {
+   "legal_identity": "Resolución Exenta IF/N°14278",
+   "detected_at": "2026-12-10T19:00:29.980620+00:00",
+   "evidence_at": "2026-12-10T19:28:28.565571+00:00",
+   "first_attempt_at": "2026-12-10T19:29:04.719012+00:00",
+   "published_at": null,
+   "runs": [
+    "48622514493"
+   ],
+   "attempts": 3,
+   "status": "rejected",
+   "attempt_log": [
+    {
+     "at": "2026-12-10T19:29:04.719012+00:00",
+     "run_id": "48622514493",
+     "attempt": 1,
+     "kind": "normative_autorecord",
+     "cost_usd": null,
+     "problems": [
+      "unparseable_model_output:model_call_failed:JSONDecodeError:Expecting value: line 1 column 1 (char 0)"
+     ]
+    },
+    {
+     "at": "2026-12-10T19:29:27.400467+00:00",
+     "run_id": "48622514493",
+     "attempt": 2,
+     "kind": "normative_autorecord_repair",
+     "cost_usd": null,
+     "problems": [
+      "unparseable_model_output:model_call_failed:JSONDecodeError:Expecting value: line 1 column 1 (char 0)"
+     ]
+    },
+    {
+     "at": "2026-12-10T19:29:48.992685+00:00",
+     "run_id": "48622514493",
+     "attempt": 3,
+     "kind": "normative_autorecord_repair",
+     "cost_usd": null,
+     "problems": [
+      "unparseable_model_output:model_call_failed:JSONDecodeError:Expecting value: line 1 column 1 (char 0)"
+     ]
+    }
+   ],
+   "rejection_history": [
+    {
+     "problems": [
+      "unparseable_model_output:model_call_failed:JSONDecodeError:Expecting value: line 1 column 1 (char 0)"
+     ],
+     "evidence_sha256": "aee20aca1655deb07b9b93d2fefbfa95e8548f479c0a84b8814984b053d5ddcb",
+     "at": "2026-12-10T19:30:10.836637+00:00",
+     "run_id": "48622514493",
+     "attempts": 3,
+     "runs": 1
+    }
+   ],
+   "last_run_id": "48622514493"
+  },
+  "https://www.superdesalud.gob.cl/normativa/circular-if-n542-emision-09-12-2026/": {
+   "legal_identity": "Circular IF/N°542",
+   "detected_at": "2026-12-10T19:00:29.980620+00:00",
+   "evidence_at": "2026-12-10T19:28:30.320971+00:00",
+   "first_attempt_at": "2026-12-10T19:30:10.851985+00:00",
+   "published_at": null,
+   "runs": [
+    "48622514493"
+   ],
+   "attempts": 3,
+   "status": "rejected",
+   "attempt_log": [
+    {
+     "at": "2026-12-10T19:30:10.851985+00:00",
+     "run_id": "48622514493",
+     "attempt": 1,
+     "kind": "normative_autorecord",
+     "cost_usd": 0.035256,
+     "problems": [
+      "quote_not_literal",
+      "quote_not_literal"
+     ]
+    },
+    {
+     "at": "2026-12-10T19:30:33.656814+00:00",
+     "run_id": "48622514493",
+     "attempt": 2,
+     "kind": "normative_autorecord_repair",
+     "cost_usd": 0.025812,
+     "problems": [
+      "quote_not_literal",
+      "quote_not_literal"
+     ]
+    },
+    {
+     "at": "2026-12-10T19:30:44.802187+00:00",
+     "run_id": "48622514493",
+     "attempt": 3,
+     "kind": "normative_autorecord_repair",
+     "cost_usd": 0.026118,
+     "problems": [
+      "quote_not_literal",
+      "quote_not_literal"
+     ]
+    }
+   ],
+   "rejection_history": [
+    {
+     "problems": [
+      "quote_not_literal",
+      "quote_not_literal"
+     ],
+     "evidence_sha256": "b9c0c968b9e03b9d61907b57db8864225eb854df161d61c4e1ebe7239ebdb119",
+     "at": "2026-12-10T19:30:55.647211+00:00",
+     "run_id": "48622514493",
+     "attempts": 3,
+     "runs": 1
+    }
+   ],
+   "last_run_id": "48622514493"
   }
  }
 }
