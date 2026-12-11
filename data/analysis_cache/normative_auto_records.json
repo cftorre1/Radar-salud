@@ -577,41 +577,59 @@
   },
   "https://www.superdesalud.gob.cl/normativa/resolucion-exenta-if-n14278/": {
    "problems": [
-    "unparseable_model_output:model_call_failed:JSONDecodeError:Expecting value: line 1 column 1 (char 0)"
+    "quote_not_literal"
    ],
    "evidence_sha256": "aee20aca1655deb07b9b93d2fefbfa95e8548f479c0a84b8814984b053d5ddcb",
-   "at": "2026-12-10T19:30:10.836637+00:00",
-   "run_id": "48622514493",
-   "attempts": 3,
-   "runs": 1,
-   "last_draft": null
+   "at": "2026-12-11T10:16:58.014160+00:00",
+   "run_id": "48758214733",
+   "attempts": 6,
+   "runs": 2,
+   "last_draft": {
+    "plain_language_title": "Resolución Exenta IF/N°14278 · Modifícase la Circular IF/Nº 521 tras recursos de Isapres",
+    "subject_terms": [
+     "recursos",
+     "Circular"
+    ],
+    "action_terms": [
+     "modifícase"
+    ],
+    "normative_context": "Modifícase la Circular IF/Nº 521, de 23 de diciembre de 2025. Las Isapres Colmena Golden Cross S.A., Cruz Blanca S.A., Nueva Masvida S.A. y Consalud S.A. interpusieron recursos. El texto no señala desde cuándo rige.",
+    "evidence_quotes": [
+     "ACOGER PARCIALMENTE los recursos de reposición interpuestos por las Isapres Colmena Golden Cross S.A. y Cruz Blanca S.A., únicamente conforme a lo señalado en el considerando 12°, rechazándolos en todo lo demás.",
+     "En consecuencia, modifícase la Circular IF/Nº 521, de 23 de diciembre de 2025.",
+     "RECHAZAR los recursos interpuestos por las Isapres Nueva Masvida S.A. y Consalud S.A. en contra de la Circular IF/Nº 521."
+    ]
+   },
+   "final": true,
+   "final_at": "2026-12-11T10:16:58.014177+00:00"
   },
   "https://www.superdesalud.gob.cl/normativa/circular-if-n542-emision-09-12-2026/": {
    "problems": [
-    "quote_not_literal",
-    "quote_not_literal"
+    "unparseable_model_output:model_call_failed:JSONDecodeError:Expecting value: line 1 column 1 (char 0)"
    ],
    "evidence_sha256": "b9c0c968b9e03b9d61907b57db8864225eb854df161d61c4e1ebe7239ebdb119",
-   "at": "2026-12-10T19:30:55.647211+00:00",
-   "run_id": "48622514493",
-   "attempts": 3,
-   "runs": 1,
+   "at": "2026-12-11T10:17:58.391613+00:00",
+   "run_id": "48758214733",
+   "attempts": 6,
+   "runs": 2,
    "last_draft": {
     "plain_language_title": "Circular IF/N°542 · Sistematiza instrucciones sobre elementos incorporados a la cotización",
     "subject_terms": [
-     "elementos",
+     "elementos incorporados",
      "cotización"
     ],
     "action_terms": [
      "Sistematiza"
     ],
-    "normative_context": "Se crea un nuevo Capítulo XV en el Compendio de Normas Administrativas en Materia de Procedimientos. El nuevo título reúne y ordena las normas administrativas vigentes sobre los elementos incorporados a la cotización. Las materias sometidas al conocimiento de los tribunales de justicia se mantienen vigentes y aplicables en tanto no exista pronunciamiento firme que disponga lo contrario.",
+    "normative_context": "Se crea un nuevo Capítulo XV y un nuevo Título I sobre elementos incorporados a la cotización. El nuevo Título I reúne y ordena las normas administrativas vigentes impartidas por esta Superintendencia de Salud. Las citadas normas administrativas mantienen su vigencia y subsisten de forma autónoma.",
     "evidence_quotes": [
      "Se crea un nuevo Capítulo XV, denominado \"Normas contractuales derivadas de las sentencias de efectos generales de la Excma. Corte Suprema y Leyes Nº21.647 y Nº21.674\".",
      "Este título reúne y ordena las normas administrativas vigentes impartidas por esta Superintendencia de Salud, sobre los elementos incorporados a la cotización en cumplimiento de las sentencias de efectos generales de la Excma. Corte Suprema y de las Leyes Nº21.647 y Nº21.674, con el objeto de facilitar su consulta.",
-     "Se excluyen de esta sistematización aquellas materias sometidas al conocimiento de los tribunales de justicia, las que se mantienen vigentes y aplicables en tanto no exista pronunciamiento firme que disponga lo contrario."
+     "Las citadas normas administrativas, mantienen su vigencia y subsisten de forma autónoma, por lo que su incorporación en este título tiene únicamente fines sistemáticos y de referencia, sin que se las modifique ni derogue."
     ]
-   }
+   },
+   "final": true,
+   "final_at": "2026-12-11T10:17:58.391629+00:00"
   }
  },
  "acts": {
@@ -2299,10 +2317,11 @@
    "first_attempt_at": "2026-12-10T19:29:04.719012+00:00",
    "published_at": null,
    "runs": [
-    "48622514493"
+    "48622514493",
+    "48758214733"
    ],
-   "attempts": 3,
-   "status": "rejected",
+   "attempts": 6,
+   "status": "final_rejected",
    "attempt_log": [
     {
      "at": "2026-12-10T19:29:04.719012+00:00",
@@ -2333,6 +2352,37 @@
      "problems": [
       "unparseable_model_output:model_call_failed:JSONDecodeError:Expecting value: line 1 column 1 (char 0)"
      ]
+    },
+    {
+     "at": "2026-12-11T10:16:09.704357+00:00",
+     "run_id": "48758214733",
+     "attempt": 4,
+     "kind": "normative_autorecord_repair",
+     "cost_usd": null,
+     "problems": [
+      "unparseable_model_output:model_call_failed:JSONDecodeError:Expecting value: line 1 column 1 (char 0)"
+     ]
+    },
+    {
+     "at": "2026-12-11T10:16:30.233037+00:00",
+     "run_id": "48758214733",
+     "attempt": 5,
+     "kind": "normative_autorecord_repair",
+     "cost_usd": 0.027138,
+     "problems": [
+      "action_term_missing_in_title",
+      "quote_not_literal"
+     ]
+    },
+    {
+     "at": "2026-12-11T10:16:41.824871+00:00",
+     "run_id": "48758214733",
+     "attempt": 6,
+     "kind": "normative_autorecord_repair",
+     "cost_usd": 0.032334,
+     "problems": [
+      "quote_not_literal"
+     ]
     }
    ],
    "rejection_history": [
@@ -2345,9 +2395,28 @@
      "run_id": "48622514493",
      "attempts": 3,
      "runs": 1
+    },
+    {
+     "problems": [
+      "quote_not_literal"
+     ],
+     "evidence_sha256": "aee20aca1655deb07b9b93d2fefbfa95e8548f479c0a84b8814984b053d5ddcb",
+     "at": "2026-12-11T10:16:58.014160+00:00",
+     "run_id": "48758214733",
+     "attempts": 6,
+     "runs": 2
+    },
+    {
+     "final": true,
+     "at": "2026-12-11T10:16:58.014177+00:00",
+     "problems": [
+      "quote_not_literal"
+     ],
+     "attempts": 6,
+     "runs": 2
     }
    ],
-   "last_run_id": "48622514493"
+   "last_run_id": "48758214733"
   },
   "https://www.superdesalud.gob.cl/normativa/circular-if-n542-emision-09-12-2026/": {
    "legal_identity": "Circular IF/N°542",
@@ -2356,10 +2425,11 @@
    "first_attempt_at": "2026-12-10T19:30:10.851985+00:00",
    "published_at": null,
    "runs": [
-    "48622514493"
+    "48622514493",
+    "48758214733"
    ],
-   "attempts": 3,
-   "status": "rejected",
+   "attempts": 6,
+   "status": "final_rejected",
    "attempt_log": [
     {
      "at": "2026-12-10T19:30:10.851985+00:00",
@@ -2393,6 +2463,36 @@
       "quote_not_literal",
       "quote_not_literal"
      ]
+    },
+    {
+     "at": "2026-12-11T10:16:58.025337+00:00",
+     "run_id": "48758214733",
+     "attempt": 4,
+     "kind": "normative_autorecord_repair",
+     "cost_usd": null,
+     "problems": [
+      "unparseable_model_output:model_call_failed:JSONDecodeError:Expecting value: line 1 column 1 (char 0)"
+     ]
+    },
+    {
+     "at": "2026-12-11T10:17:21.017357+00:00",
+     "run_id": "48758214733",
+     "attempt": 5,
+     "kind": "normative_autorecord_repair",
+     "cost_usd": 0.03165,
+     "problems": [
+      "quote_not_literal"
+     ]
+    },
+    {
+     "at": "2026-12-11T10:17:39.255301+00:00",
+     "run_id": "48758214733",
+     "attempt": 6,
+     "kind": "normative_autorecord_repair",
+     "cost_usd": null,
+     "problems": [
+      "unparseable_model_output:model_call_failed:JSONDecodeError:Expecting value: line 1 column 1 (char 0)"
+     ]
     }
    ],
    "rejection_history": [
@@ -2406,9 +2506,28 @@
      "run_id": "48622514493",
      "attempts": 3,
      "runs": 1
+    },
+    {
+     "problems": [
+      "unparseable_model_output:model_call_failed:JSONDecodeError:Expecting value: line 1 column 1 (char 0)"
+     ],
+     "evidence_sha256": "b9c0c968b9e03b9d61907b57db8864225eb854df161d61c4e1ebe7239ebdb119",
+     "at": "2026-12-11T10:17:58.391613+00:00",
+     "run_id": "48758214733",
+     "attempts": 6,
+     "runs": 2
+    },
+    {
+     "final": true,
+     "at": "2026-12-11T10:17:58.391629+00:00",
+     "problems": [
+      "unparseable_model_output:model_call_failed:JSONDecodeError:Expecting value: line 1 column 1 (char 0)"
+     ],
+     "attempts": 6,
+     "runs": 2
     }
    ],
-   "last_run_id": "48622514493"
+   "last_run_id": "48758214733"
   }
  }
 }
