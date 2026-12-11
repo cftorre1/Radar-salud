@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "as_of": "2026-12-09",
-  "generated_at": "2026-12-10T02:04:29.797072+00:00",
+  "as_of": "2026-12-11",
+  "generated_at": "2026-12-11T05:00:13.996447+00:00",
   "enabled": true,
   "authorized_by": "Dirección (cftorre1)",
   "authorized_at": "2026-10-28",
@@ -15,9 +15,9 @@
   "window_days": 90,
   "retention_days": 90,
   "freshness": {
-    "newest_published_at": "2026-12-08",
-    "items_last_2_days": 1,
-    "items_last_7_days": 6,
+    "newest_published_at": "2026-12-10",
+    "items_last_2_days": 3,
+    "items_last_7_days": 5,
     "status": "fresh",
     "stale_after_days": 2
   },
@@ -41,9 +41,9 @@
   ],
   "held": {
     "feed_not_authorized_for_display": 15,
-    "not_relevant_or_undated": 72,
-    "publication_activation_pending_paho": 632,
-    "publication_activation_pending_who": 173
+    "not_relevant_or_undated": 71,
+    "publication_activation_pending_paho": 649,
+    "publication_activation_pending_who": 318
   },
   "capped_per_source_day": 0,
   "duplicates_merged": 1,
@@ -63,23 +63,21 @@
     {
       "segment": "pharma",
       "label_es": "Medicamentos y farma",
-      "count": 5,
+      "count": 4,
       "item_ids": [
-        "c3ff677a9e967819543f",
-        "060c3a778966b7bf6e1d",
+        "dbd5fe3625e8c851d5d6",
+        "38ffbd40e4ea123a5570",
         "4a0b307ef9eee43e97cf",
-        "72ced5dc04e75eab8556",
-        "2436d157439374f836a8"
+        "72ced5dc04e75eab8556"
       ]
     },
     {
       "segment": "regulation",
       "label_es": "Regulación",
-      "count": 3,
+      "count": 2,
       "item_ids": [
-        "c3ff677a9e967819543f",
-        "060c3a778966b7bf6e1d",
-        "5888a3dea9bc7c3cd303"
+        "dbd5fe3625e8c851d5d6",
+        "38ffbd40e4ea123a5570"
       ]
     },
     {
@@ -87,11 +85,164 @@
       "label_es": "Salud digital y dispositivos",
       "count": 1,
       "item_ids": [
-        "5888a3dea9bc7c3cd303"
+        "8ba7170c29e704eebf54"
       ]
     }
   ],
   "items": [
+    {
+      "id": "dbd5fe3625e8c851d5d6",
+      "source": "ec_health",
+      "source_label": "Comisión Europea",
+      "attribution": "European Commission – Public Health (DG SANTE)",
+      "bylines": [],
+      "title": "‘Coherence Study’: Action in support of regulatory coherence across substances of human origin based therapies with other legal frameworks",
+      "url": "https://health.ec.europa.eu/publications/coherence-study-action-support-regulatory-coherence-across-substances-human-origin-based-therapies_en",
+      "published_at": "2026-12-10",
+      "segments": [
+        "pharma",
+        "regulation"
+      ],
+      "description": "‘Coherence Study’: Action in support of regulatory coherence across substances of human origin based therapies with other legal frameworks",
+      "description_truncated": false,
+      "description_source": "publisher_feed_summary_verbatim",
+      "tags_es": [
+        "Medicamentos y farma",
+        "Regulación"
+      ],
+      "summary_method": "deterministic_template_v1",
+      "ai_used": false,
+      "priority": 81,
+      "kind": "headline",
+      "content_use": "metadata_and_link_only",
+      "body_stored": false,
+      "chile_transfer": "hypothesis_only",
+      "rights_basis": {
+        "basis": "commission_legal_notice_cc_by_4_0_decision_2011_833",
+        "license": "CC BY 4.0 for EU-owned content (Commission Decision 2011/833/EU); logos, trademarks and third-party content excluded",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "license_label": "CC BY 4.0",
+        "attribution": "Source: European Commission, CC BY 4.0 (link to the licence), with link",
+        "evidence_urls": [
+          "https://health.ec.europa.eu/legal-notice_en",
+          "https://commission.europa.eu/legal-notice_en"
+        ],
+        "verified_on": "2026-10-28"
+      },
+      "sections": [
+        "latest_updates"
+      ],
+      "first_seen_on": "2026-12-11",
+      "translation": {
+        "status": "verification_failed",
+        "reason": [
+          "title:term_missing:Coherence",
+          "description:term_missing:Coherence"
+        ]
+      }
+    },
+    {
+      "id": "38ffbd40e4ea123a5570",
+      "source": "ec_health",
+      "source_label": "Comisión Europea",
+      "attribution": "European Commission – Public Health (DG SANTE)",
+      "bylines": [],
+      "title": "Video summary - Conference \"New EU Pharmaceutical Legislation in Action\" (7 December 2026)",
+      "url": "https://health.ec.europa.eu/latest-updates/video-summary-conference-new-eu-pharmaceutical-legislation-action-7-december-2026-2026-12-10_en",
+      "published_at": "2026-12-10",
+      "segments": [
+        "pharma",
+        "regulation"
+      ],
+      "description": "Video summary - Conference \"New EU Pharmaceutical Legislation in Action\" (7 December 2026)",
+      "description_truncated": false,
+      "description_source": "publisher_feed_summary_verbatim",
+      "tags_es": [
+        "Medicamentos y farma",
+        "Regulación"
+      ],
+      "summary_method": "deterministic_template_v1",
+      "ai_used": false,
+      "priority": 81,
+      "kind": "headline",
+      "content_use": "metadata_and_link_only",
+      "body_stored": false,
+      "chile_transfer": "hypothesis_only",
+      "rights_basis": {
+        "basis": "commission_legal_notice_cc_by_4_0_decision_2011_833",
+        "license": "CC BY 4.0 for EU-owned content (Commission Decision 2011/833/EU); logos, trademarks and third-party content excluded",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "license_label": "CC BY 4.0",
+        "attribution": "Source: European Commission, CC BY 4.0 (link to the licence), with link",
+        "evidence_urls": [
+          "https://health.ec.europa.eu/legal-notice_en",
+          "https://commission.europa.eu/legal-notice_en"
+        ],
+        "verified_on": "2026-10-28"
+      },
+      "sections": [
+        "latest_updates"
+      ],
+      "first_seen_on": "2026-12-11",
+      "translation": {
+        "status": "verification_failed",
+        "reason": [
+          "title:term_missing:Pharmaceutical",
+          "title:term_missing:Legislation",
+          "description:term_missing:Pharmaceutical",
+          "description:term_missing:Legislation"
+        ]
+      }
+    },
+    {
+      "id": "8ba7170c29e704eebf54",
+      "source": "ec_health",
+      "source_label": "Comisión Europea",
+      "attribution": "European Commission – Public Health (DG SANTE)",
+      "bylines": [],
+      "title": "Deadline for applications extended to 17 December 2026 - EHDS Stakeholder Forum",
+      "url": "https://health.ec.europa.eu/latest-updates/deadline-applications-extended-17-december-2026-ehds-stakeholder-forum-2026-12-10_en",
+      "published_at": "2026-12-10",
+      "segments": [
+        "healthtech"
+      ],
+      "description": "Deadline for applications extended to 17 December 2026 - EHDS Stakeholder Forum",
+      "description_truncated": false,
+      "description_source": "publisher_feed_summary_verbatim",
+      "tags_es": [
+        "Salud digital y dispositivos"
+      ],
+      "summary_method": "deterministic_template_v1",
+      "ai_used": false,
+      "priority": 68,
+      "kind": "headline",
+      "content_use": "metadata_and_link_only",
+      "body_stored": false,
+      "chile_transfer": "hypothesis_only",
+      "rights_basis": {
+        "basis": "commission_legal_notice_cc_by_4_0_decision_2011_833",
+        "license": "CC BY 4.0 for EU-owned content (Commission Decision 2011/833/EU); logos, trademarks and third-party content excluded",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "license_label": "CC BY 4.0",
+        "attribution": "Source: European Commission, CC BY 4.0 (link to the licence), with link",
+        "evidence_urls": [
+          "https://health.ec.europa.eu/legal-notice_en",
+          "https://commission.europa.eu/legal-notice_en"
+        ],
+        "verified_on": "2026-10-28"
+      },
+      "sections": [
+        "latest_updates"
+      ],
+      "first_seen_on": "2026-12-11",
+      "translation": {
+        "status": "verification_failed",
+        "reason": [
+          "title:term_missing:Deadline",
+          "description:term_missing:Deadline"
+        ]
+      }
+    },
     {
       "id": "4a0b307ef9eee43e97cf",
       "source": "ec_health",
@@ -345,7 +496,7 @@
       "sections": [
         "latest_updates"
       ],
-      "first_seen_on": "2026-12-09",
+      "first_seen_on": "2026-12-11",
       "title_es": "Actualizado: plantilla del documento de resultados para la consulta científica conjunta sobre medicamentos",
       "description_es": "Actualizado: plantilla del documento de resultados para la consulta científica conjunta sobre medicamentos",
       "translation": {
@@ -452,7 +603,7 @@
       "sections": [
         "latest_updates"
       ],
-      "first_seen_on": "2026-12-09",
+      "first_seen_on": "2026-12-11",
       "title_es": "Actualizado: preguntas y respuestas sobre cuestiones metodológicas y procedimentales generales para las evaluaciones clínicas conjuntas",
       "description_es": "Actualizado: preguntas y respuestas sobre cuestiones metodológicas y procedimentales generales para las evaluaciones clínicas conjuntas",
       "translation": {
@@ -2389,7 +2540,7 @@
     "translated": 18,
     "summarized": 3,
     "from_cache": 21,
-    "verification_failed": 17,
+    "verification_failed": 20,
     "review_failed": 0,
     "not_allowed": 5,
     "pending": 0,
