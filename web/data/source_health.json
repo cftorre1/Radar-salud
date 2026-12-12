@@ -2,7 +2,7 @@
   "sources": {
     "superintendencia_normativa": {
       "name": "Superintendencia de Salud",
-      "checked_at": "2026-12-11T10:16:06.437650+00:00",
+      "checked_at": "2026-12-12T12:54:44.211829+00:00",
       "last_signal_at": "2026-12-09",
       "discovered": 4371,
       "new": 0,
@@ -31,7 +31,7 @@
     },
     "minsal": {
       "name": "Ministerio de Salud",
-      "checked_at": "2026-12-11T10:16:06.493063+00:00",
+      "checked_at": "2026-12-12T12:54:44.265754+00:00",
       "last_signal_at": "2026-12-04",
       "discovered": 52,
       "new": 0,
@@ -45,7 +45,7 @@
       "error": null,
       "technical_status": "ok",
       "coverage_status": "observed",
-      "content_freshness": "recent",
+      "content_freshness": "older",
       "latest_original_at": "2026-12-04",
       "editorial_outcome": "not_evaluated",
       "evaluation_performed": false,
@@ -60,9 +60,9 @@
     },
     "suseso": {
       "name": "Superintendencia de Seguridad Social (SUSESO)",
-      "checked_at": "2026-12-11T10:16:06.547080+00:00",
+      "checked_at": "2026-12-12T12:54:44.315525+00:00",
       "last_signal_at": "2026-11-23",
-      "discovered": 7626,
+      "discovered": 0,
       "new": 0,
       "published": 0,
       "live_pending": 0,
@@ -89,7 +89,7 @@
     },
     "diario_financiero": {
       "name": "Diario Financiero",
-      "checked_at": "2026-12-11T10:16:06.580959+00:00",
+      "checked_at": "2026-12-12T12:54:44.340527+00:00",
       "last_signal_at": "2026-12-10",
       "discovered": 40,
       "new": 0,
@@ -137,24 +137,24 @@
     },
     "diario_oficial": {
       "name": "Diario Oficial",
-      "checked_at": "2026-12-11T10:16:06.639839+00:00",
+      "checked_at": "2026-12-12T12:54:44.397894+00:00",
       "last_signal_at": "2026-12-11",
       "discovered": 7,
-      "new": 2,
-      "published": 2,
+      "new": 0,
+      "published": 0,
       "live_pending": 0,
       "backfill_pending": 0,
       "pending": 0,
       "deferred": 4,
       "rejected": 26,
-      "status": "ok",
+      "status": "warning",
       "error": null,
       "technical_status": "ok",
       "coverage_status": "observed",
       "content_freshness": "recent",
       "latest_original_at": "2026-12-11",
-      "editorial_outcome": "published",
-      "evaluation_performed": true,
+      "editorial_outcome": "not_evaluated",
+      "evaluation_performed": false,
       "processed_rejections": 0,
       "counts_scope": {
         "discovered": "this_run",
@@ -166,11 +166,11 @@
     },
     "superintendencia_fiscalizacion": {
       "name": "Superintendencia de Salud",
-      "checked_at": "2026-12-11T10:16:06.447716+00:00",
-      "last_signal_at": "2026-11-16",
-      "discovered": 3420,
-      "new": 1,
-      "published": 0,
+      "checked_at": "2026-12-12T12:54:44.221526+00:00",
+      "last_signal_at": "2026-11-30",
+      "discovered": 3440,
+      "new": 20,
+      "published": 20,
       "live_pending": 0,
       "backfill_pending": 0,
       "pending": 0,
@@ -181,9 +181,9 @@
       "technical_status": "ok",
       "coverage_status": "listed_surface_parsed",
       "content_freshness": "older",
-      "latest_original_at": "2026-11-16",
-      "editorial_outcome": "no_new_publications_existing_history",
-      "evaluation_performed": false,
+      "latest_original_at": "2026-11-30",
+      "editorial_outcome": "published",
+      "evaluation_performed": true,
       "processed_rejections": 0,
       "counts_scope": {
         "discovered": "this_run",
@@ -192,8 +192,8 @@
         "processed_rejections": "this_run",
         "rejected": "cumulative_queue"
       },
-      "last_observed_event_at": "2026-11-16",
-      "last_observed_publication_at": "2026-12-02",
+      "last_observed_event_at": "2026-11-30",
+      "last_observed_publication_at": "2026-12-11",
       "surfaces": [
         {
           "url": "https://www.superdesalud.gob.cl/tax-otros-actos-de-la-superintendencia/informes-de-fiscalizacion-5126/",
@@ -223,12 +223,12 @@
         {
           "url": "https://www.superdesalud.gob.cl/tax-fiscalizacion/resultados-de-la-fiscalizacion-3031/sanciones-aplicadas-5185/sanciones-agentes-de-ventas-7441/",
           "status": "parsed",
-          "documents": 472
+          "documents": 492
         },
         {
           "url": "https://www.superdesalud.gob.cl/tax-otros-actos-de-la-superintendencia/sanciones-aplicadas-5113/",
           "status": "parsed",
-          "documents": 2961
+          "documents": 2981
         }
       ],
       "undated_observations": 0,
@@ -237,38 +237,38 @@
       "rejection_reasons": {
         "administrative_subrogation_not_enforcement": 1
       },
-      "published_total": 229,
+      "published_total": 249,
       "final_state": "OPERATIVE_DEGRADED",
       "pages_checked": 7,
-      "items_discovered": 3420,
-      "unique_items": 3420,
-      "surface_rows_discovered": 6603,
-      "items_recent": 101,
-      "items_material": 43,
-      "items_recent_enforcement": 101,
+      "items_discovered": 3440,
+      "unique_items": 3440,
+      "surface_rows_discovered": 6643,
+      "items_recent": 121,
+      "items_material": 63,
+      "items_recent_enforcement": 121,
       "parse_errors": 0,
       "surface_errors": 0,
       "windows": {
         "30": {
-          "items_recent": 8,
-          "enforcement_recent": 8,
+          "items_recent": 28,
+          "enforcement_recent": 28,
           "official_news_recent": 0,
           "related_normative_recent": 0,
-          "published": 7,
+          "published": 27,
           "rejected": 0,
           "deferred": 0,
-          "items_material": 7,
+          "items_material": 27,
           "unaccounted": 0
         },
         "90": {
-          "items_recent": 101,
-          "enforcement_recent": 101,
+          "items_recent": 121,
+          "enforcement_recent": 121,
           "official_news_recent": 0,
           "related_normative_recent": 0,
-          "published": 43,
+          "published": 63,
           "rejected": 0,
           "deferred": 0,
-          "items_material": 43,
+          "items_material": 63,
           "unaccounted": 0
         }
       },
@@ -281,12 +281,11 @@
         "pending": "current queue stock",
         "rejected": "queue stock with evaluated rejection",
         "archived": "queue stock beyond backfill horizon"
-      },
-      "zero_published_reason": "evaluated_rejections_or_existing_published_history"
+      }
     },
     "superintendencia": {
       "name": "Superintendencia de Salud",
-      "checked_at": "2026-12-11T10:16:06.428010+00:00",
+      "checked_at": "2026-12-12T12:54:44.202686+00:00",
       "last_signal_at": "2026-12-03",
       "discovered": 1195,
       "new": 0,
@@ -315,7 +314,7 @@
     },
     "fonasa": {
       "name": "Fondo Nacional de Salud (FONASA)",
-      "checked_at": "2026-12-11T10:16:06.498805+00:00",
+      "checked_at": "2026-12-12T12:54:44.271338+00:00",
       "last_signal_at": null,
       "discovered": 0,
       "new": 0,
@@ -376,15 +375,15 @@
         "partial_failure": true,
         "poll_mode": "daily_engine"
       },
-      "engine_checked_at": "2026-12-11T10:16:06.498805+00:00",
+      "engine_checked_at": "2026-12-12T12:54:44.271338+00:00",
       "poll_mode": "daily_engine"
     },
     "isp_anamed": {
       "name": "Instituto de Salud Pública de Chile (ISP) / ANAMED",
-      "checked_at": "2026-12-11T10:16:06.510087+00:00",
+      "checked_at": "2026-12-12T12:54:44.282094+00:00",
       "last_signal_at": "2026-12-01",
       "discovered": 7,
-      "new": 1,
+      "new": 0,
       "published": 0,
       "live_pending": 0,
       "backfill_pending": 0,
@@ -399,7 +398,7 @@
       "latest_original_at": "2026-12-10",
       "editorial_outcome": "not_evaluated",
       "evaluation_performed": false,
-      "processed_rejections": 1,
+      "processed_rejections": 0,
       "counts_scope": {
         "discovered": "this_run",
         "new": "this_run",
@@ -421,13 +420,13 @@
         "latest_verified_publication_date": "2026-12-10",
         "poll_mode": "daily_engine"
       },
-      "engine_checked_at": "2026-12-11T10:16:06.510087+00:00",
+      "engine_checked_at": "2026-12-12T12:54:44.282094+00:00",
       "poll_mode": "daily_engine",
       "latest_verified_publication_at": "2026-12-10"
     },
     "deis": {
       "name": "Departamento de Estadísticas e Información de Salud",
-      "checked_at": "2026-12-11T10:16:06.521447+00:00",
+      "checked_at": "2026-12-12T12:54:44.293059+00:00",
       "last_signal_at": null,
       "discovered": 12,
       "new": 0,
@@ -472,7 +471,7 @@
             "reason": "missing_explicit_publication_date",
             "publication_date": null,
             "listing_notice": "Modelo del Certificado Médico de defunción y Estadísticas de Mortalidad Fetal (CMD) vigente",
-            "listing_sha256": "e783ca37be8a3bd6d24a24e90922b8c770b9ae26ffa8f94a52fe2f6a0151517d",
+            "listing_sha256": "86552d5ae434c8c788d5b80247149a14958e955cbdc4759ba224c7d516993dc6",
             "listing_sha256_kind": "utf8_decoded_listing"
           },
           {
@@ -482,7 +481,7 @@
             "reason": "missing_explicit_publication_date",
             "publication_date": null,
             "listing_notice": "Decreto 460 del año 1970 Reglamento sobre la Extensión del Certificado Médico de defunción",
-            "listing_sha256": "e783ca37be8a3bd6d24a24e90922b8c770b9ae26ffa8f94a52fe2f6a0151517d",
+            "listing_sha256": "86552d5ae434c8c788d5b80247149a14958e955cbdc4759ba224c7d516993dc6",
             "listing_sha256_kind": "utf8_decoded_listing"
           },
           {
@@ -492,7 +491,7 @@
             "reason": "update_without_proven_material_change",
             "publication_date": null,
             "listing_notice": "Volumen 1 CIE-10 2016-cha ¡Actualizado 15/12/2017!",
-            "listing_sha256": "e783ca37be8a3bd6d24a24e90922b8c770b9ae26ffa8f94a52fe2f6a0151517d",
+            "listing_sha256": "86552d5ae434c8c788d5b80247149a14958e955cbdc4759ba224c7d516993dc6",
             "listing_sha256_kind": "utf8_decoded_listing"
           },
           {
@@ -502,7 +501,7 @@
             "reason": "missing_explicit_publication_date",
             "publication_date": null,
             "listing_notice": "Volumen 2 Manual de Instrucciones ¡Agregado el 07/08/2015!",
-            "listing_sha256": "e783ca37be8a3bd6d24a24e90922b8c770b9ae26ffa8f94a52fe2f6a0151517d",
+            "listing_sha256": "86552d5ae434c8c788d5b80247149a14958e955cbdc4759ba224c7d516993dc6",
             "listing_sha256_kind": "utf8_decoded_listing"
           },
           {
@@ -512,7 +511,7 @@
             "reason": "update_without_proven_material_change",
             "publication_date": null,
             "listing_notice": "Volumen 3 Índice Alfabético Nota: ¡Actualizado el 01/03/2018!",
-            "listing_sha256": "e783ca37be8a3bd6d24a24e90922b8c770b9ae26ffa8f94a52fe2f6a0151517d",
+            "listing_sha256": "86552d5ae434c8c788d5b80247149a14958e955cbdc4759ba224c7d516993dc6",
             "listing_sha256_kind": "utf8_decoded_listing"
           },
           {
@@ -522,7 +521,7 @@
             "reason": "missing_explicit_publication_date",
             "publication_date": null,
             "listing_notice": "Actualización Catalogo Diagnosticos.pdf ¡Agregado 26/03/2015!",
-            "listing_sha256": "e783ca37be8a3bd6d24a24e90922b8c770b9ae26ffa8f94a52fe2f6a0151517d",
+            "listing_sha256": "86552d5ae434c8c788d5b80247149a14958e955cbdc4759ba224c7d516993dc6",
             "listing_sha256_kind": "utf8_decoded_listing"
           },
           {
@@ -532,7 +531,7 @@
             "reason": "missing_explicit_publication_date",
             "publication_date": null,
             "listing_notice": "Decreto Norma Técnica sobre Uso de CIE 10",
-            "listing_sha256": "e783ca37be8a3bd6d24a24e90922b8c770b9ae26ffa8f94a52fe2f6a0151517d",
+            "listing_sha256": "86552d5ae434c8c788d5b80247149a14958e955cbdc4759ba224c7d516993dc6",
             "listing_sha256_kind": "utf8_decoded_listing"
           },
           {
@@ -542,7 +541,7 @@
             "reason": "missing_explicit_publication_date",
             "publication_date": null,
             "listing_notice": "Decreto 356 Complementa Decreto Uso de la CIE-10 ¡Agregado 15/12/2017!",
-            "listing_sha256": "e783ca37be8a3bd6d24a24e90922b8c770b9ae26ffa8f94a52fe2f6a0151517d",
+            "listing_sha256": "86552d5ae434c8c788d5b80247149a14958e955cbdc4759ba224c7d516993dc6",
             "listing_sha256_kind": "utf8_decoded_listing"
           },
           {
@@ -552,7 +551,7 @@
             "reason": "missing_explicit_publication_date",
             "publication_date": null,
             "listing_notice": "Resolución Nº 783: DEIS – Centro de referencia FIC",
-            "listing_sha256": "e783ca37be8a3bd6d24a24e90922b8c770b9ae26ffa8f94a52fe2f6a0151517d",
+            "listing_sha256": "86552d5ae434c8c788d5b80247149a14958e955cbdc4759ba224c7d516993dc6",
             "listing_sha256_kind": "utf8_decoded_listing"
           }
         ],
@@ -627,16 +626,16 @@
         "latest_verified_publication_date": "2026-06-25",
         "poll_mode": "daily_engine"
       },
-      "engine_checked_at": "2026-12-11T10:16:06.521447+00:00",
+      "engine_checked_at": "2026-12-12T12:54:44.293059+00:00",
       "poll_mode": "daily_engine",
       "latest_verified_publication_at": "2026-06-25"
     },
     "redsalud": {
       "name": "RedSalud",
-      "checked_at": "2026-12-11T10:16:06.527255+00:00",
+      "checked_at": "2026-12-12T12:54:44.298684+00:00",
       "last_signal_at": "2026-09-21",
       "discovered": 45,
-      "new": 1,
+      "new": 0,
       "published": 0,
       "live_pending": 0,
       "backfill_pending": 0,
@@ -649,9 +648,9 @@
       "coverage_status": "unverified",
       "content_freshness": "older",
       "latest_original_at": "2026-12-10",
-      "editorial_outcome": "rejected",
-      "evaluation_performed": true,
-      "processed_rejections": 1,
+      "editorial_outcome": "not_evaluated",
+      "evaluation_performed": false,
+      "processed_rejections": 0,
       "counts_scope": {
         "discovered": "this_run",
         "new": "this_run",
@@ -721,7 +720,7 @@
     },
     "bupa_chile": {
       "name": "Bupa Chile",
-      "checked_at": "2026-12-11T10:16:06.532853+00:00",
+      "checked_at": "2026-12-12T12:54:44.304029+00:00",
       "last_signal_at": "2026-08-13",
       "discovered": 51,
       "new": 0,
@@ -984,7 +983,7 @@
     },
     "fonasa_datos_abiertos": {
       "name": "Fondo Nacional de Salud (FONASA)",
-      "checked_at": "2026-12-11T10:16:06.504445+00:00",
+      "checked_at": "2026-12-12T12:54:44.276720+00:00",
       "last_signal_at": null,
       "discovered": 0,
       "new": 0,
@@ -1078,30 +1077,30 @@
         "partial_failure": true,
         "poll_mode": "daily_engine"
       },
-      "engine_checked_at": "2026-12-11T10:16:06.504445+00:00",
+      "engine_checked_at": "2026-12-12T12:54:44.276720+00:00",
       "poll_mode": "daily_engine"
     },
     "suseso_news": {
       "name": "Superintendencia de Seguridad Social (SUSESO)",
-      "checked_at": "2026-12-11T10:16:06.553066+00:00",
+      "checked_at": "2026-12-12T12:54:44.321407+00:00",
       "last_signal_at": "2026-12-07",
-      "discovered": 6,
-      "new": 1,
+      "discovered": 0,
+      "new": 0,
       "published": 0,
       "live_pending": 0,
       "backfill_pending": 0,
       "pending": 0,
       "deferred": 0,
       "rejected": 12,
-      "status": "warning",
-      "error": null,
-      "technical_status": "ok",
-      "coverage_status": "observed",
+      "status": "error",
+      "error": "URLError",
+      "technical_status": "error",
+      "coverage_status": "unverified",
       "content_freshness": "recent",
       "latest_original_at": "2026-12-10",
       "editorial_outcome": "not_evaluated",
       "evaluation_performed": false,
-      "processed_rejections": 1,
+      "processed_rejections": 0,
       "counts_scope": {
         "discovered": "this_run",
         "new": "this_run",
@@ -1112,20 +1111,20 @@
     },
     "suseso_fiscalizacion": {
       "name": "Superintendencia de Seguridad Social (SUSESO)",
-      "checked_at": "2026-12-11T10:16:06.560261+00:00",
+      "checked_at": "2026-12-12T12:54:44.328111+00:00",
       "last_signal_at": "2026-12-02",
-      "discovered": 1345,
-      "new": 1,
+      "discovered": 0,
+      "new": 0,
       "published": 0,
       "live_pending": 1,
       "backfill_pending": 1,
       "pending": 2,
       "deferred": 51,
       "rejected": 119,
-      "status": "warning",
-      "error": null,
-      "technical_status": "ok",
-      "coverage_status": "gap",
+      "status": "error",
+      "error": "RuntimeError",
+      "technical_status": "error",
+      "coverage_status": "blocked",
       "content_freshness": "older",
       "latest_original_at": "2026-12-10",
       "editorial_outcome": "not_evaluated",
@@ -1138,64 +1137,51 @@
         "processed_rejections": "this_run",
         "rejected": "cumulative_queue"
       },
-      "last_observed_event_at": "2026-12-10",
-      "last_observed_publication_at": "2026-12-10",
+      "last_observed_event_at": null,
+      "last_observed_publication_at": null,
       "surfaces": [
         {
           "url": "https://www.suseso.gob.cl/612/w3-propertyvalue-30981.html",
-          "status": "parsed",
-          "documents": 376,
-          "undated": 0
+          "status": "error",
+          "error": "URLError"
         },
         {
           "url": "https://www.suseso.gob.cl/612/w3-propertyvalue-30982.html",
-          "status": "parsed",
-          "documents": 425,
-          "undated": 0
+          "status": "error",
+          "error": "URLError"
         },
         {
           "url": "https://www.suseso.gob.cl/609/w3-propertyvalue-799701.html",
-          "status": "parsed",
-          "documents": 104,
-          "undated": 0,
-          "surface_kind": "professionals"
+          "status": "error",
+          "error": "URLError"
         },
         {
           "url": "https://www.suseso.gob.cl/609/w3-propertyvalue-806511.html",
-          "status": "parsed",
-          "documents": 109,
-          "undated": 0,
-          "surface_kind": "entities"
+          "status": "error",
+          "error": "URLError"
         },
         {
           "url": "https://www.suseso.gob.cl/609/w3-propertyvalue-559471.html",
-          "status": "parsed",
-          "documents": 167,
-          "undated": 167,
-          "surface_kind": "reports"
+          "status": "error",
+          "error": "URLError"
         },
         {
           "url": "https://www.suseso.gob.cl/609/w3-propertyvalue-715128.html",
-          "status": "parsed",
-          "documents": 282,
-          "undated": 282,
-          "surface_kind": "reports"
+          "status": "error",
+          "error": "URLError"
         },
         {
           "url": "https://www.suseso.gob.cl/609/w3-propertyvalue-814414.html",
-          "status": "parsed",
-          "documents": 10,
-          "undated": 10,
-          "surface_kind": "medical_reports"
+          "status": "error",
+          "error": "URLError"
         },
         {
           "url": "https://www.suseso.gob.cl/605/w3-propertyname-536.html",
-          "status": "parsed",
-          "documents": 228,
-          "surface_kind": "official_news"
+          "status": "error",
+          "error": "URLError"
         }
       ],
-      "undated_observations": 459,
+      "undated_observations": 0,
       "coverage_complete": false,
       "archived": 1080,
       "rejection_reasons": {
@@ -1208,39 +1194,39 @@
       "published_total": 163,
       "final_state": "OPERATIVE_DEGRADED",
       "pages_checked": 8,
-      "items_discovered": 1345,
-      "unique_items": 1345,
-      "surface_rows_discovered": 1701,
-      "items_recent": 154,
-      "items_material": 82,
-      "items_recent_enforcement": 82,
+      "items_discovered": 0,
+      "unique_items": 0,
+      "surface_rows_discovered": 0,
+      "items_recent": 0,
+      "items_material": 0,
+      "items_recent_enforcement": 0,
       "parse_errors": 0,
-      "surface_errors": 0,
+      "surface_errors": 8,
       "windows": {
         "30": {
-          "items_recent": 64,
-          "enforcement_recent": 43,
-          "official_news_recent": 19,
-          "related_normative_recent": 2,
-          "published": 43,
-          "rejected": 2,
-          "deferred": 1,
-          "items_material": 43,
+          "items_recent": 0,
+          "enforcement_recent": 0,
+          "official_news_recent": 0,
+          "related_normative_recent": 0,
+          "published": 0,
+          "rejected": 0,
+          "deferred": 0,
+          "items_material": 0,
           "unaccounted": 0
         },
         "90": {
-          "items_recent": 154,
-          "enforcement_recent": 82,
-          "official_news_recent": 58,
-          "related_normative_recent": 14,
-          "published": 82,
-          "rejected": 29,
-          "deferred": 1,
-          "items_material": 82,
+          "items_recent": 0,
+          "enforcement_recent": 0,
+          "official_news_recent": 0,
+          "related_normative_recent": 0,
+          "published": 0,
+          "rejected": 0,
+          "deferred": 0,
+          "items_material": 0,
           "unaccounted": 0
         }
       },
-      "coverage_reason": "listed_documents_only; not site-wide reconciliation",
+      "coverage_reason": "no_surface_receipt; discovery_count_is_not_coverage",
       "counter_semantics": {
         "discovered": "documents in this discovery run, including historical",
         "new": "queue additions this run",
@@ -1249,12 +1235,11 @@
         "pending": "current queue stock",
         "rejected": "queue stock with evaluated rejection",
         "archived": "queue stock beyond backfill horizon"
-      },
-      "zero_published_reason": "pending_or_deferred_candidates"
+      }
     },
     "prestadores_data": {
       "name": "Superintendencia de Salud · Intendencia de Prestadores",
-      "checked_at": "2026-12-11T10:16:06.656947+00:00",
+      "checked_at": "2026-12-12T12:54:44.414309+00:00",
       "last_signal_at": "2026-10-29",
       "discovered": 4,
       "new": 0,
@@ -1373,7 +1358,7 @@
     },
     "andes_salud": {
       "name": "Andes Salud",
-      "checked_at": "2026-12-11T10:16:06.697618+00:00",
+      "checked_at": "2026-12-12T12:54:44.452664+00:00",
       "last_signal_at": "2026-10-29",
       "discovered": 26,
       "new": 0,
@@ -1384,7 +1369,7 @@
       "deferred": 0,
       "rejected": 26,
       "status": "error",
-      "error": "partial_discovery: https://www.andessalud.cl/destacamos/campana-hazte-la-matencion: CMS item outside reviewed path or detail verification failed; https://www.andessalud.cl/sin-categoria/bebes-prematuros-que-cuidados-necesitan-y-como-es-su-desarrollo: CMS item outside reviewed path or detail verification failed; https://www.andessalud.cl/sin-categoria/cancer-de-pancreas-sintomas-factores-de-riesgo-y-metodos-de-diagnostico: CMS item outside reviewed path or detail verification failed; https://www.andessalud.cl/sin-categoria/cancer-de-pulmon-sintomas-factores-de-riesgo-y-como-detectarlo-a-tiempo: CMS item outside reviewed path or detail verification failed; https://www.andessalud.cl/sin-categoria/hidratacion-de-la-piel-como-cuidarla-frente-a-los-cambios-de-temperatura: CMS item outside reviewed path or detail verification failed; https://www.andessalud.cl/sin-categoria/maniobra-de-heimlich-que-es-cuando-se-utiliza-y-como-actuar-ante-un-atragantamiento: CMS item outside reviewed path or detail verification failed; https://www.andessalud.cl/sin-categoria/seguridad-en-playas-y-piscinas-consejos-para-prevenir-accidentes-durante-el-verano: CMS item outside reviewed path or detail verification failed",
+      "error": "partial_discovery: https://www.andessalud.cl/destacamos/campana-hazte-la-matencion: CMS item outside reviewed path or detail verification failed; https://www.andessalud.cl/sin-categoria/bebes-prematuros-que-cuidados-necesitan-y-como-es-su-desarrollo: CMS item outside reviewed path or detail verification failed; https://www.andessalud.cl/sin-categoria/cancer-de-pancreas-sintomas-factores-de-riesgo-y-metodos-de-diagnostico: CMS item outside reviewed path or detail verification failed; https://www.andessalud.cl/sin-categoria/cancer-de-pulmon-sintomas-factores-de-riesgo-y-como-detectarlo-a-tiempo: CMS item outside reviewed path or detail verification failed; https://www.andessalud.cl/sin-categoria/como-mejorar-la-postura-y-cuidar-tu-espalda-durante-el-trabajo-y-las-actividades-diarias: CMS item outside reviewed path or detail verification failed; https://www.andessalud.cl/sin-categoria/hidratacion-de-la-piel-como-cuidarla-frente-a-los-cambios-de-temperatura: CMS item outside reviewed path or detail verification failed; https://www.andessalud.cl/sin-categoria/maniobra-de-heimlich-que-es-cuando-se-utiliza-y-como-actuar-ante-un-atragantamiento: CMS item outside reviewed path or detail verification failed; https://www.andessalud.cl/sin-categoria/seguridad-en-playas-y-piscinas-consejos-para-prevenir-accidentes-durante-el-verano: CMS item outside reviewed path or detail verification failed",
       "technical_status": "error",
       "coverage_status": "unverified",
       "content_freshness": "older",
@@ -1707,7 +1692,7 @@
     },
     "achs_seguro_laboral": {
       "name": "Achs Seguro Laboral",
-      "checked_at": "2026-12-11T10:16:06.680206+00:00",
+      "checked_at": "2026-12-12T12:54:44.436351+00:00",
       "last_signal_at": "2026-09-24",
       "discovered": 30,
       "new": 0,
@@ -1735,15 +1720,15 @@
       },
       "coverage_window": {
         "convention": "rolling_elapsed_days_inclusive",
-        "end": "2026-12-11",
-        "start_30": "2026-11-11",
-        "start_90": "2026-09-12"
+        "end": "2026-12-12",
+        "start_30": "2026-11-12",
+        "start_90": "2026-09-13"
       },
       "pages_checked": 3,
       "recent_items": {
         "30": {
-          "start": "2026-11-11",
-          "end": "2026-12-11",
+          "start": "2026-11-12",
+          "end": "2026-12-12",
           "dated_articles": 9,
           "expected_role": 9,
           "candidates": 0,
@@ -1758,8 +1743,8 @@
           }
         },
         "90": {
-          "start": "2026-09-12",
-          "end": "2026-12-11",
+          "start": "2026-09-13",
+          "end": "2026-12-12",
           "dated_articles": 30,
           "expected_role": 30,
           "candidates": 6,
@@ -1783,16 +1768,16 @@
     },
     "mutual_seguridad": {
       "name": "Mutual de Seguridad CChC",
-      "checked_at": "2026-12-11T10:16:06.691691+00:00",
+      "checked_at": "2026-12-12T12:54:44.447318+00:00",
       "last_signal_at": "2026-08-27",
       "discovered": 65,
-      "new": 0,
+      "new": 9,
       "published": 0,
       "live_pending": 0,
       "backfill_pending": 0,
       "pending": 0,
       "deferred": 1,
-      "rejected": 176,
+      "rejected": 185,
       "status": "warning",
       "error": "SourceDiscoveryError",
       "technical_status": "partial",
@@ -1801,7 +1786,7 @@
       "latest_original_at": null,
       "editorial_outcome": "not_evaluated",
       "evaluation_performed": false,
-      "processed_rejections": 0,
+      "processed_rejections": 9,
       "counts_scope": {
         "discovered": "this_run",
         "new": "this_run",
@@ -1811,19 +1796,19 @@
       },
       "error_detail": {
         "code": "pagination_stalled_before_90_day_cutoff",
-        "url": "https://www.mutual.cl/portal/publico/empresa/home/nuestra-mutual/noticias/!ut/p/z1/04_Sj9CPykssy0xPLMnMz0vMAfIjo8zijQ29zTyNLYyMLH2dzA3MzP1MLEwtfAwNLMz0w1EVBBiEGhqYOfn5elsYGBt7hhrqR1GgP9jUhDj9BjiAowGJ9mMqiMJvfLh-FKoVWEIAn4JgU2NCCkygCvC4oiA3NDQ0wiDTM11REQChQxHT/p0/IZ7_31K6I38229MB7067N4858L10O0=CZ6_31K6I38229MB7067N4858L1086=MKBmeQFBuw=GH=/",
-        "message": "pagination_stalled_before_90_day_cutoff: https://www.mutual.cl/portal/publico/empresa/home/nuestra-mutual/noticias/!ut/p/z1/04_Sj9CPykssy0xPLMnMz0vMAfIjo8zijQ29zTyNLYyMLH2dzA3MzP1MLEwtfAwNLMz0w1EVBBiEGhqYOfn5elsYGBt7hhrqR1GgP9jUhDj9BjiAowGJ9mMqiMJvfLh-FKoVWEIAn4JgU2NCCkygCvC4oiA3NDQ0wiDTM11REQChQxHT/p0/IZ7_31K6I38229MB7067N4858L10O0=CZ6_31K6I38229MB7067N4858L1086=MKBmeQFBuw=GH=/"
+        "url": "https://www.mutual.cl/portal/publico/empresa/home/nuestra-mutual/noticias/!ut/p/z1/04_Sj9CPykssy0xPLMnMz0vMAfIjo8zijQ29zTyNLYyMLH2dzA3MzP1MLEwtfAwNLMz0w1EVBBiEGhqYOfn5elsYGBt7hhrqR1GgP9jUhDj9BjiAowGJ9mMqiMJvfLh-FKoVWEIAn4JgU2NCCkygCvC4oiA3NDQ0wiDTM11REQChQxHT/p0/IZ7_31K6I38229MB7067N4858L10O0=CZ6_31K6I38229MB7067N4858L1086=MKXLMDuw=GH=/",
+        "message": "pagination_stalled_before_90_day_cutoff: https://www.mutual.cl/portal/publico/empresa/home/nuestra-mutual/noticias/!ut/p/z1/04_Sj9CPykssy0xPLMnMz0vMAfIjo8zijQ29zTyNLYyMLH2dzA3MzP1MLEwtfAwNLMz0w1EVBBiEGhqYOfn5elsYGBt7hhrqR1GgP9jUhDj9BjiAowGJ9mMqiMJvfLh-FKoVWEIAn4JgU2NCCkygCvC4oiA3NDQ0wiDTM11REQChQxHT/p0/IZ7_31K6I38229MB7067N4858L10O0=CZ6_31K6I38229MB7067N4858L1086=MKXLMDuw=GH=/"
       },
       "coverage_window": {
-        "as_of_chile": "2026-12-11",
-        "30_day_start": "2026-11-11",
-        "90_day_start": "2026-09-12"
+        "as_of_chile": "2026-12-12",
+        "30_day_start": "2026-11-12",
+        "90_day_start": "2026-09-13"
       },
       "pages_checked": 14,
       "recent_items": {
         "30": {
-          "start": "2026-11-11",
-          "end": "2026-12-11",
+          "start": "2026-11-12",
+          "end": "2026-12-12",
           "dated_articles": 42,
           "expected_role": 42,
           "candidates": 0,
@@ -1833,14 +1818,14 @@
           "unknown_date_items": 0,
           "complete": false,
           "content_kinds": {
-            "news": 22,
-            "prevention": 18,
+            "prevention": 16,
+            "news": 24,
             "commercial": 2
           }
         },
         "90": {
-          "start": "2026-09-12",
-          "end": "2026-12-11",
+          "start": "2026-09-13",
+          "end": "2026-12-12",
           "dated_articles": 65,
           "expected_role": 65,
           "candidates": 1,
@@ -1850,8 +1835,8 @@
           "unknown_date_items": 0,
           "complete": false,
           "content_kinds": {
-            "news": 35,
-            "prevention": 27,
+            "prevention": 24,
+            "news": 38,
             "commercial": 3
           }
         }
@@ -1861,93 +1846,93 @@
       "technical_failures": [
         {
           "code": "pagination_stalled_before_90_day_cutoff",
-          "url": "https://www.mutual.cl/portal/publico/empresa/home/nuestra-mutual/noticias/!ut/p/z1/04_Sj9CPykssy0xPLMnMz0vMAfIjo8zijQ29zTyNLYyMLH2dzA3MzP1MLEwtfAwNLMz0w1EVBBiEGhqYOfn5elsYGBt7hhrqR1GgP9jUhDj9BjiAowGJ9mMqiMJvfLh-FKoVWEIAn4JgU2NCCkygCvC4oiA3NDQ0wiDTM11REQChQxHT/p0/IZ7_31K6I38229MB7067N4858L10O0=CZ6_31K6I38229MB7067N4858L1086=MKBmeQFBuw=GH=/",
+          "url": "https://www.mutual.cl/portal/publico/empresa/home/nuestra-mutual/noticias/!ut/p/z1/04_Sj9CPykssy0xPLMnMz0vMAfIjo8zijQ29zTyNLYyMLH2dzA3MzP1MLEwtfAwNLMz0w1EVBBiEGhqYOfn5elsYGBt7hhrqR1GgP9jUhDj9BjiAowGJ9mMqiMJvfLh-FKoVWEIAn4JgU2NCCkygCvC4oiA3NDQ0wiDTM11REQChQxHT/p0/IZ7_31K6I38229MB7067N4858L10O0=CZ6_31K6I38229MB7067N4858L1086=MKXLMDuw=GH=/",
           "branch": "component-2",
           "oldest_verified_listing_date": "2026-11-20",
           "detail": "publisher paginator repeated the page before reaching the 90-day start"
         },
         {
           "code": "pagination_stalled_before_90_day_cutoff",
-          "url": "https://www.mutual.cl/portal/publico/empresa/home/nuestra-mutual/noticias/!ut/p/z1/04_Sj9CPykssy0xPLMnMz0vMAfIjo8zijQ29zTyNLYyMLH2dzA3MzP1MLEwtfAwNLMz0w1EVBBiEGhqYOfn5elsYGBt7hhrqR1GgP9jUhDj9BjiAowGJ9mMqiMJvfLh-FKoVWEIAn4JgU2NCCkygCvC4oiA3NDQ0wiDTM11REQChQxHT/p0/IZ7_31K6I38229MB7067N4858L10O0=CZ6_31K6I38229MB7067N4858L1086=MKBmeQFBuw=GL=/",
+          "url": "https://www.mutual.cl/portal/publico/empresa/home/nuestra-mutual/noticias/!ut/p/z1/04_Sj9CPykssy0xPLMnMz0vMAfIjo8zijQ29zTyNLYyMLH2dzA3MzP1MLEwtfAwNLMz0w1EVBBiEGhqYOfn5elsYGBt7hhrqR1GgP9jUhDj9BjiAowGJ9mMqiMJvfLh-FKoVWEIAn4JgU2NCCkygCvC4oiA3NDQ0wiDTM11REQChQxHT/p0/IZ7_31K6I38229MB7067N4858L10O0=CZ6_31K6I38229MB7067N4858L1086=MKXLMDuw=GL=/",
           "branch": "component-3",
-          "oldest_verified_listing_date": "2026-12-02",
+          "oldest_verified_listing_date": "2026-12-09",
           "detail": "publisher paginator repeated the page before reaching the 90-day start"
         },
         {
           "code": "pagination_stalled_before_90_day_cutoff",
-          "url": "https://www.mutual.cl/portal/publico/empresa/home/nuestra-mutual/noticias/!ut/p/z1/04_Sj9CPykssy0xPLMnMz0vMAfIjo8zijQ29zTyNLYyMLH2dzA3MzP1MLEwtfAwNLMz0w1EVBBiEGhqYOfn5elsYGBt7hhrqR1GgP9jUhDj9BjiAowGJ9mMqiMJvfLh-FKoVWEIAn4JgU2NCCkygCvC4oiA3NDQ0wiDTM11REQChQxHT/p0/IZ7_31K6I38229MB7067N4858L10O0=CZ6_31K6I38229MB7067N4858L1086=MKBmeQFBuw=GP=/",
+          "url": "https://www.mutual.cl/portal/publico/empresa/home/nuestra-mutual/noticias/!ut/p/z1/04_Sj9CPykssy0xPLMnMz0vMAfIjo8zijQ29zTyNLYyMLH2dzA3MzP1MLEwtfAwNLMz0w1EVBBiEGhqYOfn5elsYGBt7hhrqR1GgP9jUhDj9BjiAowGJ9mMqiMJvfLh-FKoVWEIAn4JgU2NCCkygCvC4oiA3NDQ0wiDTM11REQChQxHT/p0/IZ7_31K6I38229MB7067N4858L10O0=CZ6_31K6I38229MB7067N4858L1086=MKXLMDuw=GP=/",
           "branch": "component-4",
-          "oldest_verified_listing_date": "2026-12-02",
+          "oldest_verified_listing_date": "2026-12-11",
           "detail": "publisher paginator repeated the page before reaching the 90-day start"
         },
         {
           "code": "pagination_stalled_before_90_day_cutoff",
-          "url": "https://www.mutual.cl/portal/publico/empresa/home/nuestra-mutual/noticias/!ut/p/z1/04_Sj9CPykssy0xPLMnMz0vMAfIjo8zijQ29zTyNLYyMLH2dzA3MzP1MLEwtfAwNLMz0w1EVBBiEGhqYOfn5elsYGBt7hhrqR1GgP9jUhDj9BjiAowGJ9mMqiMJvfLh-FKoVWEIAn4JgU2NCCkygCvC4oiA3NDQ0wiDTM11REQChQxHT/p0/IZ7_31K6I38229MB7067N4858L10O0=CZ6_31K6I38229MB7067N4858L1086=MKBmeQFBuw=GDB=/",
+          "url": "https://www.mutual.cl/portal/publico/empresa/home/nuestra-mutual/noticias/!ut/p/z1/04_Sj9CPykssy0xPLMnMz0vMAfIjo8zijQ29zTyNLYyMLH2dzA3MzP1MLEwtfAwNLMz0w1EVBBiEGhqYOfn5elsYGBt7hhrqR1GgP9jUhDj9BjiAowGJ9mMqiMJvfLh-FKoVWEIAn4JgU2NCCkygCvC4oiA3NDQ0wiDTM11REQChQxHT/p0/IZ7_31K6I38229MB7067N4858L10O0=CZ6_31K6I38229MB7067N4858L1086=MKXLMDuw=GDB=/",
           "branch": "component-5",
-          "oldest_verified_listing_date": "2026-10-07",
+          "oldest_verified_listing_date": "2026-10-12",
           "detail": "publisher paginator repeated the page before reaching the 90-day start"
         },
         {
           "code": "pagination_stalled_before_90_day_cutoff",
-          "url": "https://www.mutual.cl/portal/publico/empresa/home/nuestra-mutual/noticias/!ut/p/z1/04_Sj9CPykssy0xPLMnMz0vMAfIjo8zijQ29zTyNLYyMLH2dzA3MzP1MLEwtfAwNLMz0w1EVBBiEGhqYOfn5elsYGBt7hhrqR1GgP9jUhDj9BjiAowGJ9mMqiMJvfLh-FKoVWEIAn4JgU2NCCkygCvC4oiA3NDQ0wiDTM11REQChQxHT/p0/IZ7_31K6I38229MB7067N4858L10O0=CZ6_31K6I38229MB7067N4858L1086=MKBmeQFBuw=GPB=/",
+          "url": "https://www.mutual.cl/portal/publico/empresa/home/nuestra-mutual/noticias/!ut/p/z1/04_Sj9CPykssy0xPLMnMz0vMAfIjo8zijQ29zTyNLYyMLH2dzA3MzP1MLEwtfAwNLMz0w1EVBBiEGhqYOfn5elsYGBt7hhrqR1GgP9jUhDj9BjiAowGJ9mMqiMJvfLh-FKoVWEIAn4JgU2NCCkygCvC4oiA3NDQ0wiDTM11REQChQxHT/p0/IZ7_31K6I38229MB7067N4858L10O0=CZ6_31K6I38229MB7067N4858L1086=MKXLMDuw=GPB=/",
           "branch": "component-9",
           "oldest_verified_listing_date": "2026-11-10",
           "detail": "publisher paginator repeated the page before reaching the 90-day start"
         },
         {
           "code": "pagination_stalled_before_90_day_cutoff",
-          "url": "https://www.mutual.cl/portal/publico/empresa/home/nuestra-mutual/noticias/!ut/p/z1/04_Sj9CPykssy0xPLMnMz0vMAfIjo8zijQ29zTyNLYyMLH2dzA3MzP1MLEwtfAwNLMz0w1EVBBiEGhqYOfn5elsYGBt7hhrqR1GgP9jUhDj9BjiAowGJ9mMqiMJvfLh-FKoVWEIAn4JgU2NCCkygCvC4oiA3NDQ0wiDTM11REQChQxHT/p0/IZ7_31K6I38229MB7067N4858L10O0=CZ6_31K6I38229MB7067N4858L1086=MKBmeQFBuw=GDC=/",
+          "url": "https://www.mutual.cl/portal/publico/empresa/home/nuestra-mutual/noticias/!ut/p/z1/04_Sj9CPykssy0xPLMnMz0vMAfIjo8zijQ29zTyNLYyMLH2dzA3MzP1MLEwtfAwNLMz0w1EVBBiEGhqYOfn5elsYGBt7hhrqR1GgP9jUhDj9BjiAowGJ9mMqiMJvfLh-FKoVWEIAn4JgU2NCCkygCvC4oiA3NDQ0wiDTM11REQChQxHT/p0/IZ7_31K6I38229MB7067N4858L10O0=CZ6_31K6I38229MB7067N4858L1086=MKXLMDuw=GDC=/",
           "branch": "component-10",
-          "oldest_verified_listing_date": "2026-11-19",
+          "oldest_verified_listing_date": "2026-11-27",
           "detail": "publisher paginator repeated the page before reaching the 90-day start"
         },
         {
           "code": "pagination_stalled_before_90_day_cutoff",
-          "url": "https://www.mutual.cl/portal/publico/empresa/home/nuestra-mutual/noticias/!ut/p/z1/04_Sj9CPykssy0xPLMnMz0vMAfIjo8zijQ29zTyNLYyMLH2dzA3MzP1MLEwtfAwNLMz0w1EVBBiEGhqYOfn5elsYGBt7hhrqR1GgP9jUhDj9BjiAowGJ9mMqiMJvfLh-FKoVWEIAn4JgU2NCCkygCvC4oiA3NDQ0wiDTM11REQChQxHT/p0/IZ7_31K6I38229MB7067N4858L10O0=CZ6_31K6I38229MB7067N4858L1086=MKBmeQFBuw=GHC=/",
+          "url": "https://www.mutual.cl/portal/publico/empresa/home/nuestra-mutual/noticias/!ut/p/z1/04_Sj9CPykssy0xPLMnMz0vMAfIjo8zijQ29zTyNLYyMLH2dzA3MzP1MLEwtfAwNLMz0w1EVBBiEGhqYOfn5elsYGBt7hhrqR1GgP9jUhDj9BjiAowGJ9mMqiMJvfLh-FKoVWEIAn4JgU2NCCkygCvC4oiA3NDQ0wiDTM11REQChQxHT/p0/IZ7_31K6I38229MB7067N4858L10O0=CZ6_31K6I38229MB7067N4858L1086=MKXLMDuw=GHC=/",
           "branch": "component-11",
-          "oldest_verified_listing_date": "2026-12-02",
+          "oldest_verified_listing_date": "2026-12-11",
           "detail": "publisher paginator repeated the page before reaching the 90-day start"
         },
         {
           "code": "pagination_stalled_before_90_day_cutoff",
-          "url": "https://www.mutual.cl/portal/publico/empresa/home/nuestra-mutual/noticias/!ut/p/z1/04_Sj9CPykssy0xPLMnMz0vMAfIjo8zijQ29zTyNLYyMLH2dzA3MzP1MLEwtfAwNLMz0w1EVBBiEGhqYOfn5elsYGBt7hhrqR1GgP9jUhDj9BjiAowGJ9mMqiMJvfLh-FKoVWEIAn4JgU2NCCkygCvC4oiA3NDQ0wiDTM11REQChQxHT/p0/IZ7_31K6I38229MB7067N4858L10O0=CZ6_31K6I38229MB7067N4858L1086=MKBmeQFBuw=GLC=/",
+          "url": "https://www.mutual.cl/portal/publico/empresa/home/nuestra-mutual/noticias/!ut/p/z1/04_Sj9CPykssy0xPLMnMz0vMAfIjo8zijQ29zTyNLYyMLH2dzA3MzP1MLEwtfAwNLMz0w1EVBBiEGhqYOfn5elsYGBt7hhrqR1GgP9jUhDj9BjiAowGJ9mMqiMJvfLh-FKoVWEIAn4JgU2NCCkygCvC4oiA3NDQ0wiDTM11REQChQxHT/p0/IZ7_31K6I38229MB7067N4858L10O0=CZ6_31K6I38229MB7067N4858L1086=MKXLMDuw=GLC=/",
           "branch": "component-12",
           "oldest_verified_listing_date": "2026-10-19",
           "detail": "publisher paginator repeated the page before reaching the 90-day start"
         },
         {
           "code": "pagination_stalled_before_90_day_cutoff",
-          "url": "https://www.mutual.cl/portal/publico/empresa/home/nuestra-mutual/noticias/!ut/p/z1/04_Sj9CPykssy0xPLMnMz0vMAfIjo8zijQ29zTyNLYyMLH2dzA3MzP1MLEwtfAwNLMz0w1EVBBiEGhqYOfn5elsYGBt7hhrqR1GgP9jUhDj9BjiAowGJ9mMqiMJvfLh-FKoVWEIAn4JgU2NCCkygCvC4oiA3NDQ0wiDTM11REQChQxHT/p0/IZ7_31K6I38229MB7067N4858L10O0=CZ6_31K6I38229MB7067N4858L1086=MKBmeQFBuw=GPC=/",
+          "url": "https://www.mutual.cl/portal/publico/empresa/home/nuestra-mutual/noticias/!ut/p/z1/04_Sj9CPykssy0xPLMnMz0vMAfIjo8zijQ29zTyNLYyMLH2dzA3MzP1MLEwtfAwNLMz0w1EVBBiEGhqYOfn5elsYGBt7hhrqR1GgP9jUhDj9BjiAowGJ9mMqiMJvfLh-FKoVWEIAn4JgU2NCCkygCvC4oiA3NDQ0wiDTM11REQChQxHT/p0/IZ7_31K6I38229MB7067N4858L10O0=CZ6_31K6I38229MB7067N4858L1086=MKXLMDuw=GPC=/",
           "branch": "component-14",
-          "oldest_verified_listing_date": "2026-11-26",
+          "oldest_verified_listing_date": "2026-11-27",
           "detail": "publisher paginator repeated the page before reaching the 90-day start"
         },
         {
           "code": "pagination_stalled_before_90_day_cutoff",
-          "url": "https://www.mutual.cl/portal/publico/empresa/home/nuestra-mutual/noticias/!ut/p/z1/04_Sj9CPykssy0xPLMnMz0vMAfIjo8zijQ29zTyNLYyMLH2dzA3MzP1MLEwtfAwNLMz0w1EVBBiEGhqYOfn5elsYGBt7hhrqR1GgP9jUhDj9BjiAowGJ9mMqiMJvfLh-FKoVWEIAn4JgU2NCCkygCvC4oiA3NDQ0wiDTM11REQChQxHT/p0/IZ7_31K6I38229MB7067N4858L10O0=CZ6_31K6I38229MB7067N4858L1086=MKBmeQFBuw=GDD=/",
+          "url": "https://www.mutual.cl/portal/publico/empresa/home/nuestra-mutual/noticias/!ut/p/z1/04_Sj9CPykssy0xPLMnMz0vMAfIjo8zijQ29zTyNLYyMLH2dzA3MzP1MLEwtfAwNLMz0w1EVBBiEGhqYOfn5elsYGBt7hhrqR1GgP9jUhDj9BjiAowGJ9mMqiMJvfLh-FKoVWEIAn4JgU2NCCkygCvC4oiA3NDQ0wiDTM11REQChQxHT/p0/IZ7_31K6I38229MB7067N4858L10O0=CZ6_31K6I38229MB7067N4858L1086=MKXLMDuw=GDD=/",
           "branch": "component-15",
-          "oldest_verified_listing_date": "2026-11-11",
+          "oldest_verified_listing_date": "2026-11-19",
           "detail": "publisher paginator repeated the page before reaching the 90-day start"
         },
         {
           "code": "pagination_stalled_before_90_day_cutoff",
-          "url": "https://www.mutual.cl/portal/publico/empresa/home/nuestra-mutual/noticias/!ut/p/z1/04_Sj9CPykssy0xPLMnMz0vMAfIjo8zijQ29zTyNLYyMLH2dzA3MzP1MLEwtfAwNLMz0w1EVBBiEGhqYOfn5elsYGBt7hhrqR1GgP9jUhDj9BjiAowGJ9mMqiMJvfLh-FKoVWEIAn4JgU2NCCkygCvC4oiA3NDQ0wiDTM11REQChQxHT/p0/IZ7_31K6I38229MB7067N4858L10O0=CZ6_31K6I38229MB7067N4858L1086=MKBmeQFBuw=GHD=/",
+          "url": "https://www.mutual.cl/portal/publico/empresa/home/nuestra-mutual/noticias/!ut/p/z1/04_Sj9CPykssy0xPLMnMz0vMAfIjo8zijQ29zTyNLYyMLH2dzA3MzP1MLEwtfAwNLMz0w1EVBBiEGhqYOfn5elsYGBt7hhrqR1GgP9jUhDj9BjiAowGJ9mMqiMJvfLh-FKoVWEIAn4JgU2NCCkygCvC4oiA3NDQ0wiDTM11REQChQxHT/p0/IZ7_31K6I38229MB7067N4858L10O0=CZ6_31K6I38229MB7067N4858L1086=MKXLMDuw=GHD=/",
           "branch": "component-16",
           "oldest_verified_listing_date": "2026-09-25",
           "detail": "publisher paginator repeated the page before reaching the 90-day start"
         },
         {
           "code": "pagination_stalled_before_90_day_cutoff",
-          "url": "https://www.mutual.cl/portal/publico/empresa/home/nuestra-mutual/noticias/!ut/p/z1/04_Sj9CPykssy0xPLMnMz0vMAfIjo8zijQ29zTyNLYyMLH2dzA3MzP1MLEwtfAwNLMz0w1EVBBiEGhqYOfn5elsYGBt7hhrqR1GgP9jUhDj9BjiAowGJ9mMqiMJvfLh-FKoVWEIAn4JgU2NCCkygCvC4oiA3NDQ0wiDTM11REQChQxHT/p0/IZ7_31K6I38229MB7067N4858L10O0=CZ6_31K6I38229MB7067N4858L1086=MKBmeQFBuw=GLD=/",
+          "url": "https://www.mutual.cl/portal/publico/empresa/home/nuestra-mutual/noticias/!ut/p/z1/04_Sj9CPykssy0xPLMnMz0vMAfIjo8zijQ29zTyNLYyMLH2dzA3MzP1MLEwtfAwNLMz0w1EVBBiEGhqYOfn5elsYGBt7hhrqR1GgP9jUhDj9BjiAowGJ9mMqiMJvfLh-FKoVWEIAn4JgU2NCCkygCvC4oiA3NDQ0wiDTM11REQChQxHT/p0/IZ7_31K6I38229MB7067N4858L10O0=CZ6_31K6I38229MB7067N4858L1086=MKXLMDuw=GLD=/",
           "branch": "component-18",
-          "oldest_verified_listing_date": "2026-11-20",
+          "oldest_verified_listing_date": "2026-11-27",
           "detail": "publisher paginator repeated the page before reaching the 90-day start"
         },
         {
           "code": "pagination_stalled_before_90_day_cutoff",
-          "url": "https://www.mutual.cl/portal/publico/empresa/home/nuestra-mutual/noticias/!ut/p/z1/04_Sj9CPykssy0xPLMnMz0vMAfIjo8zijQ29zTyNLYyMLH2dzA3MzP1MLEwtfAwNLMz0w1EVBBiEGhqYOfn5elsYGBt7hhrqR1GgP9jUhDj9BjiAowGJ9mMqiMJvfLh-FKoVWEIAn4JgU2NCCkygCvC4oiA3NDQ0wiDTM11REQChQxHT/p0/IZ7_31K6I38229MB7067N4858L10O0=CZ6_31K6I38229MB7067N4858L1086=MKBmeQFBuw=GPD=/",
+          "url": "https://www.mutual.cl/portal/publico/empresa/home/nuestra-mutual/noticias/!ut/p/z1/04_Sj9CPykssy0xPLMnMz0vMAfIjo8zijQ29zTyNLYyMLH2dzA3MzP1MLEwtfAwNLMz0w1EVBBiEGhqYOfn5elsYGBt7hhrqR1GgP9jUhDj9BjiAowGJ9mMqiMJvfLh-FKoVWEIAn4JgU2NCCkygCvC4oiA3NDQ0wiDTM11REQChQxHT/p0/IZ7_31K6I38229MB7067N4858L10O0=CZ6_31K6I38229MB7067N4858L1086=MKXLMDuw=GPD=/",
           "branch": "component-19",
-          "oldest_verified_listing_date": "2026-11-30",
+          "oldest_verified_listing_date": "2026-12-02",
           "detail": "publisher paginator repeated the page before reaching the 90-day start"
         }
       ],
@@ -1956,25 +1941,25 @@
     },
     "ist": {
       "name": "Instituto de Seguridad del Trabajo (IST)",
-      "checked_at": "2026-12-11T10:16:06.685956+00:00",
+      "checked_at": "2026-12-12T12:54:44.441692+00:00",
       "last_signal_at": "2026-07-14",
-      "discovered": 23,
-      "new": 0,
+      "discovered": 24,
+      "new": 1,
       "published": 0,
       "live_pending": 0,
       "backfill_pending": 0,
       "pending": 0,
       "deferred": 0,
-      "rejected": 37,
+      "rejected": 38,
       "status": "ok",
       "error": null,
       "technical_status": "ok",
       "coverage_status": "complete",
       "content_freshness": "older",
-      "latest_original_at": "2026-12-09",
+      "latest_original_at": "2026-12-11",
       "editorial_outcome": "not_evaluated",
       "evaluation_performed": false,
-      "processed_rejections": 0,
+      "processed_rejections": 1,
       "counts_scope": {
         "discovered": "this_run",
         "new": "this_run",
@@ -1984,46 +1969,46 @@
       },
       "coverage_window": {
         "convention": "rolling_elapsed_days_inclusive",
-        "end": "2026-12-11",
-        "start_30": "2026-11-11",
-        "start_90": "2026-09-12"
+        "end": "2026-12-12",
+        "start_30": "2026-11-12",
+        "start_90": "2026-09-13"
       },
       "pages_checked": 3,
       "recent_items": {
         "30": {
-          "start": "2026-11-11",
-          "end": "2026-12-11",
-          "dated_articles": 13,
-          "expected_role": 13,
+          "start": "2026-11-12",
+          "end": "2026-12-12",
+          "dated_articles": 12,
+          "expected_role": 12,
           "candidates": 0,
-          "rejected": 13,
+          "rejected": 12,
           "excluded_role": 0,
           "pending": 0,
           "unknown_date_items": 0,
           "complete": true,
           "content_kinds": {
             "news": 9,
-            "prevention": 4
+            "prevention": 3
           }
         },
         "90": {
-          "start": "2026-09-12",
-          "end": "2026-12-11",
-          "dated_articles": 23,
-          "expected_role": 23,
+          "start": "2026-09-13",
+          "end": "2026-12-12",
+          "dated_articles": 24,
+          "expected_role": 24,
           "candidates": 0,
-          "rejected": 23,
+          "rejected": 24,
           "excluded_role": 0,
           "pending": 0,
           "unknown_date_items": 0,
           "complete": true,
           "content_kinds": {
-            "news": 15,
+            "news": 16,
             "prevention": 8
           }
         }
       },
-      "unique_items": 23,
+      "unique_items": 24,
       "material_items": 0,
       "technical_failures": [],
       "coverage_completeness": true,
@@ -2031,25 +2016,25 @@
     },
     "pulso_latercera": {
       "name": "Pulso / La Tercera",
-      "checked_at": "2026-12-11T10:16:06.633660+00:00",
+      "checked_at": "2026-12-12T12:54:44.391921+00:00",
       "last_signal_at": null,
       "discovered": 606,
-      "new": 7,
+      "new": 28,
       "published": 0,
       "live_pending": 0,
-      "backfill_pending": 7,
-      "pending": 7,
-      "deferred": 314,
-      "rejected": 1571,
+      "backfill_pending": 5,
+      "pending": 5,
+      "deferred": 318,
+      "rejected": 1595,
       "status": "error",
       "error": "partial_discovery",
       "technical_status": "error",
       "coverage_status": "unverified",
       "content_freshness": "unknown",
-      "latest_original_at": "2026-12-11",
+      "latest_original_at": "2026-12-12",
       "editorial_outcome": "not_evaluated",
       "evaluation_performed": true,
-      "processed_rejections": 6,
+      "processed_rejections": 24,
       "counts_scope": {
         "discovered": "this_run",
         "new": "this_run",
@@ -2063,7 +2048,7 @@
     },
     "isp_surveillance": {
       "name": "Instituto de Salud Pública de Chile (ISP)",
-      "checked_at": "2026-12-11T10:16:06.515816+00:00",
+      "checked_at": "2026-12-12T12:54:44.287610+00:00",
       "last_signal_at": null,
       "discovered": 1,
       "new": 0,
@@ -2143,31 +2128,31 @@
         "latest_verified_publication_date": "2026-06-17",
         "poll_mode": "daily_engine"
       },
-      "engine_checked_at": "2026-12-11T10:16:06.515816+00:00",
+      "engine_checked_at": "2026-12-12T12:54:44.287610+00:00",
       "poll_mode": "daily_engine",
       "latest_verified_publication_at": "2026-06-17"
     },
     "clinicas_chile": {
       "name": "Clínicas de Chile A.G.",
-      "checked_at": "2026-12-11T10:16:06.538681+00:00",
+      "checked_at": "2026-12-12T12:54:44.309699+00:00",
       "last_signal_at": "2026-10-02",
       "discovered": 39,
-      "new": 0,
+      "new": 1,
       "published": 0,
       "live_pending": 0,
       "backfill_pending": 0,
       "pending": 0,
       "deferred": 0,
-      "rejected": 37,
+      "rejected": 38,
       "status": "warning",
       "error": null,
       "technical_status": "ok",
       "coverage_status": "unverified",
       "content_freshness": "older",
-      "latest_original_at": "2026-11-12",
-      "editorial_outcome": "not_evaluated",
-      "evaluation_performed": false,
-      "processed_rejections": 0,
+      "latest_original_at": "2026-12-11",
+      "editorial_outcome": "rejected",
+      "evaluation_performed": true,
+      "processed_rejections": 1,
       "counts_scope": {
         "discovered": "this_run",
         "new": "this_run",
@@ -2342,7 +2327,7 @@
     },
     "cmf_health_ecosystem": {
       "name": "Comisión para el Mercado Financiero (CMF)",
-      "checked_at": "2026-12-11T10:16:06.651170+00:00",
+      "checked_at": "2026-12-12T12:54:44.408735+00:00",
       "last_signal_at": null,
       "discovered": 0,
       "new": 0,
@@ -2352,10 +2337,10 @@
       "pending": 0,
       "deferred": 0,
       "rejected": 0,
-      "status": "warning",
-      "error": null,
-      "technical_status": "ok",
-      "coverage_status": "gap",
+      "status": "error",
+      "error": "RuntimeError",
+      "technical_status": "error",
+      "coverage_status": "unverified",
       "content_freshness": "unknown",
       "latest_original_at": null,
       "editorial_outcome": "not_evaluated",
@@ -2400,7 +2385,7 @@
         "status": "not_in_capture"
       },
       "poll_mode": "daily_engine",
-      "checked_at": "2026-12-11T10:04:37.369858+00:00",
+      "checked_at": "2026-12-12T12:36:44.640422+00:00",
       "status": "warning",
       "coverage_status": "partial",
       "editorial_outcome": "data_snapshot_no_news_quota"
@@ -2886,7 +2871,7 @@
     },
     "datos_gob_cl": {
       "name": "datos.gob.cl (FONASA y DEIS-MINSAL)",
-      "checked_at": "2026-12-11T10:16:06.645426+00:00",
+      "checked_at": "2026-12-12T12:54:44.403289+00:00",
       "last_signal_at": null,
       "discovered": 0,
       "new": 0,
@@ -2941,7 +2926,7 @@
         "terms_policy": "catalog_metadata_and_links_only",
         "poll_mode": "daily_engine"
       },
-      "engine_checked_at": "2026-12-11T10:16:06.645426+00:00",
+      "engine_checked_at": "2026-12-12T12:54:44.403289+00:00",
       "poll_mode": "daily_engine"
     },
     "global_kff_health_news": {
@@ -3505,7 +3490,7 @@
     },
     "superintendencia_noticias": {
       "name": "Superintendencia de Salud",
-      "checked_at": "2026-12-11T10:16:06.486904+00:00",
+      "checked_at": "2026-12-12T12:54:44.260096+00:00",
       "last_signal_at": "2026-12-01",
       "discovered": 1,
       "new": 0,
@@ -3534,7 +3519,7 @@
     },
     "fne_competencia": {
       "name": "Fiscalía Nacional Económica (FNE)",
-      "checked_at": "2026-12-11T10:16:06.662897+00:00",
+      "checked_at": "2026-12-12T12:54:44.419914+00:00",
       "last_signal_at": "2026-11-02",
       "discovered": 0,
       "new": 0,
@@ -3565,14 +3550,14 @@
           {
             "url": "https://www.fne.gob.cl/comunicaciones/noticias-2/",
             "rows": 6,
-            "oldest": "2026-12-01",
-            "sha256": "00814b8a125eef5e4076792f40116db4ec1deb3a318737816b1551cbb8376071"
+            "oldest": "2026-12-02",
+            "sha256": "da841c9956120ab5bac5d974b619489680879cde560d18a8e6381f1a82ad88ed"
           },
           {
             "url": "https://www.fne.gob.cl/comunicaciones/noticias-2/page/2/",
             "rows": 6,
-            "oldest": "2026-11-11",
-            "sha256": "d2c707104ed680501695465bb33baaf38db751dd8c1f521be497c61730d84e4e"
+            "oldest": "2026-11-16",
+            "sha256": "624cc5911b862d45a6792b70b161af98ecd848ae52445eb0cedfbeedbba77306"
           }
         ],
         "errors": [],
@@ -3589,13 +3574,13 @@
           "deferred_urls": []
         }
       },
-      "engine_checked_at": "2026-12-11T10:16:06.662897+00:00",
+      "engine_checked_at": "2026-12-12T12:54:44.419914+00:00",
       "poll_mode": "daily_engine",
       "latest_verified_publication_at": null
     },
     "congreso_tramitacion": {
       "name": "Congreso Nacional · Tramitación (Senado, datos abiertos)",
-      "checked_at": "2026-12-11T10:16:06.668738+00:00",
+      "checked_at": "2026-12-12T12:54:44.425586+00:00",
       "last_signal_at": "2026-11-25",
       "discovered": 0,
       "new": 0,
@@ -3632,12 +3617,12 @@
       "discovery_diagnostics": {
         "poll_mode": "daily_engine"
       },
-      "engine_checked_at": "2026-12-11T10:16:06.668738+00:00",
+      "engine_checked_at": "2026-12-12T12:54:44.425586+00:00",
       "poll_mode": "daily_engine"
     },
     "bcn_leychile_watch": {
       "name": "Biblioteca del Congreso Nacional · LeyChile (vigilancia de normas clave)",
-      "checked_at": "2026-12-11T10:16:06.674410+00:00",
+      "checked_at": "2026-12-12T12:54:44.430959+00:00",
       "last_signal_at": null,
       "discovered": 0,
       "new": 0,
@@ -3728,7 +3713,7 @@
             "fecha_version": null,
             "last_http_status": 401,
             "unresolved_reason": "search_no_identity_match",
-            "last_error": "HTTPError: HTTP Error 401: Unauthorized"
+            "last_error": null
           },
           "ley_20584": {
             "status": "watching",
@@ -3744,15 +3729,15 @@
             "fecha_version": null,
             "last_http_status": 401,
             "unresolved_reason": "search_no_identity_match",
-            "last_error": "HTTPError: HTTP Error 401: Unauthorized"
+            "last_error": null
           },
           "ley_21674": {
             "status": "watching",
             "id_norma": "1203779",
             "fecha_version": "2024-05-24",
-            "last_http_status": 401,
+            "last_http_status": 200,
             "unresolved_reason": null,
-            "last_error": "HTTPError: HTTP Error 401: Unauthorized"
+            "last_error": null
           }
         },
         "watching": [
@@ -3773,25 +3758,22 @@
         "partial_failure": true,
         "norm_errors": [
           "ley_19966: HTTPError: HTTP Error 401: Unauthorized",
-          "dfl_1_2005_salud: HTTPError: HTTP Error 401: Unauthorized",
-          "ley_20584: HTTPError: HTTP Error 401: Unauthorized",
-          "ds_3_1984_salud: HTTPError: HTTP Error 401: Unauthorized",
-          "ley_21674: HTTPError: HTTP Error 401: Unauthorized"
+          "ley_20584: HTTPError: HTTP Error 401: Unauthorized"
         ],
         "terms_policy": "metadata_and_link_only_license_unresolved",
         "poll_mode": "daily_engine"
       },
-      "engine_checked_at": "2026-12-11T10:16:06.674410+00:00",
+      "engine_checked_at": "2026-12-12T12:54:44.430959+00:00",
       "poll_mode": "daily_engine"
     }
   },
-  "generated_at": "2026-12-11T10:16:06.697627+00:00",
+  "generated_at": "2026-12-12T12:54:44.452672+00:00",
   "occupational_sources_checked_at": "2026-10-11T08:09:52.626810+00:00",
   "public_data_sources_checked_at": "2026-10-11T05:38:00.741627+00:00",
   "integration_revalidation_recorded_at": "2026-10-11T15:07:30.832140+00:00",
   "ai_provider": {
     "status": "ok",
-    "checked_at": "2026-12-11T04:14:42.964008+00:00",
+    "checked_at": "2026-12-12T04:04:02.442878+00:00",
     "blocks_pipeline": false
   }
 }
