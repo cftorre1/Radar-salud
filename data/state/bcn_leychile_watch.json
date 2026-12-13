@@ -8,11 +8,11 @@
       "label": "la Ley N° 19.966 (Régimen de Garantías Explícitas en Salud, GES)",
       "tipo": "ley",
       "numero": "19966",
-      "last_request_day": "2026-12-12",
-      "last_checked_at": "2026-12-12T12:36:55.746420+00:00",
-      "last_http_status": 401,
+      "last_request_day": "2026-12-13",
+      "last_checked_at": "2026-12-13T05:28:38.870706+00:00",
+      "last_http_status": 429,
       "last_sha256": "31e171c5675b4fedbe48f5b4afa723e1056d5f2b5c3e19553ffadc6df86c996a",
-      "last_error": "HTTPError: HTTP Error 401: Unauthorized",
+      "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
       "id_norma": "229834",
       "resolution_basis": "opt7_idLey_response_normaId",
       "resolved_at": "2026-11-04T00:13:12.163738+00:00",
@@ -226,7 +226,7 @@
     }
   },
   "candidates": [],
-  "last_run_day": "2026-12-12",
+  "last_run_day": "2026-12-13",
   "probe": {
     "passed": true,
     "at": "2026-11-04T00:13:12.163724+00:00",
@@ -970,6 +970,24 @@
         }
       ],
       "status": "ok_partial",
+      "robots": {
+        "www.leychile.cl": "parsed"
+      }
+    },
+    {
+      "day": "2026-12-13",
+      "at": "2026-12-13T05:28:38.204260+00:00",
+      "requests": 1,
+      "baselines": [],
+      "changes": [],
+      "errors": [
+        {
+          "norm": "ley_19966",
+          "error": "HTTPError: HTTP Error 429: Too Many Requests",
+          "http_status": 429
+        }
+      ],
+      "status": "rate_limited",
       "robots": {
         "www.leychile.cl": "parsed"
       }
