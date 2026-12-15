@@ -8,8 +8,8 @@
       "label": "la Ley N° 19.966 (Régimen de Garantías Explícitas en Salud, GES)",
       "tipo": "ley",
       "numero": "19966",
-      "last_request_day": "2026-12-14",
-      "last_checked_at": "2026-12-14T16:37:15.632226+00:00",
+      "last_request_day": "2026-12-15",
+      "last_checked_at": "2026-12-15T06:56:13.258669+00:00",
       "last_http_status": 401,
       "last_sha256": "31e171c5675b4fedbe48f5b4afa723e1056d5f2b5c3e19553ffadc6df86c996a",
       "last_error": "HTTPError: HTTP Error 401: Unauthorized",
@@ -45,8 +45,8 @@
       "label": "el DFL N° 1 de 2005 del Ministerio de Salud (texto refundido de Fonasa e Isapres)",
       "tipo": "decreto con fuerza de ley",
       "numero": "1",
-      "last_request_day": "2026-12-14",
-      "last_checked_at": "2026-12-14T16:37:15.914804+00:00",
+      "last_request_day": "2026-12-15",
+      "last_checked_at": "2026-12-15T06:56:13.380217+00:00",
       "last_error": "HTTPError: HTTP Error 401: Unauthorized",
       "search": {
         "url": "https://www.leychile.cl/Consulta/obtxml?opt=61&cadena=texto%20refundido%20decreto%20ley%202763%20leyes%2018933%2018469",
@@ -99,8 +99,8 @@
       "label": "la Ley N° 20.584 (derechos y deberes de las personas en su atención de salud)",
       "tipo": "ley",
       "numero": "20584",
-      "last_request_day": "2026-12-14",
-      "last_checked_at": "2026-12-14T16:37:16.219196+00:00",
+      "last_request_day": "2026-12-15",
+      "last_checked_at": "2026-12-15T06:56:13.475278+00:00",
       "last_http_status": 200,
       "last_sha256": "4a673a22b001e9b30aa03099c9fadfadf4630a39d37ec44fd6e263d5e8ffc2d8",
       "last_error": null,
@@ -137,13 +137,13 @@
       "label": "el Decreto Supremo N° 3 de 1984 del Ministerio de Salud (reglamento de licencias médicas)",
       "tipo": "decreto",
       "numero": "3",
-      "last_request_day": "2026-12-14",
-      "last_checked_at": "2026-12-14T16:37:16.426801+00:00",
-      "last_error": "HTTPError: HTTP Error 401: Unauthorized",
+      "last_request_day": "2026-12-15",
+      "last_checked_at": "2026-12-15T06:56:14.456277+00:00",
+      "last_error": null,
       "search": {
         "url": "https://www.leychile.cl/Consulta/obtxml?opt=61&cadena=reglamento%20autorizacion%20licencias%20medicas%20COMPIN%20instituciones%20de%20salud%20previsional",
-        "at": "2026-12-12T12:36:57.911831+00:00",
-        "sha256": "44bb913eae59e8f9f9962e0766f72caa3f50f268580bbd6c3389d31bb9028437",
+        "at": "2026-12-15T06:56:14.456287+00:00",
+        "sha256": "82ccda3af8221708860f3f5a40f772a4bec6ba1148116cde8a1a4f6aae27a50a",
         "candidates": [
           {
             "id_norma": "1050464",
@@ -191,8 +191,8 @@
       "label": "la Ley N° 21.674 (ley corta de Isapres)",
       "tipo": "ley",
       "numero": "21674",
-      "last_request_day": "2026-12-14",
-      "last_checked_at": "2026-12-14T16:37:16.569469+00:00",
+      "last_request_day": "2026-12-15",
+      "last_checked_at": "2026-12-15T06:56:14.556745+00:00",
       "last_http_status": 401,
       "last_sha256": "79f41ddb3a6ecbd35c1bf7026e0541c6ddaeb6c74ecf5c43b7ef0f2c5c41c4f5",
       "last_error": "HTTPError: HTTP Error 401: Unauthorized",
@@ -226,7 +226,7 @@
     }
   },
   "candidates": [],
-  "last_run_day": "2026-12-14",
+  "last_run_day": "2026-12-15",
   "probe": {
     "passed": true,
     "at": "2026-11-04T00:13:12.163724+00:00",
@@ -1011,6 +1011,34 @@
         },
         {
           "norm": "ds_3_1984_salud",
+          "error": "HTTPError: HTTP Error 401: Unauthorized",
+          "http_status": 401
+        },
+        {
+          "norm": "ley_21674",
+          "error": "HTTPError: HTTP Error 401: Unauthorized",
+          "http_status": 401
+        }
+      ],
+      "status": "ok_partial",
+      "robots": {
+        "www.leychile.cl": "parsed"
+      }
+    },
+    {
+      "day": "2026-12-15",
+      "at": "2026-12-15T06:56:12.737352+00:00",
+      "requests": 5,
+      "baselines": [],
+      "changes": [],
+      "errors": [
+        {
+          "norm": "ley_19966",
+          "error": "HTTPError: HTTP Error 401: Unauthorized",
+          "http_status": 401
+        },
+        {
+          "norm": "dfl_1_2005_salud",
           "error": "HTTPError: HTTP Error 401: Unauthorized",
           "http_status": 401
         },
