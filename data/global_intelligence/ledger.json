@@ -30224,6 +30224,875 @@
         }
       },
       "evidence_ref": "data/audits/global_source_recovery_2026_10_11/runs/49861611870/inventory.json"
+    },
+    {
+      "run_id": "50162601335",
+      "mode": "live_discovery",
+      "capture_reuse": {
+        "reused_url_count": 0,
+        "maximum_campaign_capture_age_hours": 1,
+        "does_not_prove_cadence": true
+      },
+      "generated_at": "2026-12-17T22:40:40.811074+00:00",
+      "as_of": "2026-12-17",
+      "sources": {
+        "who": {
+          "name": "WHO",
+          "checked_at": "2026-12-17T22:10:27.240985+00:00",
+          "status": "ok",
+          "technical_status": "ok",
+          "coverage_status": "complete",
+          "outcome": "READY_FOR_INTEGRATION",
+          "operation_mode": "isolated_qualification",
+          "discovery_scope": "global_intelligence",
+          "recurrent_operation_proven": true,
+          "cadence_seconds": 86400,
+          "cadence_validation_pending": false,
+          "coverage_contract_id": "e3d743535f7487ae2dc94f921c893afb7a1a887eacc5bf862a82c0b401883c56",
+          "next_cadence_validation_not_before": null,
+          "coverage_completeness": "complete",
+          "coverage_window_days": 90,
+          "coverage_from": "2026-09-19",
+          "coverage_to": "2026-12-17",
+          "pages_checked": 8,
+          "recent_items": 89,
+          "discovery_recall_30": {
+            "basis": "independent_native_index_control_on_declared_surfaces",
+            "inventory_url_count": 89,
+            "detected": 89,
+            "omitted_urls": [],
+            "recall": 1.0,
+            "whole_source_archive_claim": false
+          },
+          "discovery_recall_90": {
+            "basis": "independent_native_index_control_on_declared_surfaces",
+            "inventory_url_count": 317,
+            "detected": 317,
+            "omitted_urls": [],
+            "recall": 1.0,
+            "whole_source_archive_claim": false
+          },
+          "window_completeness": {
+            "30": "complete_on_declared_surfaces",
+            "90": "complete_on_declared_surfaces"
+          },
+          "unique_language_urls_90": 317,
+          "unique_items": 317,
+          "counts": {
+            "30": 89,
+            "90": 317
+          },
+          "indexed_counts": {
+            "30": 89,
+            "90": 317
+          },
+          "count_basis": "deduplicated_detail_identity_and_publication_verified_items",
+          "material_items": 165,
+          "published": 0,
+          "rejected": 4,
+          "deferred": 313,
+          "pending_date_items": 0,
+          "technical_failures": [],
+          "discovered": 317,
+          "new": 5,
+          "new_basis": "identities_absent_from_previous_discovery_inventory_not_live_publications",
+          "parser_routes": [
+            "news",
+            "publications",
+            "disease_outbreak_news"
+          ],
+          "boundary_evidence": [
+            {
+              "section": "news",
+              "stop": "verified_older_boundary",
+              "pages": 4
+            },
+            {
+              "section": "publications",
+              "stop": "verified_older_boundary",
+              "pages": 3
+            },
+            {
+              "section": "disease_outbreak_news",
+              "stop": "verified_older_boundary",
+              "pages": 1
+            }
+          ],
+          "evidence_ref": "data/audits/global_source_recovery_2026_10_11/runs/50162601335/inventory.json",
+          "source_quality_disposition": "pass_data",
+          "publication_activation": true,
+          "content_freshness": "recent",
+          "editorial_outcome": "publication_activated_pending_editorial_approval",
+          "publication_activation_decision": {
+            "rule": "two_consecutive_successful_daily_live_runs",
+            "authorized": true,
+            "authorized_by": "Dirección (autorizado 27-oct-2026)",
+            "activated": true,
+            "evidence_run_ids": [
+              "49861611870",
+              "50162601335"
+            ],
+            "reason": "two_consecutive_successful_daily_live_runs",
+            "publication_still_requires": [
+              "editorial_approval",
+              "rights_review"
+            ],
+            "gap_seconds": 100141,
+            "earned_at": "2026-12-17T22:10:27.240985+00:00",
+            "earned_evidence_run_ids": [
+              "49861611870",
+              "50162601335"
+            ]
+          }
+        },
+        "paho": {
+          "name": "PAHO",
+          "checked_at": "2026-12-17T22:40:40.788015+00:00",
+          "status": "warning",
+          "technical_status": "error",
+          "coverage_status": "incomplete",
+          "outcome": "IMPLEMENTED_WITH_DECLARED_COVERAGE_GAPS",
+          "operation_mode": "isolated_qualification",
+          "discovery_scope": "global_intelligence",
+          "recurrent_operation_proven": false,
+          "cadence_seconds": 86400,
+          "cadence_validation_pending": true,
+          "coverage_contract_id": "10f7a75d3b571eaf9952dfe456fc75ac6b1cbd6e78c391c9618edc2ea343fa1e",
+          "next_cadence_validation_not_before": "2026-12-18T22:40:40.788015+00:00",
+          "coverage_completeness": "incomplete",
+          "coverage_window_days": 90,
+          "coverage_from": "2026-09-19",
+          "coverage_to": "2026-12-17",
+          "pages_checked": 145,
+          "recent_items": 151,
+          "discovery_recall_30": {
+            "basis": "independent_native_index_control_on_declared_surfaces",
+            "inventory_url_count": 303,
+            "detected": 303,
+            "omitted_urls": [],
+            "recall": 1.0,
+            "whole_source_archive_claim": false
+          },
+          "discovery_recall_90": {
+            "basis": "independent_native_index_control_on_declared_surfaces",
+            "inventory_url_count": 821,
+            "detected": 821,
+            "omitted_urls": [],
+            "recall": 1.0,
+            "whole_source_archive_claim": false
+          },
+          "window_completeness": {
+            "30": "incomplete_lower_bound",
+            "90": "incomplete_lower_bound"
+          },
+          "unique_language_urls_90": 821,
+          "unique_items": 532,
+          "counts": {
+            "30": 151,
+            "90": 532
+          },
+          "indexed_counts": {
+            "30": 278,
+            "90": 678
+          },
+          "count_basis": "deduplicated_detail_identity_and_publication_verified_items",
+          "material_items": 216,
+          "published": 0,
+          "rejected": 14,
+          "deferred": 664,
+          "pending_date_items": 0,
+          "technical_failures": [
+            {
+              "url": "https://www.paho.org/es/noticias/1-12-2026-peru-impulsa-acciones-para-mejorar-prevencion-atencion-accidentes-por-animales",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/noticias/1-12-2026-opsoms-participa-festival-gastronomico-navideno-para-promover-bienestar-salud",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/noticias/1-12-2026-opspanaftosa-culmina-mision-cooperacion-tecnica-venezuela-para-impulsar-plan",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/noticias/1-12-2026-ops-felicita-guyana-por-eliminar-transmision-maternoinfantil-vih-sifilis-como",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/noticias/1-12-2026-codigo-rojo-hospital-virgen-chaguaya-bermejo-fortalece-su-capacidad-respuesta-0",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/noticias/1-12-2026-uruguay-presento-evaluacion-campanas-2026-virus-respiratorios-bajo-ocupacion-cti",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/noticias/1-12-2026-bermejo-fortalece-liderazgo-adolescente-politicas-publicas-para-prevenir-0",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/noticias/30-11-2026-ops-insta-reforzar-vigilancia-influenza-zoonotica-durante-migracion-estacional",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/noticias/30-11-2026-muertes-por-sarampion-alcanzan-minimo-historico-pero-brechas-inmunizacion",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/noticias/30-11-2026-redfesp-avanza-institucionalizacion-funciones-esenciales-salud-publica-americas",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/noticias/30-11-2026-alcaldesas-bolivia-fortalecen-sus-capacidades-para-impulsar-politicas-publicas",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/noticias/30-11-2026-tarija-inicia-implementacion-su-primer-centro-desarrollo-competencias-con-0",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/noticias/30-11-2026-ecuador-fortalece-capacidades-para-avanzar-hacia-eliminacion-rabia-humana",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/noticias/30-11-2026-salvador-realiza-su-primer-congreso-internacional-investigacion-enfermeria-con",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/noticias/30-11-2026-chile-se-consolida-como-referente-regional-vacunacion-tras-recibir-mision",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/noticias/30-11-2026-bolivia-fortalece-coordinacion-multisectorial-sus-capacidades-para",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/noticias/30-11-2026-salud-mental-asse-inicia-con-apoyo-ops-transicion-hacia-modelo-atencion",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/noticias/11-12-2026-republica-dominicana-identifica-prioridades-para-fortalecer-atencion",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/noticias/11-12-2026-ecuador-fortalece-su-agenda-equidad-salud-abordaje-determinantes-sociales-con",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/noticias/11-12-2026-peru-fortalece-sus-sistemas-informacion-salud-con-inclusion-datos-poblacion",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/noticias/11-12-2026-ops-fortalece-capacidades-paises-americas-para-evaluacion-rapida-e-inmediata",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/noticias/11-12-2026-salta-amplia-capacidades-sus-hospitales-para-optimizar-uso-antimicrobianos",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/noticias/11-12-2026-dos-iniciativas-opsoms-artemisa-para-promover-comunidades-mas-saludables-e",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/noticias/11-12-2026-ministerio-salud-ops-renuevan-su-compromiso-cooperacion-tecnica-respuesta",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/noticias/11-12-2026-honduras-avanza-identificacion-brechas-para-mejorar-acceso-servicios",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/noticias/11-12-2026-ops-pide-reforzar-vacunacion-ante-expansion-fiebre-amarilla-hacia-nuevas-zonas",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/noticias/11-12-2026-paises-america-latina-caribe-avanzan-politicas-atencion-primaria-salud-pero",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/noticias/11-12-2026-prevencion-al-cuidado-integral-chile-celebra-10-anos-liderando-estrategia",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/noticias/10-12-2026-argentina-pone-marcha-mesa-consultiva-alianza-por-atencion-primaria-salud",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/noticias/10-12-2026-centroamerica-lanza-alerto-proyecto-multipais-224-millones-dolares-para",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/noticias/10-12-2026-panama-avanza-hoja-ruta-nacional-para-inteligencia-epidemica-alerta-temprana",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/noticias/10-12-2026-uruguay-pone-prueba-su-capacidad-respuesta-ante-eventual-introduccion-virus",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/noticias/10-12-2026-tierra-fuego-avanza-atencion-integrada-enfermedades-cronicas-con-hearts-20",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/noticias/10-12-2026-panama-presenta-resultados-proyecto-fortalecimiento-aps-para-salud-materna",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/noticias/10-12-2026-catamarca-refuerza-preparacion-su-red-salud-ante-emergencias-asociadas-al",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/noticias/10-12-2026-opsoms-apoya-atencion-hemorragias-obstetricas-hospital-escuela-con-dispositivos",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/noticias/10-12-2026-autoridades-regulatorias-referencia-regional-acuerdan-hoja-ruta-para-fortalecer",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/noticias/10-12-2026-venezuela-dataton-salud-publica-2026-impulsa-integracion-sistemas-informacion",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/noticias/9-12-2026-bolivia-construye-consensos-para-hoja-ruta-que-fortalezca-proteccion-financiera",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/noticias/9-12-2026-ops-lanza-encuesta-regional-para-fortalecer-seguridad-quimica-centros",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/noticias/9-12-2026-ops-presenta-anima-promueve-respuesta-intercultural-sector-salud-ante-violencia",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/noticias/9-12-2026-ops-inaugura-mexico-4a-reunion-nitag",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/noticias/9-12-2026-nueva-herramienta-para-fortalecer-protocolos-clinicos-atencion-mujeres",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/noticias/9-12-2026-ops-advierte-que-riesgo-dengue-persiste-pese-caida-casos-pide-prepararse-ante",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/noticias/9-12-2026-autoridades-salud-chile-llaman-vacunar-ninosas-contra-sarampion-antes-viajar-al",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/noticias/9-12-2026-opsoms-fortalece-capacidades-equipos-salud-emergencias-cruz-roja-para-traducir",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/noticias/8-12-2026-bermuda-prohibe-aceites-parcialmente-hidrogenados-avanza-esfuerzos-caribe-para",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/noticias/8-12-2026-ecuador-ops-trabajan-para-fortalecer-alerta-temprana-brotes-emergencias-salud",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/noticias/8-12-2026-respuesta-integrada-frente-crisis-hidrica-estado-sucre",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/noticias/7-12-2026-guatemala-impulsa-dialogo-regional-para-cerrar-brechas-agua-saneamiento-e",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/noticias/7-12-2026-opsoms-acompana-uruguay-su-primera-experiencia-piloto-con-mosquitos-esteriles",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/noticias/7-12-2026-impulsar-inteligencia-artificial-para-salud-innovacion-al-impacto-mediante",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/noticias/7-12-2026-adolescentes-que-inspiran-otros-adolescentes-poder-liderazgo-entre-pares-para",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/noticias/7-12-2026-bolivia-innova-inteligencia-epidemica-con-implementacion-sistema-digital",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/noticias/7-12-2026-opsoms-impulsa-formacion-agentes-comunitarios-amazonia-peruana-para-promover",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/noticias/7-12-2026-nuevo-sistema-respaldo-electrico-fortalece-cadena-frio-vacunas-para-75",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/noticias/7-12-2026-inicia-integracion-seguridad-social-corto-plazo-redes-salud-hito-0",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/noticias/7-12-2026-honduras-fortalece-calidad-atencion-hospitales-regiones-sanitarias",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/noticias/7-12-2026-vacunar-donde-llegar-es-dificil-gracias-dios-fortalece-planificacion-sus",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/noticias/7-12-2026-guatemala-documenta-siete-experiencias-que-muestran-avances-buenas-practicas",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/noticias/7-12-2026-curazao-opsoms-trazan-camino-seguir-inteligencia-artificial-ciberseguridad",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/noticias/7-12-2026-ops-lanza-convocatoria-para-conformar-registro-expertos-evaluacion-dispositivos",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/noticias/7-12-2026-ops-presenta-modelo-datos-para-fortalecer-implementacion-enfoque-salud-americas",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/noticias/17-12-2026-2026-diez-acontecimientos-que-marcaron-salud-americas",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/noticias/17-12-2026-vigias-gestores-comunitarios-guainia-guardianes-salud-vida-amazonia-colombiana",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/noticias/17-12-2026-ops-jamaica-impulsan-uso-metodos-analiticos-avanzados-para-mejorar-deteccion",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/noticias/17-12-2026-mexico-fortalece-respuesta-sistema-salud-para-garantizar-derecho-salud-personas",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/noticias/17-12-2026-ops-fortalece-vacunacion-comunitaria-guaira-distrito-capital-con-entrega-18",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/noticias/17-12-2026-guatemala-avanza-hacia-su-primera-encuesta-nacional-sobre-factores-riesgo",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/noticias/17-12-2026-equipos-salud-peru-fortalecen-implementacion-iniciativa-hearts-primer-nivel",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/noticias/17-12-2026-ops-minsa-impulsan-aplicacion-herramienta-eqips-lima-metropolitana",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/noticias/17-12-2026-buenos-aires-marca-hito-regional-con-primera-aplicacion-modelo-madurez-digital",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/noticias/17-12-2026-dialogo-chile-releva-que-participacion-escucha-ciudadana-son-fundamentales-para",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/noticias/17-12-2026-santa-fe-ops-concluyen-programa-formacion-para-fortalecer-evaluacion-etica",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/noticias/16-12-2026-guatemala-avanza-validacion-estrategia-municipios-entornos-comunidades",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/noticias/16-12-2026-fundacion-creciendo-con-diabetes-ops-acuerdan-capacitar-personal-salud-orientar",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/noticias/16-12-2026-guatemala-fortalece-coordinacion-entre-sectores-salud-justicia-para-garantizar",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/noticias/16-12-2026-panama-evalua-respuesta-recuperacion-salud-mental-apoyo-psicosocial-tras",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/noticias/16-12-2026-salvador-fortalece-deteccion-vph-para-avanzar-hacia-eliminacion-cancer",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/noticias/16-12-2026-continuan-teleconsultas-como-parte-proyecto-respuesta-sanitaria-vital",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/noticias/16-12-2026-profesionales-cuatro-paises-culminan-capacitacion-argentina-para-fortalecer",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/noticias/15-12-2026-paises-america-latina-comparten-experiencias-vigilancia-epidemiologica",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/noticias/15-12-2026-guatemala-comparte-su-experiencia-nacional-encuentro-regional-sobre-equidad",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/noticias/15-12-2026-ops-lanza-nueva-serie-seminarios-web-para-impulsar-preparacion-operativa-ante",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/noticias/15-12-2026-indigenas-catatumbo-se-forman-como-vigias-comunitarios",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/noticias/15-12-2026-ops-apoya-republica-dominicana-preparacion-sus-servicios-salud-frente-al-dengue",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/noticias/15-12-2026-refsa-fortalece-acciones-materia-financiamiento-salud-region",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/noticias/15-12-2026-argentina-fortalece-preparacion-frente-influenza-aviar-mediante-evaluacion",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/noticias/14-12-2026-ops-anuncia-foro-regional-2027-para-acelerar-accion-sobre-calidad-aire-salud",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/noticias/14-12-2026-colombia-fortalece-accion-territorial-para-avanzar-hacia-eliminacion-malaria",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/noticias/14-12-2026-ops-entrega-al-911-diez-kits-entrenamiento-emergencias",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/noticias/14-12-2026-ops-refuerza-atencion-prehospitalaria-911",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/noticias/14-12-2026-ops-presento-hoja-ruta-regional-para-fortalecer-accion-materia-calidad-aire",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/noticias/14-12-2026-bolivia-avanza-actualizacion-normas-clinicas-para-mejorar-atencion-integral",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/noticias/14-12-2026-pivot-pone-marcha-su-grupo-trabajo-tecnico-para-coordinar-su-implementacion",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/noticias/14-12-2026-cdema-reconoce-ops-por-mas-tres-decadas-colaboracion-para-fortalecer",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/noticias/14-12-2026-primeros-minutos-salvan-vidas-caja-bancaria-estatal-salud-fortalece-0",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/noticias/14-12-2026-bolivia-traza-ruta-trabajo-para-ampliar-acceso-medicamentos-alto-costo",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/noticias/14-12-2026-mexico-ops-destaca-papel-inteligencia-artificial-salud-digital-para-fortalecer",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/noticias/14-12-2026-sector-productivo-uruguayo-analiza-riesgos-fiebre-aftosa-avances-banvaco-para",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/noticias/13-12-2026-argentina-bolivia-comparten-herramientas-experiencias-para-respuesta-sanitaria",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/en/documents/epidemiological-alert-hantavirus-americas-region-11-december-2026",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/en/documents/epidemiological-alert-yellow-fever-americas-region-10-december-2026",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/en/documents/epidemiological-update-arenavirus-hemorrhagic-fevers-americas-region-4-december-2026",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/en/documents/epidemiological-alert-emergence-multiple-carbapenemase-producing-enterobacterales-latin",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/en/documents/epidemiological-alert-mpox-americas-region-24-november-2026",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/en/documents/epiemiological-alert-epidemiological-alert-avian-influenza-ah5n1-americas-region-24",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/en/documents/epidemiological-alert-collection-and-consumption-wild-mushrooms-americas-region-17",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/en/documents/epidemiological-alert-seasonal-influenza-and-other-respiratory-viruses-start-season",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/en/documents/epidemiological-update-dengue-and-chikungunya-americas-region-20-october-2026",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/en/documents/epidemiological-alert-myiasis-caused-cochliomyia-hominivorax-americas-region-16-october",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/documentos/septima-reunion-gerentes-programas-nacionales-para-eliminacion-tracoma-como-problema",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/documentos/actualizacion-regional-influenza-otros-virus-respiratorios-semana-epidemiologica-48-11",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/documentos/actualizacion-regional-influenza-otros-virus-respiratorios-semana-epidemiologica-47-04",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/documentos/sifilis-americas-estimaciones-2025",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/documentos/anticipatory-action-health-drought",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/documentos/health-response-drought-and-outbreaks",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/documentos/maintaining-elimination-vaccination-surveillance-and-community-engagement",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/documentos/better-care-ncds-guatemala",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/documentos/eliminate-transform",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/documentos/zero-preventable-maternal-deaths",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/documentos/investment-innovation-and-implementation",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/documentos/cero-muertes-maternas-evitables",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/documentos/inversion-innovacion-e-implementacion",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/documentos/accion-anticipatoria-salud-ante-sequia",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/documentos/salud-frente-sequia-brotes",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/documentos/mantener-eliminacion-vacunacion-vigilancia-participacion-comunitaria",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/documentos/mejor-atencion-para-ent-guatemala",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/documentos/eliminar-para-transformar",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/documentos/actualizacion-regional-influenza-otros-virus-respiratorios-semana-epidemiologica-46-27",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/documentos/actualizacion-regional-influenza-otros-virus-respiratorios-semana-epidemiologica-45-20",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/documentos/iniciativa-para-eliminacion-tracoma-americas-tercer-ano-implementacion-informe-anual",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/documentos/actualizacion-regional-influenza-otros-virus-respiratorios-semana-epidemiologica-44-13",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/documentos/actualizacion-regional-influenza-otros-virus-respiratorios-semana-epidemiologica-43-6",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/documentos/acceso-medicamentos-antihipertensivos-como-abordar-cuellos-botella-cadena-suministro",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/documentos/hacia-atencion-salud-bucodental-libre-mercurio-region-americas-taller-regional-sobre",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/documentos/actualizacion-regional-influenza-otros-virus-respiratorios-semana-epidemiologica-42-30",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/documentos/plan-accion-para-eliminacion-malaria-americas-2026-2030",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/documentos/actualizacion-regional-influenza-otros-virus-respiratorios-semana-epidemiologica-41-23",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/documentos/cuadro-indicadores-estrategia-regional-donacion-trasplante-2019-2030",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/documentos/actualizacion-regional-influenza-otros-virus-respiratorios-semana-epidemiologica-40-16",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/documentos/actualizacion-regional-influenza-otros-virus-respiratorios-semana-epidemiologica-39-9",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/documentos/articulacion-entre-movimiento-regional-municipios-ciudades-comunidades-saludables-red",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/documentos/actualizacion-regional-influenza-otros-virus-respiratorios-semana-epidemiologica-38-2",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/documentos/plan-andino-salud-cambio-climatico-2026-2031",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            },
+            {
+              "url": "https://www.paho.org/es/documentos/actualizacion-regional-influenza-otros-virus-respiratorios-semana-epidemiologica-37-25",
+              "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+            }
+          ],
+          "discovered": 678,
+          "new": 20,
+          "new_basis": "identities_absent_from_previous_discovery_inventory_not_live_publications",
+          "parser_routes": [
+            "regional_news",
+            "regional_news_es",
+            "chile_news",
+            "chile_news_es",
+            "epidemiological_alerts",
+            "technical_reports"
+          ],
+          "boundary_evidence": [
+            {
+              "section": "regional_news",
+              "stop": "verified_date_partition_coverage",
+              "pages": 47
+            },
+            {
+              "section": "regional_news_es",
+              "stop": "verified_date_partition_coverage",
+              "pages": 91
+            },
+            {
+              "section": "chile_news",
+              "stop": "verified_older_boundary",
+              "pages": 1
+            },
+            {
+              "section": "chile_news_es",
+              "stop": "verified_older_boundary",
+              "pages": 3
+            },
+            {
+              "section": "epidemiological_alerts",
+              "stop": "verified_older_boundary",
+              "pages": 1
+            },
+            {
+              "section": "technical_reports",
+              "stop": "verified_older_boundary",
+              "pages": 2
+            }
+          ],
+          "evidence_ref": "data/audits/global_source_recovery_2026_10_11/runs/50162601335/inventory.json",
+          "source_quality_disposition": "hold_technical",
+          "publication_activation": false,
+          "content_freshness": "recent",
+          "editorial_outcome": "discovery_only_pending_editorial_and_rights_review",
+          "publication_activation_decision": {
+            "rule": "two_consecutive_successful_daily_live_runs",
+            "authorized": true,
+            "authorized_by": "Dirección (autorizado 27-oct-2026)",
+            "activated": false,
+            "evidence_run_ids": [],
+            "reason": "current_run_not_successful_live_complete",
+            "publication_still_requires": [
+              "editorial_approval",
+              "rights_review"
+            ],
+            "earned_at": null,
+            "earned_evidence_run_ids": []
+          }
+        },
+        "reuters": {
+          "name": "Reuters",
+          "discovery_scope": "global_intelligence",
+          "checked_at": null,
+          "status": "error",
+          "technical_status": "not_polled_license_hold",
+          "coverage_status": "not_permitted",
+          "outcome": "EXTERNAL_BLOCKER_PROVEN",
+          "operation_mode": "manual_curated_only",
+          "recurrent_operation_proven": false,
+          "coverage_completeness": "unmeasured_without_permitted_route",
+          "coverage_window_days": 90,
+          "counts": {
+            "30": null,
+            "90": null
+          },
+          "recent_items": null,
+          "unique_items": null,
+          "material_items": null,
+          "published": 0,
+          "rejected": 0,
+          "deferred": 0,
+          "discovered": 0,
+          "new": 0,
+          "pages_checked": 0,
+          "technical_failures": [
+            {
+              "code": "prior_written_consent_required",
+              "evidence_ref": "data/audits/global_source_recovery_2026_10_11/probes/38141320771/reuters_robots.body"
+            }
+          ],
+          "manual_reference_control": {
+            "total": 8,
+            "30": 0,
+            "90": 7,
+            "collector_recall": null
+          },
+          "reason": "Reuters prohibits automated collection of content/data/information without prior written consent; no authorized contracted route is configured or documented for Alicanto.",
+          "publication_activation": false,
+          "editorial_outcome": "rights_hold"
+        }
+      },
+      "evidence_ref": "data/audits/global_source_recovery_2026_10_11/runs/50162601335/inventory.json"
     }
   ]
 }
