@@ -7337,6 +7337,107 @@
           "technical_failures": []
         }
       }
+    },
+    {
+      "run_id": "50505375669",
+      "generated_at": "2026-12-19T16:44:12.820022+00:00",
+      "as_of": "2026-12-19",
+      "network_requests": 16,
+      "sources": {
+        "kff_health_news": {
+          "checked_at": "2026-12-19T16:43:57.841343+00:00",
+          "technical_status": "ok",
+          "counts": {
+            "30": 16,
+            "90": 16
+          },
+          "relevant_items": 15,
+          "excluded_items": 1,
+          "technical_failures": []
+        },
+        "ema": {
+          "checked_at": "2026-12-19T16:44:01.101300+00:00",
+          "technical_status": "ok",
+          "counts": {
+            "30": 24,
+            "90": 24
+          },
+          "relevant_items": 5,
+          "excluded_items": 19,
+          "technical_failures": []
+        },
+        "fda": {
+          "checked_at": null,
+          "technical_status": "error",
+          "counts": {
+            "30": 0,
+            "90": 0
+          },
+          "relevant_items": 0,
+          "excluded_items": 0,
+          "technical_failures": [
+            {
+              "source": "fda",
+              "section": "press_releases",
+              "url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml",
+              "stage": "robots",
+              "error": "ValueError: http_401"
+            }
+          ]
+        },
+        "cdc": {
+          "checked_at": "2026-12-19T16:44:05.587916+00:00",
+          "technical_status": "ok",
+          "counts": {
+            "30": 0,
+            "90": 0
+          },
+          "relevant_items": 0,
+          "excluded_items": 0,
+          "technical_failures": []
+        },
+        "nih": {
+          "checked_at": null,
+          "technical_status": "error",
+          "counts": {
+            "30": 0,
+            "90": 0
+          },
+          "relevant_items": 0,
+          "excluded_items": 0,
+          "technical_failures": [
+            {
+              "source": "nih",
+              "section": "news_releases",
+              "url": "https://www.nih.gov/news-releases/feed.xml",
+              "stage": "robots",
+              "error": "ValueError: http_403"
+            }
+          ]
+        },
+        "ecdc": {
+          "checked_at": "2026-12-19T16:44:10.152666+00:00",
+          "technical_status": "ok",
+          "counts": {
+            "30": 19,
+            "90": 20
+          },
+          "relevant_items": 1,
+          "excluded_items": 19,
+          "technical_failures": []
+        },
+        "ec_health": {
+          "checked_at": "2026-12-19T16:44:12.671499+00:00",
+          "technical_status": "ok",
+          "counts": {
+            "30": 30,
+            "90": 30
+          },
+          "relevant_items": 8,
+          "excluded_items": 22,
+          "technical_failures": []
+        }
+      }
     }
   ]
 }
