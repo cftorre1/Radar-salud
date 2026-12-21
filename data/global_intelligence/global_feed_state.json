@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "as_of": "2026-12-20",
-  "generated_at": "2026-12-20T22:45:18.165399+00:00",
+  "as_of": "2026-12-21",
+  "generated_at": "2026-12-21T19:32:30.603650+00:00",
   "enabled": true,
   "authorized_by": "Dirección (cftorre1)",
   "authorized_at": "2026-10-28",
@@ -15,10 +15,10 @@
   "window_days": 90,
   "retention_days": 90,
   "freshness": {
-    "newest_published_at": "2026-12-18",
-    "items_last_2_days": 0,
-    "items_last_7_days": 6,
-    "status": "stale",
+    "newest_published_at": "2026-12-21",
+    "items_last_2_days": 2,
+    "items_last_7_days": 8,
+    "status": "fresh",
     "stale_after_days": 2
   },
   "sources": [
@@ -40,10 +40,10 @@
     ]
   ],
   "held": {
-    "feed_not_authorized_for_display": 16,
-    "not_relevant_or_undated": 69,
-    "publication_activation_pending_paho": 655,
-    "publication_activation_pending_who": 320
+    "feed_not_authorized_for_display": 17,
+    "not_relevant_or_undated": 68,
+    "publication_activation_pending_paho": 676,
+    "publication_activation_pending_who": 323
   },
   "capped_per_source_day": 0,
   "duplicates_merged": 1,
@@ -60,6 +60,17 @@
   ],
   "description_policy": "publisher_summary_verbatim_max_300_chars_or_title_only",
   "weekly_signal": [
+    {
+      "segment": "pharma",
+      "label_es": "Medicamentos y farma",
+      "count": 4,
+      "item_ids": [
+        "38b40b7eb59695fceb9d",
+        "bca2da312a1f263e77ed",
+        "39a1b7fcce425eb3f7c6",
+        "72cf6de33c0e191b347e"
+      ]
+    },
     {
       "segment": "regulation",
       "label_es": "Regulación",
@@ -78,18 +89,103 @@
         "0f21bf565ed41ed7a9dd",
         "a6ad2d15edacd3cf14ae"
       ]
-    },
-    {
-      "segment": "pharma",
-      "label_es": "Medicamentos y farma",
-      "count": 2,
-      "item_ids": [
-        "38b40b7eb59695fceb9d",
-        "72cf6de33c0e191b347e"
-      ]
     }
   ],
   "items": [
+    {
+      "id": "bca2da312a1f263e77ed",
+      "source": "ecdc",
+      "source_label": "ECDC",
+      "attribution": "European Centre for Disease Prevention and Control (ECDC)",
+      "bylines": [],
+      "title": "Generic protocol for RSV immunisation effectiveness studies among children under 24 months old",
+      "url": "https://www.ecdc.europa.eu/en/publications-data/generic-protocol-rsv-immunisation-effectiveness-studies-among-children-under-24",
+      "published_at": "2026-12-21",
+      "segments": [
+        "pharma"
+      ],
+      "description": "Respiratory syncytial virus (RSV) is a leading cause of acute respiratory infection across all ages. In infants, a first RSV infection can lead to severe bronchiolitis and may be life-threatening.",
+      "description_truncated": false,
+      "description_source": "publisher_feed_summary_verbatim",
+      "tags_es": [
+        "Medicamentos y farma"
+      ],
+      "summary_method": "deterministic_template_v1",
+      "ai_used": false,
+      "priority": 68,
+      "kind": "headline",
+      "content_use": "metadata_and_link_only",
+      "body_stored": false,
+      "chile_transfer": "hypothesis_only",
+      "rights_basis": {
+        "basis": "ecdc_intellectual_property_notice_cc_by_4_0",
+        "license": "CC BY 4.0 (ECDC-owned web content, commercial or non-commercial); logo and third-party material excluded",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "license_label": "CC BY 4.0",
+        "attribution": "Source: ECDC, CC BY 4.0 (link to the licence), with link; titles unmodified",
+        "evidence_urls": [
+          "https://www.ecdc.europa.eu/en/copyright"
+        ],
+        "verified_on": "2026-10-28"
+      },
+      "sections": [
+        "publications"
+      ],
+      "first_seen_on": "2026-12-21",
+      "translation": {
+        "status": "verification_failed",
+        "reason": [
+          "description:term_missing:Respiratory"
+        ]
+      }
+    },
+    {
+      "id": "39a1b7fcce425eb3f7c6",
+      "source": "ecdc",
+      "source_label": "ECDC",
+      "attribution": "European Centre for Disease Prevention and Control (ECDC)",
+      "bylines": [],
+      "title": "Early estimates of seasonal influenza vaccine effectiveness against medically-attended influenza in Europe, week 40–49, 2026",
+      "url": "https://www.ecdc.europa.eu/en/publications-data/early-estimates-seasonal-influenza-vaccine-effectiveness-against-medically",
+      "published_at": "2026-12-21",
+      "segments": [
+        "pharma"
+      ],
+      "description": "Influenza A(H1N1)pdm09 currently dominates influenza circulation in Europe. The majority of circulating viruses belong to subclade E, which have drifted genetically from the vaccine strain, leading to the need to evaluate how this influences vaccine effectiveness.",
+      "description_truncated": false,
+      "description_source": "publisher_feed_summary_verbatim",
+      "tags_es": [
+        "Medicamentos y farma"
+      ],
+      "summary_method": "deterministic_template_v1",
+      "ai_used": false,
+      "priority": 68,
+      "kind": "headline",
+      "content_use": "metadata_and_link_only",
+      "body_stored": false,
+      "chile_transfer": "hypothesis_only",
+      "rights_basis": {
+        "basis": "ecdc_intellectual_property_notice_cc_by_4_0",
+        "license": "CC BY 4.0 (ECDC-owned web content, commercial or non-commercial); logo and third-party material excluded",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "license_label": "CC BY 4.0",
+        "attribution": "Source: ECDC, CC BY 4.0 (link to the licence), with link; titles unmodified",
+        "evidence_urls": [
+          "https://www.ecdc.europa.eu/en/copyright"
+        ],
+        "verified_on": "2026-10-28"
+      },
+      "sections": [
+        "publications"
+      ],
+      "first_seen_on": "2026-12-21",
+      "translation": {
+        "status": "verification_failed",
+        "reason": [
+          "title:term_missing:Early"
+        ]
+      }
+    },
     {
       "id": "0f21bf565ed41ed7a9dd",
       "source": "ec_health",
@@ -2803,7 +2899,7 @@
     "translated": 19,
     "summarized": 4,
     "from_cache": 23,
-    "verification_failed": 23,
+    "verification_failed": 25,
     "review_failed": 0,
     "not_allowed": 5,
     "pending": 0,
