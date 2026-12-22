@@ -729,30 +729,31 @@
   },
   "https://www.superdesalud.gob.cl/normativa/resolucion-exenta-if-n14842-emision-21-12-2026/": {
    "problems": [
-    "unparseable_model_output:model_call_failed:JSONDecodeError:Expecting value: line 1 column 1 (char 0)"
+    "quote_not_literal"
    ],
    "evidence_sha256": "c6b83bdd3be9eb4eeb9fa86f1fd3e88dc3065942234961f2a77602d29881f586",
-   "at": "2026-12-22T17:57:38.222119+00:00",
-   "run_id": "51120474746",
-   "attempts": 3,
-   "runs": 1,
+   "at": "2026-12-22T22:33:28.487734+00:00",
+   "run_id": "51186624675",
+   "attempts": 6,
+   "runs": 2,
    "last_draft": {
-    "plain_language_title": "Resolución Exenta IF/N°14842 · Rechaza recursos de reposición contra la Circular IF/Nº540",
+    "plain_language_title": "Resolución Exenta IF/N°14842 · Rechaza recursos de reposición y solicitud de suspensión de la Circular IF/Nº540",
     "subject_terms": [
      "recursos de reposición",
-     "Circular IF/Nº540"
+     "solicitud de suspensión"
     ],
     "action_terms": [
-     "Rechaza",
-     "confirmándose"
+     "Rechaza"
     ],
-    "normative_context": "Se confirma íntegramente el texto y Anexo de la Circular IF/Nº540. El Formato Único del Plan de Salud Complementario rige con carácter general para todas las instituciones del sistema. Rige solo para contratos suscritos a contar del 1 º de enero de 2027.",
+    "normative_context": "La resolución rechaza los recursos de reposición y la solicitud de suspensión. Las isapres Colmena Golden Cross S.A., Consalud S.A. y Nueva Masvida S.A. interpusieron recursos de reposición. La actualización del Formato Único rige solo para contratos suscritos a contar del 1 º de enero de 2027.",
     "evidence_quotes": [
-     "confirmándose íntegramente su texto y Anexo.",
-     "el Formato Único del Plan de Salud Complementario rige con carácter general para todas las instituciones del sistema",
+     "RECHAZAR, en todas sus partes, los recursos de reposición interpuestos por las isapres Colmena Golden Cross S.A., Consalud S.A. y Nueva Masvida S.A., en contra de la Circular IF/Nº540, de 04 de noviembre de 2026, de esta Intendencia de Fondos y Seguros Previsionales de Salud, confirmándose íntegramente su texto y Anexo.",
+     "RECHAZAR la solicitud de suspensión de los efectos de la Circular IF/Nº540 deducida por Isapre Nueva Masvida S.A. en el primer otrosí de su presentación.",
      "la actualización del Formato Único rige solo para contratos suscritos a contar del 1 º de enero de 2027"
     ]
-   }
+   },
+   "final": true,
+   "final_at": "2026-12-22T22:33:28.487748+00:00"
   }
  },
  "acts": {
@@ -2781,10 +2782,11 @@
    "first_attempt_at": "2026-12-22T17:56:22.324387+00:00",
    "published_at": null,
    "runs": [
-    "51120474746"
+    "51120474746",
+    "51186624675"
    ],
-   "attempts": 3,
-   "status": "rejected",
+   "attempts": 6,
+   "status": "final_rejected",
    "attempt_log": [
     {
      "at": "2026-12-22T17:56:22.324387+00:00",
@@ -2816,6 +2818,37 @@
      "problems": [
       "unparseable_model_output:model_call_failed:JSONDecodeError:Expecting value: line 1 column 1 (char 0)"
      ]
+    },
+    {
+     "at": "2026-12-22T22:32:16.605307+00:00",
+     "run_id": "51186624675",
+     "attempt": 4,
+     "kind": "normative_autorecord_repair",
+     "cost_usd": null,
+     "problems": [
+      "unparseable_model_output:model_call_failed:JSONDecodeError:Unterminated string starting at: line 1 column"
+     ]
+    },
+    {
+     "at": "2026-12-22T22:32:49.921043+00:00",
+     "run_id": "51186624675",
+     "attempt": 5,
+     "kind": "normative_autorecord_repair",
+     "cost_usd": 0.023418,
+     "problems": [
+      "action_term_missing_in_title",
+      "quote_not_literal"
+     ]
+    },
+    {
+     "at": "2026-12-22T22:33:07.814822+00:00",
+     "run_id": "51186624675",
+     "attempt": 6,
+     "kind": "normative_autorecord_repair",
+     "cost_usd": 0.023396,
+     "problems": [
+      "quote_not_literal"
+     ]
     }
    ],
    "rejection_history": [
@@ -2828,9 +2861,28 @@
      "run_id": "51120474746",
      "attempts": 3,
      "runs": 1
+    },
+    {
+     "problems": [
+      "quote_not_literal"
+     ],
+     "evidence_sha256": "c6b83bdd3be9eb4eeb9fa86f1fd3e88dc3065942234961f2a77602d29881f586",
+     "at": "2026-12-22T22:33:28.487734+00:00",
+     "run_id": "51186624675",
+     "attempts": 6,
+     "runs": 2
+    },
+    {
+     "final": true,
+     "at": "2026-12-22T22:33:28.487748+00:00",
+     "problems": [
+      "quote_not_literal"
+     ],
+     "attempts": 6,
+     "runs": 2
     }
    ],
-   "last_run_id": "51120474746"
+   "last_run_id": "51186624675"
   },
   "https://www.superdesalud.gob.cl/normativa/circular-if-n547-emision-21-12-2026/": {
    "legal_identity": "Circular IF/N°547",
@@ -2899,10 +2951,26 @@
      "kind": "normative_autorecord_review",
      "cost_usd": 0.00588,
      "problems": []
+    },
+    {
+     "at": "2026-12-22T22:33:28.500420+00:00",
+     "run_id": "51186624675",
+     "attempt": 1,
+     "kind": "normative_autorecord",
+     "cost_usd": 0.013718,
+     "problems": []
+    },
+    {
+     "at": "2026-12-22T22:33:43.344619+00:00",
+     "run_id": "51186624675",
+     "attempt": 0,
+     "kind": "normative_autorecord_review",
+     "cost_usd": 0.007416,
+     "problems": []
     }
    ],
    "rejection_history": [],
-   "last_run_id": "51120474746"
+   "last_run_id": "51186624675"
   }
  }
 }
