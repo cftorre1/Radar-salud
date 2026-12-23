@@ -778,6 +778,33 @@
    },
    "final": true,
    "final_at": "2026-12-22T22:33:28.487748+00:00"
+  },
+  "https://www.superdesalud.gob.cl/normativa/circular-if-n548-emision-22-12-2026/": {
+   "problems": [
+    "quote_not_literal"
+   ],
+   "evidence_sha256": "2f46acf19e9cfe182002378da3c9385ec2bab32aca482e04c626e40b93ed68b4",
+   "at": "2026-12-23T21:46:56.788486+00:00",
+   "run_id": "51440837695",
+   "attempts": 3,
+   "runs": 1,
+   "last_draft": {
+    "plain_language_title": "Circular IF/N°548 · Imparte instrucciones sobre derechos y beneficios en salud en sitios web de las ISAPRES",
+    "subject_terms": [
+     "derechos",
+     "beneficios",
+     "salud"
+    ],
+    "action_terms": [
+     "Imparte"
+    ],
+    "normative_context": "La información mínima sobre derechos y beneficios en salud se debe mantener en los sitios web de las instituciones de salud previsional. Las Instituciones de Salud Previsional deberán incorporar y mantener permanentemente disponible un banner o elemento equivalente de acceso directo y visible. Las disposiciones de la presente Circular comenzarán a regir transcurridos 90 días desde su notificación.",
+    "evidence_quotes": [
+     "agréguese un número 4 cuyo título sea \"4. Información mínima sobre derechos y beneficios en salud que se deben mantener en los sitios web de las instituciones de salud previsional\"",
+     "Las Instituciones de Salud Previsional deberán incorporar y mantener permanentemente disponible en la página principal de sus sitios web institucionales un banner o elemento equivalente de acceso directo y visible denominado \"Derechos y beneficios en salud\",",
+     "Las disposiciones de la presente Circular comenzarán a regir transcurridos 90 días desde su notificación."
+    ]
+   }
   }
  },
  "acts": {
@@ -3033,6 +3060,64 @@
    ],
    "rejection_history": [],
    "last_run_id": "51239738440"
+  },
+  "https://www.superdesalud.gob.cl/normativa/circular-if-n548-emision-22-12-2026/": {
+   "legal_identity": "Circular IF/N°548",
+   "detected_at": "2026-12-23T21:23:23.009275+00:00",
+   "evidence_at": "2026-12-23T21:45:37.712190+00:00",
+   "first_attempt_at": "2026-12-23T21:45:42.316876+00:00",
+   "published_at": null,
+   "runs": [
+    "51440837695"
+   ],
+   "attempts": 3,
+   "status": "rejected",
+   "attempt_log": [
+    {
+     "at": "2026-12-23T21:45:42.316876+00:00",
+     "run_id": "51440837695",
+     "attempt": 1,
+     "kind": "normative_autorecord",
+     "cost_usd": 0.023874,
+     "problems": [
+      "quote_not_literal",
+      "quote_not_literal"
+     ]
+    },
+    {
+     "at": "2026-12-23T21:46:05.011533+00:00",
+     "run_id": "51440837695",
+     "attempt": 2,
+     "kind": "normative_autorecord_repair",
+     "cost_usd": null,
+     "problems": [
+      "unparseable_model_output:model_call_failed:JSONDecodeError:Expecting value: line 1 column 1 (char 0)"
+     ]
+    },
+    {
+     "at": "2026-12-23T21:46:40.928984+00:00",
+     "run_id": "51440837695",
+     "attempt": 3,
+     "kind": "normative_autorecord_repair",
+     "cost_usd": 0.0186,
+     "problems": [
+      "quote_not_literal"
+     ]
+    }
+   ],
+   "rejection_history": [
+    {
+     "problems": [
+      "quote_not_literal"
+     ],
+     "evidence_sha256": "2f46acf19e9cfe182002378da3c9385ec2bab32aca482e04c626e40b93ed68b4",
+     "at": "2026-12-23T21:46:56.788486+00:00",
+     "run_id": "51440837695",
+     "attempts": 3,
+     "runs": 1
+    }
+   ],
+   "last_run_id": "51440837695"
   }
  }
 }
