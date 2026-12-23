@@ -3349,10 +3349,15 @@
       "type": "Circular",
       "emisor": "SIS",
       "date": "2026-12-21",
-      "subject": "Aclara tratamiento de las operaciones relacionadas con el pago anticipado",
+      "subject": "Aclara el pago anticipado de la deuda en los PPA",
       "url": "https://www.superdesalud.gob.cl/normativa/circular-if-n546-emision-21-12-2026/",
-      "validity": null,
-      "related": [],
+      "validity": "Las disposiciones entran en vigencia el 4 de enero de 2027.",
+      "related": [
+        "Ley N°21.674",
+        "DFL N°1 de 2005, de Salud",
+        "Circular IF/N°502, de 2 de julio de 2025",
+        "Circular IF/N°505"
+      ],
       "signal_id": "aHR0cHM6Ly93d3cuc3VwZXJkZXNhbHVkLmdvYi5jbC9ub3JtYXRpdmEvY2lyY3VsYXItaWYtbjU0Ni1lbWlzaW9uLTIxLTEyLTIwMjYvfDIwMjYtMTItMjF8UkVHVUxBVElPTg==",
       "signal_event_date": "2026-12-21",
       "card": {
@@ -3363,7 +3368,7 @@
         "category": "Regulación & Legal",
         "subcategory": "Acto regulatorio",
         "system_domain": "HEALTH",
-        "what_happened": "Aclara tratamiento de las operaciones relacionadas con el pago anticipado o pronto pago de la deuda reconocida en el Plan de Pago y Ajuste de ISAPREs (PPA). Unidad autora: Intendencia de Fondos y Seguros Previsionales de Salud > Subdepartamento de Regulación.",
+        "what_happened": "La Circular IF/N°546 instruye a las isapres que efectúen pagos anticipados o pronto pago con descuento de deudas reconocidas en sus PPA a deducir extracontablemente del patrimonio los ingresos financieros generados por esas operaciones para calcular el indicador legal de patrimonio. La Circular IF/N°502 regulaba la posibilidad de adelantar cuotas de las deudas informadas en los PPA.",
         "event_date": "2026-12-21",
         "detected_at": "2026-12-22T17:18:54.003474+00:00",
         "primary_source_url": null,
@@ -3376,34 +3381,58 @@
         "entities": [],
         "people": [],
         "geography": [],
-        "key_facts": null,
-        "key_numbers": null,
-        "why_it_matters": "Ficha de registro: solo datos del documento oficial; la lectura editorial está en preparación. Revisa el texto oficial antes de decidir.",
-        "who_cares": null,
-        "possible_implications": null,
-        "watch_tags": null,
+        "key_facts": [
+          "La Circular IF/N°546 instruye a las isapres que efectúen pagos anticipados o pronto pago con descuento de deudas reconocidas en sus PPA a deducir extracontablemente del patrimonio los ingresos financieros generados por esas operaciones para calcular el indicador legal de patrimonio. La Circular IF/N°502 regulaba la posibilidad de adelantar cuotas de las deudas informadas en los PPA."
+        ],
+        "key_numbers": [],
+        "why_it_matters": "Las isapres que realicen estas operaciones deben mantener su reconocimiento contable financiero, pero excluir el ingreso financiero del cálculo regulatorio de patrimonio e informarlo en el cuadro complementario definido por la Superintendencia. Esto modifica la determinación y reportabilidad del patrimonio regulatorio mientras existan saldos asociados a los pagos anticipados.",
+        "who_cares": [],
+        "possible_implications": [],
+        "watch_tags": [
+          "normativa",
+          "isapres",
+          "superintendencia de salud"
+        ],
         "connection_keys": [],
         "trend_keys": [],
         "prospective_evidence": false,
-        "economic_impact_score": null,
-        "regulatory_impact_score": null,
-        "scope_score": null,
-        "novelty_score": null,
-        "actionability_score": null,
+        "economic_impact_score": 55,
+        "regulatory_impact_score": 95,
+        "scope_score": 82,
+        "novelty_score": 85,
+        "actionability_score": 90,
         "source_quality_score": 100,
-        "radar_score": 65,
+        "radar_score": 82,
         "confidence_score": 100,
         "distribution": "archive",
         "validation_status": "automatic",
         "corroboration_status": "unknown",
         "additional_sources": [],
-        "source_documents": null,
-        "key_points": null,
-        "risk_notes": null,
-        "data_insights": null,
+        "source_documents": [
+          {
+            "url": "https://www.superdesalud.gob.cl/app/uploads/2026/12/circular-if-n-546-2026.pdf",
+            "label": "PDF"
+          }
+        ],
+        "key_points": [
+          "El ingreso financiero originado por la tasa de descuento se reconoce contablemente, pero debe aislarse mediante una deducción extracontable para el indicador de patrimonio del artículo 178 del DFL N°1 de 2005.",
+          "El ajuste y el patrimonio depurado deben informarse en la línea “Efecto Fallo TFU (*) (mas)” del “Cuadro Complementario para determinación del Patrimonio Total Isapre XX ... al ... de 202x”.",
+          "La obligación de informar el ajuste se mantiene hasta la extinción de los saldos asociados a estas operaciones."
+        ],
+        "risk_notes": [
+          "Identificar los pagos anticipados o pronto pago de deuda PPA con tasa de descuento y los ingresos financieros asociados.",
+          "Implementar la deducción extracontable de dichos ingresos en la determinación del patrimonio regulatorio.",
+          "Verificar el reporte del ajuste y del patrimonio depurado en el cuadro establecido por la Circular IF/N°505."
+        ],
+        "data_insights": [],
         "data_insight_meta": {},
-        "validity_text": null,
-        "related_reference_ids": null,
+        "validity_text": "Las disposiciones entran en vigencia el 4 de enero de 2027.",
+        "related_reference_ids": [
+          "Ley N°21.674",
+          "DFL N°1 de 2005, de Salud",
+          "Circular IF/N°502, de 2 de julio de 2025",
+          "Circular IF/N°505"
+        ],
         "original_language": "es",
         "display_language": "es",
         "translation_status": "not_required",
@@ -3414,11 +3443,30 @@
           "Normativa"
         ],
         "scopes": [
-          "Isapres",
-          "Fonasa"
+          "Isapres"
         ],
-        "affected_processes": null,
-        "related_reference_contexts": null,
+        "affected_processes": [
+          "Finanzas / Tesorería",
+          "Legal & Compliance"
+        ],
+        "related_reference_contexts": [
+          {
+            "id": "Ley N°21.674",
+            "relationship": "Sus artículos 3 y 5 regulan los PPA, el pago anticipado de las deudas y la exclusión de sus efectos financieros de los indicadores legales."
+          },
+          {
+            "id": "DFL N°1 de 2005, de Salud",
+            "relationship": "Sus artículos 178, 180 y 181 establecen indicadores patrimoniales y de liquidez, patrimonio mínimo y garantía de las isapres."
+          },
+          {
+            "id": "Circular IF/N°502, de 2 de julio de 2025",
+            "relationship": "Imparte instrucciones vinculadas a la posibilidad de adelantar cuotas de pago de deudas informadas en los PPA."
+          },
+          {
+            "id": "Circular IF/N°505",
+            "relationship": "Establece el cuadro complementario y la línea “Efecto Fallo TFU (*) (mas)” donde debe informarse el ajuste extracontable."
+          }
+        ],
         "official_subject": "Aclara tratamiento de las operaciones relacionadas con el pago anticipado o pronto pago de la deuda reconocida en el Plan de Pago y Ajuste de ISAPREs (PPA). Unidad autora: Intendencia de Fondos y Seguros Previsionales de Salud > Subdepartamento de Regulación",
         "official_listing_scope": "Isapres / Fonasa",
         "ingestion_mode": "LIVE",
@@ -3426,35 +3474,77 @@
         "normative_document_number": "IF/N°546",
         "normative_document_label": "Circular IF/N°546",
         "legal_identity": "Circular IF/N°546",
-        "review_points": null,
-        "related_context": null,
-        "data_insight_evidence": null,
-        "normative_subject": null,
-        "summary_table": null,
-        "source_alternatives": null,
-        "card_why_optional": null,
-        "legacy_read_title": null,
-        "editorial_relevance": null,
-        "display_title": "Circular IF/N°546 · Aclara tratamiento de las operaciones relacionadas con el pago anticipado",
-        "normative_context": "Aclara tratamiento de las operaciones relacionadas con el pago anticipado o pronto pago de la deuda reconocida en el Plan de Pago y Ajuste de ISAPREs (PPA). Unidad autora: Intendencia de Fondos y Seguros Previsionales de Salud > Subdepartamento de Regulación.",
-        "card_what": "Aclara tratamiento de las operaciones relacionadas con el pago anticipado o pronto pago de la deuda reconocida en el Plan de Pago y Ajuste de ISAPREs (PPA). Unidad autora: Intendencia de Fondos y Seguros Previsionales de Salud > Subdepartamento de Regulación.",
-        "card_why": "Ficha de registro: solo datos del documento oficial; la lectura editorial está en preparación. Revisa el texto oficial antes de decidir.",
-        "normative_minimal": true,
-        "editorial_badge": "Ficha de registro",
-        "normative_act_scope": "general",
+        "display_title": "Circular IF/N°546 · Aclara el pago anticipado de la deuda en los PPA",
         "legal_subtitle": "Circular IF/N°546",
+        "normative_context": "La transacción se deberá reflejar contablemente y realizar el ajuste extracontable respecto del ingreso financiero. La isapre deberá realizar una deducción extracontable de su patrimonio por concepto de los ingresos financieros reconocidos. Las instrucciones generales se imparten en SANTIAGO, 2 1 o I e 2026.",
         "normative_editorial": {
           "legal_identity": "Circular IF/N°546",
-          "plain_language_title": "Circular IF/N°546 · Aclara tratamiento de las operaciones relacionadas con el pago anticipado",
-          "legal_subtitle": "Circular IF/N°546",
-          "editorial_state": "minimal_unreviewed",
+          "legal_action": "La Circular IF/N°546 instruye a las isapres que efectúen pagos anticipados o pronto pago con descuento de deudas reconocidas en sus PPA a deducir extracontablemente del patrimonio los ingresos financieros generados por esas operaciones para calcular el indicador legal de patrimonio. La Circular IF/N°502 regulaba la posibilidad de adelantar cuotas de las deudas informadas en los PPA.",
+          "affected_rule": [
+            {
+              "id": "Ley N°21.674",
+              "relationship": "Sus artículos 3 y 5 regulan los PPA, el pago anticipado de las deudas y la exclusión de sus efectos financieros de los indicadores legales."
+            },
+            {
+              "id": "DFL N°1 de 2005, de Salud",
+              "relationship": "Sus artículos 178, 180 y 181 establecen indicadores patrimoniales y de liquidez, patrimonio mínimo y garantía de las isapres."
+            },
+            {
+              "id": "Circular IF/N°502, de 2 de julio de 2025",
+              "relationship": "Imparte instrucciones vinculadas a la posibilidad de adelantar cuotas de pago de deudas informadas en los PPA."
+            },
+            {
+              "id": "Circular IF/N°505",
+              "relationship": "Establece el cuadro complementario y la línea “Efecto Fallo TFU (*) (mas)” donde debe informarse el ajuste extracontable."
+            }
+          ],
+          "business_subject": "La Circular IF/N°546 instruye a las isapres que efectúen pagos anticipados o pronto pago con descuento de deudas reconocidas en sus PPA a deducir extracontablemente del patrimonio los ingresos financieros generados por esas operaciones para calcular el indicador legal de patrimonio. La Circular IF/N°502 regulaba la posibilidad de adelantar cuotas de las deudas informadas en los PPA.",
           "affected_actor": [
-            "Isapres",
-            "Fonasa"
-          ]
+            "Isapres"
+          ],
+          "required_change": "Las isapres que realicen estas operaciones deben mantener su reconocimiento contable financiero, pero excluir el ingreso financiero del cálculo regulatorio de patrimonio e informarlo en el cuadro complementario definido por la Superintendencia. Esto modifica la determinación y reportabilidad del patrimonio regulatorio mientras existan saldos asociados a los pagos anticipados.",
+          "effective_date_or_status": "Las disposiciones entran en vigencia el 4 de enero de 2027.",
+          "plain_language_title": "Circular IF/N°546 · Aclara el pago anticipado de la deuda en los PPA",
+          "legal_subtitle": "Circular IF/N°546",
+          "editorial_state": "reviewed"
         },
         "publication_ready_score": 100,
         "publication_gate_reason": "ok",
+        "related_context": [
+          {
+            "title": "Ley N°21.674",
+            "summary": null,
+            "relationship": "Sus artículos 3 y 5 regulan los PPA, el pago anticipado de las deudas y la exclusión de sus efectos financieros de los indicadores legales.",
+            "url": null,
+            "event_date": null,
+            "verified": false
+          },
+          {
+            "title": "DFL N°1 de 2005, de Salud",
+            "summary": null,
+            "relationship": "Sus artículos 178, 180 y 181 establecen indicadores patrimoniales y de liquidez, patrimonio mínimo y garantía de las isapres.",
+            "url": null,
+            "event_date": null,
+            "verified": false
+          },
+          {
+            "title": "Circular IF/N°502",
+            "summary": "s vinculadas a los Planes de Pago y Ajustes (PPA) 02 de julio de 2025",
+            "relationship": "Imparte instrucciones vinculadas a la posibilidad de adelantar cuotas de pago de deudas informadas en los PPA.",
+            "url": "https://www.superdesalud.gob.cl/normativa/circular-if-n502/",
+            "event_date": null,
+            "verified": true
+          },
+          {
+            "title": "Circular IF/N°505",
+            "summary": null,
+            "relationship": "Establece el cuadro complementario y la línea “Efecto Fallo TFU (*) (mas)” donde debe informarse el ajuste extracontable.",
+            "url": null,
+            "event_date": null,
+            "verified": false
+          }
+        ],
+        "source_alternatives": [],
         "editorial_decision": "accept",
         "editorial_committee": {
           "check_kind": "structured_check",
@@ -3469,16 +3559,20 @@
             "regulatory_business_editor"
           ],
           "materiality_decision": "accept",
-          "public_title": "Circular IF/N°546 · Aclara tratamiento de las operaciones relacionadas con el pago anticipado",
-          "what_happened": "Aclara tratamiento de las operaciones relacionadas con el pago anticipado o pronto pago de la deuda reconocida en el Plan de Pago y Ajuste de ISAPREs (PPA). Unidad autora: Intendencia de Fondos y Seguros Previsionales de Salud > Subdepartamento de Regulación.",
-          "why_it_matters": "Ficha de registro: solo datos del documento oficial; la lectura editorial está en preparación. Revisa el texto oficial antes de decidir.",
+          "public_title": "Circular IF/N°546 · Aclara el pago anticipado de la deuda en los PPA",
+          "what_happened": "La Circular IF/N°546 instruye a las isapres que efectúen pagos anticipados o pronto pago con descuento de deudas reconocidas en sus PPA a deducir extracontablemente del patrimonio los ingresos financieros generados por esas operaciones para calcular el indicador legal de patrimonio. La Circular IF/N°502 regulaba la posibilidad de adelantar cuotas de las deudas informadas en los PPA.",
+          "why_it_matters": "Las isapres que realicen estas operaciones deben mantener su reconocimiento contable financiero, pero excluir el ingreso financiero del cálculo regulatorio de patrimonio e informarlo en el cuadro complementario definido por la Superintendencia. Esto modifica la determinación y reportabilidad del patrimonio regulatorio mientras existan saldos asociados a los pagos anticipados.",
           "evidence_map": [
             {
               "source": "Superintendencia de Salud",
               "url": "https://www.superdesalud.gob.cl/normativa/circular-if-n546-emision-21-12-2026/"
             }
           ],
-          "uncertainties": [],
+          "uncertainties": [
+            "Identificar los pagos anticipados o pronto pago de deuda PPA con tasa de descuento y los ingresos financieros asociados.",
+            "Implementar la deducción extracontable de dichos ingresos en la determinación del patrimonio regulatorio.",
+            "Verificar el reporte del ajuste y del patrimonio depurado en el cuadro establecido por la Circular IF/N°505."
+          ],
           "value_level": null,
           "publication_decision": "accept",
           "critical_objections": [],

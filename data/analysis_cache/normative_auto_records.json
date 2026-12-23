@@ -611,6 +611,30 @@
    "structure": "fija-2026-11",
    "attempts": 2,
    "runs": 1
+  },
+  "https://www.superdesalud.gob.cl/normativa/circular-if-n546-emision-21-12-2026/": {
+   "legal_identity": "Circular IF/N°546",
+   "plain_language_title": "Circular IF/N°546 · Aclara el pago anticipado de la deuda en los PPA",
+   "subject_terms": [
+    "pago anticipado",
+    "deuda",
+    "PPA"
+   ],
+   "action_terms": [
+    "Aclara"
+   ],
+   "normative_context": "La transacción se deberá reflejar contablemente y realizar el ajuste extracontable respecto del ingreso financiero. La isapre deberá realizar una deducción extracontable de su patrimonio por concepto de los ingresos financieros reconocidos. Las instrucciones generales se imparten en SANTIAGO, 2 1 o I e 2026.",
+   "evidence_quotes": [
+    "dicha transacción se deberá reflejar contablemente conforme a los criterios contables financieros vigentes, dictados por esta Superintendencia, realizando el ajuste extracontable establecido en la presente Circular,",
+    "la isapre deberá realizar una deducción extracontable de su patrimonio por concepto de los ingresos financieros reconocidos, aislando el efecto de dicho beneficio.",
+    "SANTIAGO, 2 1 o I e 2026\nACLARA TRATAMIENTO DE LAS OPERACIONES RELACIONADAS CON EL PAGO"
+   ],
+   "evidence_sha256": "d5d9f4a351395e8eaf17e500586c5eff7bc61e642dd8bd126a023dd0fd28e57c",
+   "origin": "auto_verified",
+   "verified_at": "2026-12-23T03:43:35.393235+00:00",
+   "structure": "fija-2026-11",
+   "attempts": 3,
+   "runs": 1
   }
  },
  "rejected": {
@@ -2931,10 +2955,12 @@
    "detected_at": "2026-12-22T17:18:54.003474+00:00",
    "evidence_at": "2026-12-22T17:54:38.901807+00:00",
    "first_attempt_at": "2026-12-22T17:58:07.126163+00:00",
-   "published_at": null,
-   "runs": [],
-   "attempts": 0,
-   "status": "pending",
+   "published_at": "2026-12-23T03:43:35.393235+00:00",
+   "runs": [
+    "51239738440"
+   ],
+   "attempts": 2,
+   "status": "published",
    "attempt_log": [
     {
      "at": "2026-12-22T17:58:07.126163+00:00",
@@ -2967,10 +2993,46 @@
      "kind": "normative_autorecord_review",
      "cost_usd": 0.007416,
      "problems": []
+    },
+    {
+     "at": "2026-12-23T03:42:20.190401+00:00",
+     "run_id": "51239738440",
+     "attempt": 1,
+     "kind": "normative_autorecord",
+     "cost_usd": 0.022658,
+     "problems": [
+      "quote_not_literal"
+     ]
+    },
+    {
+     "at": "2026-12-23T03:42:44.375234+00:00",
+     "run_id": "51239738440",
+     "attempt": 2,
+     "kind": "normative_autorecord_repair",
+     "cost_usd": null,
+     "problems": [
+      "unparseable_model_output:model_call_failed:JSONDecodeError:Unterminated string starting at: line 1 column"
+     ]
+    },
+    {
+     "at": "2026-12-23T03:43:15.527055+00:00",
+     "run_id": "51239738440",
+     "attempt": 3,
+     "kind": "normative_autorecord_repair",
+     "cost_usd": 0.014344,
+     "problems": []
+    },
+    {
+     "at": "2026-12-23T03:43:28.792751+00:00",
+     "run_id": "51239738440",
+     "attempt": 2,
+     "kind": "normative_autorecord_review",
+     "cost_usd": 0.006884,
+     "problems": []
     }
    ],
    "rejection_history": [],
-   "last_run_id": "51186624675"
+   "last_run_id": "51239738440"
   }
  }
 }
