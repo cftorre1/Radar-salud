@@ -781,30 +781,30 @@
   },
   "https://www.superdesalud.gob.cl/normativa/circular-if-n548-emision-22-12-2026/": {
    "problems": [
-    "quote_not_literal"
+    "unparseable_model_output:model_call_failed:JSONDecodeError:Unterminated string starting at: line 1 column"
    ],
    "evidence_sha256": "2f46acf19e9cfe182002378da3c9385ec2bab32aca482e04c626e40b93ed68b4",
-   "at": "2026-12-23T21:46:56.788486+00:00",
-   "run_id": "51440837695",
-   "attempts": 3,
-   "runs": 1,
+   "at": "2026-12-24T03:23:24.151501+00:00",
+   "run_id": "51499020426",
+   "attempts": 6,
+   "runs": 2,
    "last_draft": {
-    "plain_language_title": "Circular IF/N°548 · Imparte instrucciones sobre derechos y beneficios en salud en sitios web de las ISAPRES",
+    "plain_language_title": "Circular IF/N°548 · Imparte acceso directo a Derechos y beneficios en salud",
     "subject_terms": [
-     "derechos",
-     "beneficios",
-     "salud"
+     "Derechos y beneficios en salud"
     ],
     "action_terms": [
      "Imparte"
     ],
-    "normative_context": "La información mínima sobre derechos y beneficios en salud se debe mantener en los sitios web de las instituciones de salud previsional. Las Instituciones de Salud Previsional deberán incorporar y mantener permanentemente disponible un banner o elemento equivalente de acceso directo y visible. Las disposiciones de la presente Circular comenzarán a regir transcurridos 90 días desde su notificación.",
+    "normative_context": "Las Instituciones de Salud Previsional deberán incorporar un banner o elemento equivalente de acceso directo y visible. Las Instituciones de Salud Previsional deberán mantener permanentemente disponible el banner o elemento equivalente. Las disposiciones de la presente Circular comenzarán a regir transcurridos 90 días desde su notificación.",
     "evidence_quotes": [
-     "agréguese un número 4 cuyo título sea \"4. Información mínima sobre derechos y beneficios en salud que se deben mantener en los sitios web de las instituciones de salud previsional\"",
-     "Las Instituciones de Salud Previsional deberán incorporar y mantener permanentemente disponible en la página principal de sus sitios web institucionales un banner o elemento equivalente de acceso directo y visible denominado \"Derechos y beneficios en salud\",",
+     "Las Instituciones de Salud Previsional deberán incorporar y mantener permanentemente disponible",
+     "en la página principal de sus sitios web institucionales un banner o elemento equivalente de acceso directo y visible denominado \"Derechos y beneficios en salud\",",
      "Las disposiciones de la presente Circular comenzarán a regir transcurridos 90 días desde su notificación."
     ]
-   }
+   },
+   "final": true,
+   "final_at": "2026-12-24T03:23:24.151516+00:00"
   }
  },
  "acts": {
@@ -3068,10 +3068,11 @@
    "first_attempt_at": "2026-12-23T21:45:42.316876+00:00",
    "published_at": null,
    "runs": [
-    "51440837695"
+    "51440837695",
+    "51499020426"
    ],
-   "attempts": 3,
-   "status": "rejected",
+   "attempts": 6,
+   "status": "final_rejected",
    "attempt_log": [
     {
      "at": "2026-12-23T21:45:42.316876+00:00",
@@ -3103,6 +3104,37 @@
      "problems": [
       "quote_not_literal"
      ]
+    },
+    {
+     "at": "2026-12-24T03:22:12.788893+00:00",
+     "run_id": "51499020426",
+     "attempt": 4,
+     "kind": "normative_autorecord_repair",
+     "cost_usd": 0.018308,
+     "problems": [
+      "quote_not_literal",
+      "quote_not_literal"
+     ]
+    },
+    {
+     "at": "2026-12-24T03:22:27.223923+00:00",
+     "run_id": "51499020426",
+     "attempt": 5,
+     "kind": "normative_autorecord_repair",
+     "cost_usd": 0.030292,
+     "problems": [
+      "quote_not_literal"
+     ]
+    },
+    {
+     "at": "2026-12-24T03:22:53.101374+00:00",
+     "run_id": "51499020426",
+     "attempt": 6,
+     "kind": "normative_autorecord_repair",
+     "cost_usd": null,
+     "problems": [
+      "unparseable_model_output:model_call_failed:JSONDecodeError:Unterminated string starting at: line 1 column"
+     ]
     }
    ],
    "rejection_history": [
@@ -3115,9 +3147,28 @@
      "run_id": "51440837695",
      "attempts": 3,
      "runs": 1
+    },
+    {
+     "problems": [
+      "unparseable_model_output:model_call_failed:JSONDecodeError:Unterminated string starting at: line 1 column"
+     ],
+     "evidence_sha256": "2f46acf19e9cfe182002378da3c9385ec2bab32aca482e04c626e40b93ed68b4",
+     "at": "2026-12-24T03:23:24.151501+00:00",
+     "run_id": "51499020426",
+     "attempts": 6,
+     "runs": 2
+    },
+    {
+     "final": true,
+     "at": "2026-12-24T03:23:24.151516+00:00",
+     "problems": [
+      "unparseable_model_output:model_call_failed:JSONDecodeError:Unterminated string starting at: line 1 column"
+     ],
+     "attempts": 6,
+     "runs": 2
     }
    ],
-   "last_run_id": "51440837695"
+   "last_run_id": "51499020426"
   }
  }
 }
