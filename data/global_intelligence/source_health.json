@@ -2,7 +2,7 @@
   "sources": {
     "who": {
       "name": "WHO",
-      "checked_at": "2026-12-24T00:03:25.253979+00:00",
+      "checked_at": "2026-12-24T17:31:28.544915+00:00",
       "status": "ok",
       "technical_status": "ok",
       "coverage_status": "complete",
@@ -16,22 +16,22 @@
       "next_cadence_validation_not_before": null,
       "coverage_completeness": "complete",
       "coverage_window_days": 90,
-      "coverage_from": "2026-09-25",
-      "coverage_to": "2026-12-23",
+      "coverage_from": "2026-09-26",
+      "coverage_to": "2026-12-24",
       "pages_checked": 8,
-      "recent_items": 86,
+      "recent_items": 80,
       "discovery_recall_30": {
         "basis": "independent_native_index_control_on_declared_surfaces",
-        "inventory_url_count": 86,
-        "detected": 86,
+        "inventory_url_count": 80,
+        "detected": 80,
         "omitted_urls": [],
         "recall": 1.0,
         "whole_source_archive_claim": false
       },
       "discovery_recall_90": {
         "basis": "independent_native_index_control_on_declared_surfaces",
-        "inventory_url_count": 318,
-        "detected": 318,
+        "inventory_url_count": 313,
+        "detected": 313,
         "omitted_urls": [],
         "recall": 1.0,
         "whole_source_archive_claim": false
@@ -40,25 +40,25 @@
         "30": "complete_on_declared_surfaces",
         "90": "complete_on_declared_surfaces"
       },
-      "unique_language_urls_90": 318,
-      "unique_items": 318,
+      "unique_language_urls_90": 313,
+      "unique_items": 313,
       "counts": {
-        "30": 86,
-        "90": 318
+        "30": 80,
+        "90": 313
       },
       "indexed_counts": {
-        "30": 86,
-        "90": 318
+        "30": 80,
+        "90": 313
       },
       "count_basis": "deduplicated_detail_identity_and_publication_verified_items",
-      "material_items": 171,
+      "material_items": 168,
       "published": 0,
       "rejected": 4,
-      "deferred": 314,
+      "deferred": 309,
       "pending_date_items": 0,
       "technical_failures": [],
-      "discovered": 318,
-      "new": 0,
+      "discovered": 313,
+      "new": 1,
       "new_basis": "identities_absent_from_previous_discovery_inventory_not_live_publications",
       "parser_routes": [
         "news",
@@ -82,85 +82,157 @@
           "pages": 1
         }
       ],
-      "evidence_ref": "data/audits/global_source_recovery_2026_10_11/runs/51462596403/inventory.json",
+      "evidence_ref": "data/audits/global_source_recovery_2026_10_11/runs/51628828654/inventory.json",
       "source_quality_disposition": "pass_data",
-      "publication_activation": false,
+      "publication_activation": true,
       "content_freshness": "recent",
-      "editorial_outcome": "discovery_only_pending_editorial_and_rights_review",
+      "editorial_outcome": "publication_activated_pending_editorial_approval",
       "publication_activation_decision": {
         "rule": "two_consecutive_successful_daily_live_runs",
         "authorized": true,
         "authorized_by": "Dirección (autorizado 27-oct-2026)",
-        "activated": false,
-        "evidence_run_ids": [],
-        "reason": "failed_live_run_since_previous_daily_success",
+        "activated": true,
+        "evidence_run_ids": [
+          "51394608847",
+          "51628828654"
+        ],
+        "reason": "two_consecutive_successful_daily_live_runs",
         "publication_still_requires": [
           "editorial_approval",
           "rights_review"
         ],
-        "earned_at": null,
-        "earned_evidence_run_ids": []
+        "gap_seconds": 84104,
+        "earned_at": "2026-12-24T17:31:28.544915+00:00",
+        "earned_evidence_run_ids": [
+          "51394608847",
+          "51628828654"
+        ]
       }
     },
     "paho": {
       "name": "PAHO",
-      "checked_at": "2026-12-24T00:31:18.882437+00:00",
-      "status": "ok",
-      "technical_status": "ok",
-      "coverage_status": "complete",
-      "outcome": "READY_FOR_INTEGRATION",
+      "checked_at": "2026-12-24T18:01:38.474637+00:00",
+      "status": "warning",
+      "technical_status": "error",
+      "coverage_status": "incomplete",
+      "outcome": "IMPLEMENTED_WITH_DECLARED_COVERAGE_GAPS",
       "operation_mode": "isolated_qualification",
       "discovery_scope": "global_intelligence",
-      "recurrent_operation_proven": true,
+      "recurrent_operation_proven": false,
       "cadence_seconds": 86400,
-      "cadence_validation_pending": false,
+      "cadence_validation_pending": true,
       "coverage_contract_id": "10f7a75d3b571eaf9952dfe456fc75ac6b1cbd6e78c391c9618edc2ea343fa1e",
-      "next_cadence_validation_not_before": null,
-      "coverage_completeness": "complete",
+      "next_cadence_validation_not_before": "2026-12-25T18:01:38.474637+00:00",
+      "coverage_completeness": "incomplete",
       "coverage_window_days": 90,
-      "coverage_from": "2026-09-25",
-      "coverage_to": "2026-12-23",
-      "pages_checked": 149,
-      "recent_items": 228,
+      "coverage_from": "2026-09-26",
+      "coverage_to": "2026-12-24",
+      "pages_checked": 142,
+      "recent_items": 218,
       "discovery_recall_30": {
         "basis": "independent_native_index_control_on_declared_surfaces",
-        "inventory_url_count": 272,
-        "detected": 272,
+        "inventory_url_count": 259,
+        "detected": 259,
         "omitted_urls": [],
         "recall": 1.0,
         "whole_source_archive_claim": false
       },
       "discovery_recall_90": {
         "basis": "independent_native_index_control_on_declared_surfaces",
-        "inventory_url_count": 810,
-        "detected": 810,
+        "inventory_url_count": 801,
+        "detected": 801,
         "omitted_urls": [],
         "recall": 1.0,
         "whole_source_archive_claim": false
       },
       "window_completeness": {
-        "30": "complete_on_declared_surfaces",
-        "90": "complete_on_declared_surfaces"
+        "30": "incomplete_lower_bound",
+        "90": "incomplete_lower_bound"
       },
-      "unique_language_urls_90": 810,
-      "unique_items": 645,
+      "unique_language_urls_90": 801,
+      "unique_items": 623,
       "counts": {
-        "30": 228,
-        "90": 645
+        "30": 218,
+        "90": 623
       },
       "indexed_counts": {
-        "30": 228,
-        "90": 645
+        "30": 219,
+        "90": 639
       },
       "count_basis": "deduplicated_detail_identity_and_publication_verified_items",
-      "material_items": 290,
+      "material_items": 271,
       "published": 0,
       "rejected": 13,
-      "deferred": 632,
+      "deferred": 626,
       "pending_date_items": 0,
-      "technical_failures": [],
-      "discovered": 645,
-      "new": 3,
+      "technical_failures": [
+        {
+          "url": "https://www.paho.org/es/documentos/actualizacion-regional-influenza-otros-virus-respiratorios-semana-epidemiologica-46-27",
+          "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+        },
+        {
+          "url": "https://www.paho.org/es/documentos/actualizacion-regional-influenza-otros-virus-respiratorios-semana-epidemiologica-45-20",
+          "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+        },
+        {
+          "url": "https://www.paho.org/es/documentos/iniciativa-para-eliminacion-tracoma-americas-tercer-ano-implementacion-informe-anual",
+          "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+        },
+        {
+          "url": "https://www.paho.org/es/documentos/actualizacion-regional-influenza-otros-virus-respiratorios-semana-epidemiologica-44-13",
+          "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+        },
+        {
+          "url": "https://www.paho.org/es/documentos/actualizacion-regional-influenza-otros-virus-respiratorios-semana-epidemiologica-43-6",
+          "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+        },
+        {
+          "url": "https://www.paho.org/es/documentos/acceso-medicamentos-antihipertensivos-como-abordar-cuellos-botella-cadena-suministro",
+          "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+        },
+        {
+          "url": "https://www.paho.org/es/documentos/hacia-atencion-salud-bucodental-libre-mercurio-region-americas-taller-regional-sobre",
+          "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+        },
+        {
+          "url": "https://www.paho.org/es/documentos/actualizacion-regional-influenza-otros-virus-respiratorios-semana-epidemiologica-42-30",
+          "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+        },
+        {
+          "url": "https://www.paho.org/es/documentos/plan-accion-para-eliminacion-malaria-americas-2026-2030",
+          "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+        },
+        {
+          "url": "https://www.paho.org/es/documentos/actualizacion-regional-influenza-otros-virus-respiratorios-semana-epidemiologica-41-23",
+          "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+        },
+        {
+          "url": "https://www.paho.org/es/documentos/cuadro-indicadores-estrategia-regional-donacion-trasplante-2019-2030",
+          "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+        },
+        {
+          "url": "https://www.paho.org/es/documentos/actualizacion-regional-influenza-otros-virus-respiratorios-semana-epidemiologica-40-16",
+          "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+        },
+        {
+          "url": "https://www.paho.org/es/documentos/actualizacion-regional-influenza-otros-virus-respiratorios-semana-epidemiologica-39-9",
+          "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+        },
+        {
+          "url": "https://www.paho.org/es/documentos/articulacion-entre-movimiento-regional-municipios-ciudades-comunidades-saludables-red",
+          "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+        },
+        {
+          "url": "https://www.paho.org/es/documentos/actualizacion-regional-influenza-otros-virus-respiratorios-semana-epidemiologica-38-2",
+          "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+        },
+        {
+          "url": "https://www.paho.org/es/documentos/plan-andino-salud-cambio-climatico-2026-2031",
+          "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+        }
+      ],
+      "discovered": 639,
+      "new": 2,
       "new_basis": "identities_absent_from_previous_discovery_inventory_not_live_publications",
       "parser_routes": [
         "regional_news",
@@ -174,12 +246,12 @@
         {
           "section": "regional_news",
           "stop": "verified_date_partition_coverage",
-          "pages": 45
+          "pages": 46
         },
         {
           "section": "regional_news_es",
           "stop": "verified_date_partition_coverage",
-          "pages": 96
+          "pages": 89
         },
         {
           "section": "chile_news",
@@ -199,11 +271,11 @@
         {
           "section": "technical_reports",
           "stop": "verified_older_boundary",
-          "pages": 3
+          "pages": 2
         }
       ],
-      "evidence_ref": "data/audits/global_source_recovery_2026_10_11/runs/51462596403/inventory.json",
-      "source_quality_disposition": "pass_data",
+      "evidence_ref": "data/audits/global_source_recovery_2026_10_11/runs/51628828654/inventory.json",
+      "source_quality_disposition": "hold_technical",
       "publication_activation": false,
       "content_freshness": "recent",
       "editorial_outcome": "discovery_only_pending_editorial_and_rights_review",
@@ -213,7 +285,7 @@
         "authorized_by": "Dirección (autorizado 27-oct-2026)",
         "activated": false,
         "evidence_run_ids": [],
-        "reason": "failed_live_run_since_previous_daily_success",
+        "reason": "current_run_not_successful_live_complete",
         "publication_still_requires": [
           "editorial_approval",
           "rights_review"
