@@ -2,7 +2,7 @@
   "sources": {
     "who": {
       "name": "WHO",
-      "checked_at": "2026-12-24T19:20:43.433283+00:00",
+      "checked_at": "2026-12-24T23:53:11.224605+00:00",
       "status": "ok",
       "technical_status": "ok",
       "coverage_status": "complete",
@@ -82,7 +82,7 @@
           "pages": 1
         }
       ],
-      "evidence_ref": "data/audits/global_source_recovery_2026_10_11/runs/51645388566/inventory.json",
+      "evidence_ref": "data/audits/global_source_recovery_2026_10_11/runs/51683904624/inventory.json",
       "source_quality_disposition": "pass_data",
       "publication_activation": true,
       "content_freshness": "recent",
@@ -93,15 +93,15 @@
         "authorized_by": "Dirección (autorizado 27-oct-2026)",
         "activated": true,
         "evidence_run_ids": [
-          "51394608847",
-          "51645388566"
+          "51462596403",
+          "51683904624"
         ],
         "reason": "two_consecutive_successful_daily_live_runs",
         "publication_still_requires": [
           "editorial_approval",
           "rights_review"
         ],
-        "gap_seconds": 90659,
+        "gap_seconds": 85785,
         "earned_at": "2026-12-24T17:31:28.544915+00:00",
         "earned_evidence_run_ids": [
           "51394608847",
@@ -111,63 +111,76 @@
     },
     "paho": {
       "name": "PAHO",
-      "checked_at": "2026-12-24T19:41:56.027752+00:00",
-      "status": "ok",
-      "technical_status": "ok",
-      "coverage_status": "complete",
-      "outcome": "READY_FOR_INTEGRATION",
+      "checked_at": "2026-12-25T00:22:21.176685+00:00",
+      "status": "warning",
+      "technical_status": "error",
+      "coverage_status": "incomplete",
+      "outcome": "IMPLEMENTED_WITH_DECLARED_COVERAGE_GAPS",
       "operation_mode": "isolated_qualification",
       "discovery_scope": "global_intelligence",
-      "recurrent_operation_proven": true,
+      "recurrent_operation_proven": false,
       "cadence_seconds": 86400,
-      "cadence_validation_pending": false,
+      "cadence_validation_pending": true,
       "coverage_contract_id": "10f7a75d3b571eaf9952dfe456fc75ac6b1cbd6e78c391c9618edc2ea343fa1e",
-      "next_cadence_validation_not_before": null,
-      "coverage_completeness": "complete",
+      "next_cadence_validation_not_before": "2026-12-26T00:22:21.176685+00:00",
+      "coverage_completeness": "incomplete",
       "coverage_window_days": 90,
       "coverage_from": "2026-09-26",
       "coverage_to": "2026-12-24",
       "pages_checked": 142,
-      "recent_items": 219,
+      "recent_items": 220,
       "discovery_recall_30": {
         "basis": "independent_native_index_control_on_declared_surfaces",
-        "inventory_url_count": 259,
-        "detected": 259,
+        "inventory_url_count": 260,
+        "detected": 260,
         "omitted_urls": [],
         "recall": 1.0,
         "whole_source_archive_claim": false
       },
       "discovery_recall_90": {
         "basis": "independent_native_index_control_on_declared_surfaces",
-        "inventory_url_count": 801,
-        "detected": 801,
+        "inventory_url_count": 802,
+        "detected": 802,
         "omitted_urls": [],
         "recall": 1.0,
         "whole_source_archive_claim": false
       },
       "window_completeness": {
-        "30": "complete_on_declared_surfaces",
-        "90": "complete_on_declared_surfaces"
+        "30": "incomplete_lower_bound",
+        "90": "incomplete_lower_bound"
       },
-      "unique_language_urls_90": 801,
-      "unique_items": 639,
+      "unique_language_urls_90": 802,
+      "unique_items": 637,
       "counts": {
-        "30": 219,
-        "90": 639
+        "30": 220,
+        "90": 637
       },
       "indexed_counts": {
-        "30": 219,
-        "90": 639
+        "30": 220,
+        "90": 640
       },
       "count_basis": "deduplicated_detail_identity_and_publication_verified_items",
-      "material_items": 285,
+      "material_items": 283,
       "published": 0,
       "rejected": 13,
-      "deferred": 626,
+      "deferred": 627,
       "pending_date_items": 0,
-      "technical_failures": [],
-      "discovered": 639,
-      "new": 0,
+      "technical_failures": [
+        {
+          "url": "https://www.paho.org/es/documentos/articulacion-entre-movimiento-regional-municipios-ciudades-comunidades-saludables-red",
+          "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+        },
+        {
+          "url": "https://www.paho.org/es/documentos/actualizacion-regional-influenza-otros-virus-respiratorios-semana-epidemiologica-38-2",
+          "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+        },
+        {
+          "url": "https://www.paho.org/es/documentos/plan-andino-salud-cambio-climatico-2026-2031",
+          "error": "ValueError: capture_campaign_budget_exhausted_without_request"
+        }
+      ],
+      "discovered": 640,
+      "new": 1,
       "new_basis": "identities_absent_from_previous_discovery_inventory_not_live_publications",
       "parser_routes": [
         "regional_news",
@@ -209,8 +222,8 @@
           "pages": 2
         }
       ],
-      "evidence_ref": "data/audits/global_source_recovery_2026_10_11/runs/51645388566/inventory.json",
-      "source_quality_disposition": "pass_data",
+      "evidence_ref": "data/audits/global_source_recovery_2026_10_11/runs/51683904624/inventory.json",
+      "source_quality_disposition": "hold_technical",
       "publication_activation": false,
       "content_freshness": "recent",
       "editorial_outcome": "discovery_only_pending_editorial_and_rights_review",
@@ -220,7 +233,7 @@
         "authorized_by": "Dirección (autorizado 27-oct-2026)",
         "activated": false,
         "evidence_run_ids": [],
-        "reason": "failed_live_run_since_previous_daily_success",
+        "reason": "current_run_not_successful_live_complete",
         "publication_still_requires": [
           "editorial_approval",
           "rights_review"
