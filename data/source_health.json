@@ -2414,7 +2414,7 @@
     },
     "global_who": {
       "name": "WHO",
-      "checked_at": "2026-12-25T17:56:32.566851+00:00",
+      "checked_at": "2026-12-25T19:24:24.585355+00:00",
       "status": "ok",
       "technical_status": "ok",
       "coverage_status": "complete",
@@ -2494,7 +2494,7 @@
           "pages": 1
         }
       ],
-      "evidence_ref": "data/audits/global_source_recovery_2026_10_11/runs/51817711993/inventory.json",
+      "evidence_ref": "data/audits/global_source_recovery_2026_10_11/runs/51830496861/inventory.json",
       "source_quality_disposition": "pass_data",
       "publication_activation": true,
       "content_freshness": "recent",
@@ -2506,14 +2506,14 @@
         "activated": true,
         "evidence_run_ids": [
           "51645388566",
-          "51817711993"
+          "51830496861"
         ],
         "reason": "two_consecutive_successful_daily_live_runs",
         "publication_still_requires": [
           "editorial_approval",
           "rights_review"
         ],
-        "gap_seconds": 81349,
+        "gap_seconds": 86621,
         "earned_at": "2026-12-24T17:31:28.544915+00:00",
         "earned_evidence_run_ids": [
           "51394608847",
@@ -2523,19 +2523,19 @@
     },
     "global_paho": {
       "name": "PAHO",
-      "checked_at": "2026-12-25T18:25:37.326602+00:00",
-      "status": "warning",
-      "technical_status": "error",
-      "coverage_status": "incomplete",
-      "outcome": "IMPLEMENTED_WITH_DECLARED_COVERAGE_GAPS",
+      "checked_at": "2026-12-25T19:53:00.327417+00:00",
+      "status": "ok",
+      "technical_status": "ok",
+      "coverage_status": "complete",
+      "outcome": "READY_FOR_INTEGRATION",
       "operation_mode": "isolated_qualification",
       "discovery_scope": "global_intelligence",
-      "recurrent_operation_proven": false,
+      "recurrent_operation_proven": true,
       "cadence_seconds": 86400,
-      "cadence_validation_pending": true,
+      "cadence_validation_pending": false,
       "coverage_contract_id": "10f7a75d3b571eaf9952dfe456fc75ac6b1cbd6e78c391c9618edc2ea343fa1e",
-      "next_cadence_validation_not_before": "2026-12-26T18:25:37.326602+00:00",
-      "coverage_completeness": "incomplete",
+      "next_cadence_validation_not_before": null,
+      "coverage_completeness": "complete",
       "coverage_window_days": 90,
       "coverage_from": "2026-09-27",
       "coverage_to": "2026-12-25",
@@ -2558,87 +2558,26 @@
         "whole_source_archive_claim": false
       },
       "window_completeness": {
-        "30": "incomplete_lower_bound",
-        "90": "incomplete_lower_bound"
+        "30": "complete_on_declared_surfaces",
+        "90": "complete_on_declared_surfaces"
       },
       "unique_language_urls_90": 802,
-      "unique_items": 625,
+      "unique_items": 640,
       "counts": {
         "30": 213,
-        "90": 625
+        "90": 640
       },
       "indexed_counts": {
         "30": 213,
         "90": 640
       },
       "count_basis": "deduplicated_detail_identity_and_publication_verified_items",
-      "material_items": 272,
+      "material_items": 285,
       "published": 0,
       "rejected": 13,
       "deferred": 627,
       "pending_date_items": 0,
-      "technical_failures": [
-        {
-          "url": "https://www.paho.org/es/documentos/actualizacion-regional-influenza-otros-virus-respiratorios-semana-epidemiologica-45-20",
-          "error": "ValueError: capture_campaign_budget_exhausted_without_request"
-        },
-        {
-          "url": "https://www.paho.org/es/documentos/iniciativa-para-eliminacion-tracoma-americas-tercer-ano-implementacion-informe-anual",
-          "error": "ValueError: capture_campaign_budget_exhausted_without_request"
-        },
-        {
-          "url": "https://www.paho.org/es/documentos/actualizacion-regional-influenza-otros-virus-respiratorios-semana-epidemiologica-44-13",
-          "error": "ValueError: capture_campaign_budget_exhausted_without_request"
-        },
-        {
-          "url": "https://www.paho.org/es/documentos/actualizacion-regional-influenza-otros-virus-respiratorios-semana-epidemiologica-43-6",
-          "error": "ValueError: capture_campaign_budget_exhausted_without_request"
-        },
-        {
-          "url": "https://www.paho.org/es/documentos/acceso-medicamentos-antihipertensivos-como-abordar-cuellos-botella-cadena-suministro",
-          "error": "ValueError: capture_campaign_budget_exhausted_without_request"
-        },
-        {
-          "url": "https://www.paho.org/es/documentos/hacia-atencion-salud-bucodental-libre-mercurio-region-americas-taller-regional-sobre",
-          "error": "ValueError: capture_campaign_budget_exhausted_without_request"
-        },
-        {
-          "url": "https://www.paho.org/es/documentos/actualizacion-regional-influenza-otros-virus-respiratorios-semana-epidemiologica-42-30",
-          "error": "ValueError: capture_campaign_budget_exhausted_without_request"
-        },
-        {
-          "url": "https://www.paho.org/es/documentos/plan-accion-para-eliminacion-malaria-americas-2026-2030",
-          "error": "ValueError: capture_campaign_budget_exhausted_without_request"
-        },
-        {
-          "url": "https://www.paho.org/es/documentos/actualizacion-regional-influenza-otros-virus-respiratorios-semana-epidemiologica-41-23",
-          "error": "ValueError: capture_campaign_budget_exhausted_without_request"
-        },
-        {
-          "url": "https://www.paho.org/es/documentos/cuadro-indicadores-estrategia-regional-donacion-trasplante-2019-2030",
-          "error": "ValueError: capture_campaign_budget_exhausted_without_request"
-        },
-        {
-          "url": "https://www.paho.org/es/documentos/actualizacion-regional-influenza-otros-virus-respiratorios-semana-epidemiologica-40-16",
-          "error": "ValueError: capture_campaign_budget_exhausted_without_request"
-        },
-        {
-          "url": "https://www.paho.org/es/documentos/actualizacion-regional-influenza-otros-virus-respiratorios-semana-epidemiologica-39-9",
-          "error": "ValueError: capture_campaign_budget_exhausted_without_request"
-        },
-        {
-          "url": "https://www.paho.org/es/documentos/articulacion-entre-movimiento-regional-municipios-ciudades-comunidades-saludables-red",
-          "error": "ValueError: capture_campaign_budget_exhausted_without_request"
-        },
-        {
-          "url": "https://www.paho.org/es/documentos/actualizacion-regional-influenza-otros-virus-respiratorios-semana-epidemiologica-38-2",
-          "error": "ValueError: capture_campaign_budget_exhausted_without_request"
-        },
-        {
-          "url": "https://www.paho.org/es/documentos/plan-andino-salud-cambio-climatico-2026-2031",
-          "error": "ValueError: capture_campaign_budget_exhausted_without_request"
-        }
-      ],
+      "technical_failures": [],
       "discovered": 640,
       "new": 0,
       "new_basis": "identities_absent_from_previous_discovery_inventory_not_live_publications",
@@ -2682,8 +2621,8 @@
           "pages": 2
         }
       ],
-      "evidence_ref": "data/audits/global_source_recovery_2026_10_11/runs/51817711993/inventory.json",
-      "source_quality_disposition": "hold_technical",
+      "evidence_ref": "data/audits/global_source_recovery_2026_10_11/runs/51830496861/inventory.json",
+      "source_quality_disposition": "pass_data",
       "publication_activation": false,
       "content_freshness": "recent",
       "editorial_outcome": "discovery_only_pending_editorial_and_rights_review",
@@ -2693,7 +2632,7 @@
         "authorized_by": "Dirección (autorizado 27-oct-2026)",
         "activated": false,
         "evidence_run_ids": [],
-        "reason": "current_run_not_successful_live_complete",
+        "reason": "failed_live_run_since_previous_daily_success",
         "publication_still_requires": [
           "editorial_approval",
           "rights_review"
@@ -2806,7 +2745,7 @@
     "global_kff_health_news": {
       "name": "KFF Health News",
       "discovery_scope": "global_intelligence",
-      "checked_at": "2026-12-25T18:25:45.380302+00:00",
+      "checked_at": "2026-12-25T19:53:11.045333+00:00",
       "status": "warning",
       "technical_status": "ok",
       "operation_mode": "licensed_feed_metadata_only",
@@ -2881,7 +2820,7 @@
     "global_ema": {
       "name": "EMA (European Medicines Agency)",
       "discovery_scope": "global_intelligence",
-      "checked_at": "2026-12-25T18:25:49.003437+00:00",
+      "checked_at": "2026-12-25T19:53:15.571828+00:00",
       "status": "warning",
       "technical_status": "ok",
       "operation_mode": "licensed_feed_metadata_only",
@@ -2952,7 +2891,7 @@
     "global_fda": {
       "name": "US FDA (press releases)",
       "discovery_scope": "global_intelligence",
-      "checked_at": "2026-12-25T18:25:51.148977+00:00",
+      "checked_at": "2026-12-25T19:53:17.837352+00:00",
       "status": "warning",
       "technical_status": "ok",
       "operation_mode": "licensed_feed_metadata_only",
@@ -3020,7 +2959,7 @@
     "global_cdc": {
       "name": "US CDC (newsroom + MMWR)",
       "discovery_scope": "global_intelligence",
-      "checked_at": "2026-12-25T18:25:54.931777+00:00",
+      "checked_at": "2026-12-25T19:53:21.590639+00:00",
       "status": "warning",
       "technical_status": "ok",
       "operation_mode": "licensed_feed_metadata_only",
@@ -3163,7 +3102,7 @@
     "global_ecdc": {
       "name": "ECDC",
       "discovery_scope": "global_intelligence",
-      "checked_at": "2026-12-25T18:25:59.899925+00:00",
+      "checked_at": "2026-12-25T19:53:27.967011+00:00",
       "status": "warning",
       "technical_status": "ok",
       "operation_mode": "licensed_feed_metadata_only",
@@ -3234,7 +3173,7 @@
     "global_ec_health": {
       "name": "European Commission (Public Health)",
       "discovery_scope": "global_intelligence",
-      "checked_at": "2026-12-25T18:26:02.889678+00:00",
+      "checked_at": "2026-12-25T19:53:32.779721+00:00",
       "status": "warning",
       "technical_status": "ok",
       "operation_mode": "licensed_feed_metadata_only",
@@ -3649,7 +3588,7 @@
   "integration_revalidation_recorded_at": "2026-10-11T15:07:30.832140+00:00",
   "ai_provider": {
     "status": "ok",
-    "checked_at": "2026-12-25T17:40:36.972692+00:00",
+    "checked_at": "2026-12-25T19:08:50.272001+00:00",
     "blocks_pipeline": false
   }
 }
