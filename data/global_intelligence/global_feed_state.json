@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "as_of": "2026-12-27",
-  "generated_at": "2026-12-27T15:18:22.802578+00:00",
+  "generated_at": "2026-12-27T23:25:42.576194+00:00",
   "enabled": true,
   "authorized_by": "Dirección (cftorre1)",
   "authorized_at": "2026-10-28",
@@ -17,7 +17,7 @@
   "freshness": {
     "newest_published_at": "2026-12-23",
     "items_last_2_days": 0,
-    "items_last_7_days": 4,
+    "items_last_7_days": 5,
     "status": "stale",
     "stale_after_days": 2
   },
@@ -39,24 +39,37 @@
       "FDA"
     ],
     [
+      "paho",
+      "OPS"
+    ],
+    [
       "who",
       "OMS"
     ]
   ],
   "held": {
     "feed_not_authorized_for_display": 14,
-    "not_global_interest:facility_opening": 1,
-    "not_global_interest:no_global_interest_signal": 20,
-    "not_global_interest:one_off_diplomatic_or_country": 1,
-    "not_global_interest:source_rule_exclusion": 1,
-    "not_material_or_unverified": 144,
+    "not_global_interest:facility_opening": 2,
+    "not_global_interest:no_global_interest_signal": 58,
+    "not_global_interest:one_off_diplomatic_or_country": 2,
+    "not_global_interest:single_product_approval": 1,
+    "not_global_interest:source_rule_exclusion": 4,
+    "not_material_or_unverified": 487,
     "not_relevant_or_undated": 67,
-    "official_title_without_executive_keyword": 110,
-    "publication_activation_pending_paho": 626
+    "official_title_without_executive_keyword": 320
   },
   "capped_per_source_day": 0,
-  "duplicates_merged": 1,
+  "duplicates_merged": 2,
   "duplicates": [
+    {
+      "kept_id": "444047af244f7312c9d4",
+      "merged_id": "05b21e98add9d71ab8dd",
+      "source": "paho",
+      "url": "https://www.paho.org/en/news/8-10-2026-who-issues-first-global-guidelines-child-and-adolescent-obesity",
+      "published_at": "2026-10-08",
+      "title": "WHO issues first global guidelines on child and adolescent obesity",
+      "reason": "cross_source_same_title"
+    },
     {
       "kept_id": "72cf6de33c0e191b347e",
       "merged_id": "795474b2c63146654af2",
@@ -72,8 +85,9 @@
     {
       "segment": "pharma",
       "label_es": "Medicamentos y farma",
-      "count": 2,
+      "count": 3,
       "item_ids": [
+        "a19393400d766686466d",
         "bca2da312a1f263e77ed",
         "39a1b7fcce425eb3f7c6"
       ]
@@ -188,6 +202,46 @@
       "translation": {
         "status": "not_allowed",
         "reason": "WHO materials are CC BY-NC-SA 3.0 IGO: commercial use needs WHO permission and a translation must carry the same/similar licence and WHO's disclaimer. Global is PREMIUM (commercial) -> keep the original.",
+        "note_es": "Contenido en inglés (licencia no permite traducción)",
+        "summary_status": "verification_failed"
+      }
+    },
+    {
+      "id": "a19393400d766686466d",
+      "source": "paho",
+      "source_label": "OPS",
+      "attribution": "Organización Panamericana de la Salud (OPS)",
+      "bylines": [],
+      "title": "PAHO launches virtual course for health workers on combating vaccine misinformation",
+      "url": "https://www.paho.org/en/news/21-12-2026-paho-launches-virtual-course-health-workers-combating-vaccine-misinformation",
+      "published_at": "2026-12-21",
+      "segments": [
+        "pharma"
+      ],
+      "description": null,
+      "description_truncated": false,
+      "description_source": null,
+      "tags_es": [
+        "Medicamentos y farma"
+      ],
+      "summary_method": "deterministic_template_v1",
+      "ai_used": false,
+      "priority": 85,
+      "kind": "headline",
+      "content_use": "metadata_and_link_only",
+      "body_stored": false,
+      "chile_transfer": "hypothesis_only",
+      "rights_basis": {
+        "license": "metadata_and_link_only (Dirección 27-oct)",
+        "attribution": null,
+        "evidence_urls": [],
+        "verified_on": null
+      },
+      "sections": [],
+      "first_seen_on": "2026-12-27",
+      "translation": {
+        "status": "not_allowed",
+        "reason": "PAHO publications are CC BY-NC-SA 3.0 IGO (commercial use needs permission; translations under the same licence with a disclaimer); website news not addressed -> unclear, keep the original. PAHO Spanish pages (/es/) are already in Spanish.",
         "note_es": "Contenido en inglés (licencia no permite traducción)",
         "summary_status": "verification_failed"
       }
@@ -322,6 +376,48 @@
       "translation": {
         "status": "not_allowed",
         "reason": "WHO materials are CC BY-NC-SA 3.0 IGO: commercial use needs WHO permission and a translation must carry the same/similar licence and WHO's disclaimer. Global is PREMIUM (commercial) -> keep the original.",
+        "note_es": "Contenido en inglés (licencia no permite traducción)",
+        "summary_status": "verification_failed"
+      }
+    },
+    {
+      "id": "9bec0e81f50601dae043",
+      "source": "paho",
+      "source_label": "OPS",
+      "attribution": "Organización Panamericana de la Salud (OPS)",
+      "bylines": [],
+      "title": "Influenza evidence informs vaccine policy in Latin America and the Caribbean",
+      "url": "https://www.paho.org/en/news/18-12-2026-influenza-evidence-informs-vaccine-policy-latin-america-and-caribbean",
+      "published_at": "2026-12-18",
+      "segments": [
+        "pharma",
+        "regulation"
+      ],
+      "description": null,
+      "description_truncated": false,
+      "description_source": null,
+      "tags_es": [
+        "Medicamentos y farma",
+        "Regulación"
+      ],
+      "summary_method": "deterministic_template_v1",
+      "ai_used": false,
+      "priority": 90,
+      "kind": "headline",
+      "content_use": "metadata_and_link_only",
+      "body_stored": false,
+      "chile_transfer": "hypothesis_only",
+      "rights_basis": {
+        "license": "metadata_and_link_only (Dirección 27-oct)",
+        "attribution": null,
+        "evidence_urls": [],
+        "verified_on": null
+      },
+      "sections": [],
+      "first_seen_on": "2026-12-27",
+      "translation": {
+        "status": "not_allowed",
+        "reason": "PAHO publications are CC BY-NC-SA 3.0 IGO (commercial use needs permission; translations under the same licence with a disclaimer); website news not addressed -> unclear, keep the original. PAHO Spanish pages (/es/) are already in Spanish.",
         "note_es": "Contenido en inglés (licencia no permite traducción)",
         "summary_status": "verification_failed"
       }
@@ -479,6 +575,86 @@
       }
     },
     {
+      "id": "e8b701295b3bb72894f8",
+      "source": "paho",
+      "source_label": "OPS",
+      "attribution": "Organización Panamericana de la Salud (OPS)",
+      "bylines": [],
+      "title": "Caribbean Health Experts Call for Heightened Measles Vigilance and Vaccination Amid Rising Regional Threat",
+      "url": "https://www.paho.org/en/news/16-12-2026-caribbean-health-experts-call-heightened-measles-vigilance-and-vaccination-amid",
+      "published_at": "2026-12-16",
+      "segments": [
+        "pharma"
+      ],
+      "description": null,
+      "description_truncated": false,
+      "description_source": null,
+      "tags_es": [
+        "Medicamentos y farma"
+      ],
+      "summary_method": "deterministic_template_v1",
+      "ai_used": false,
+      "priority": 95,
+      "kind": "headline",
+      "content_use": "metadata_and_link_only",
+      "body_stored": false,
+      "chile_transfer": "hypothesis_only",
+      "rights_basis": {
+        "license": "metadata_and_link_only (Dirección 27-oct)",
+        "attribution": null,
+        "evidence_urls": [],
+        "verified_on": null
+      },
+      "sections": [],
+      "first_seen_on": "2026-12-27",
+      "translation": {
+        "status": "not_allowed",
+        "reason": "PAHO publications are CC BY-NC-SA 3.0 IGO (commercial use needs permission; translations under the same licence with a disclaimer); website news not addressed -> unclear, keep the original. PAHO Spanish pages (/es/) are already in Spanish.",
+        "note_es": "Contenido en inglés (licencia no permite traducción)",
+        "summary_status": "verification_failed"
+      }
+    },
+    {
+      "id": "e5b95de9bd71365a151c",
+      "source": "paho",
+      "source_label": "OPS",
+      "attribution": "Organización Panamericana de la Salud (OPS)",
+      "bylines": [],
+      "title": "Barbados advances regulatory framework for medical products with PAHO support",
+      "url": "https://www.paho.org/en/news/16-12-2026-barbados-advances-regulatory-framework-medical-products-paho-support",
+      "published_at": "2026-12-16",
+      "segments": [
+        "regulation"
+      ],
+      "description": null,
+      "description_truncated": false,
+      "description_source": null,
+      "tags_es": [
+        "Regulación"
+      ],
+      "summary_method": "deterministic_template_v1",
+      "ai_used": false,
+      "priority": 90,
+      "kind": "headline",
+      "content_use": "metadata_and_link_only",
+      "body_stored": false,
+      "chile_transfer": "hypothesis_only",
+      "rights_basis": {
+        "license": "metadata_and_link_only (Dirección 27-oct)",
+        "attribution": null,
+        "evidence_urls": [],
+        "verified_on": null
+      },
+      "sections": [],
+      "first_seen_on": "2026-12-27",
+      "translation": {
+        "status": "not_allowed",
+        "reason": "PAHO publications are CC BY-NC-SA 3.0 IGO (commercial use needs permission; translations under the same licence with a disclaimer); website news not addressed -> unclear, keep the original. PAHO Spanish pages (/es/) are already in Spanish.",
+        "note_es": "Contenido en inglés (licencia no permite traducción)",
+        "summary_status": "verification_failed"
+      }
+    },
+    {
       "id": "c64d2457807522e30b84",
       "source": "who",
       "source_label": "OMS",
@@ -516,6 +692,46 @@
       "translation": {
         "status": "not_allowed",
         "reason": "WHO materials are CC BY-NC-SA 3.0 IGO: commercial use needs WHO permission and a translation must carry the same/similar licence and WHO's disclaimer. Global is PREMIUM (commercial) -> keep the original.",
+        "note_es": "Contenido en inglés (licencia no permite traducción)",
+        "summary_status": "verification_failed"
+      }
+    },
+    {
+      "id": "f93696b4be1701a51d62",
+      "source": "paho",
+      "source_label": "OPS",
+      "attribution": "Organización Panamericana de la Salud (OPS)",
+      "bylines": [],
+      "title": "The Bahamas Advances Rehabilitation Workforce Strengthening through GROWE with PAHO/WHO Support",
+      "url": "https://www.paho.org/en/news/15-12-2026-bahamas-advances-rehabilitation-workforce-strengthening-through-growe-pahowho",
+      "published_at": "2026-12-15",
+      "segments": [
+        "providers"
+      ],
+      "description": null,
+      "description_truncated": false,
+      "description_source": null,
+      "tags_es": [
+        "Prestadores"
+      ],
+      "summary_method": "deterministic_template_v1",
+      "ai_used": false,
+      "priority": 88,
+      "kind": "headline",
+      "content_use": "metadata_and_link_only",
+      "body_stored": false,
+      "chile_transfer": "hypothesis_only",
+      "rights_basis": {
+        "license": "metadata_and_link_only (Dirección 27-oct)",
+        "attribution": null,
+        "evidence_urls": [],
+        "verified_on": null
+      },
+      "sections": [],
+      "first_seen_on": "2026-12-27",
+      "translation": {
+        "status": "not_allowed",
+        "reason": "PAHO publications are CC BY-NC-SA 3.0 IGO (commercial use needs permission; translations under the same licence with a disclaimer); website news not addressed -> unclear, keep the original. PAHO Spanish pages (/es/) are already in Spanish.",
         "note_es": "Contenido en inglés (licencia no permite traducción)",
         "summary_status": "verification_failed"
       }
@@ -739,6 +955,48 @@
         "reason": "EMA legal notice grants reproduction and distribution 'totally or in part', commercial included, with acknowledgement, but says nothing about modification, adaptation or translation and names no open licence. Unclear -> keep the original (fail closed) until EMA confirms in writing; record the confirmation here and flip this flag.",
         "note_es": "Contenido en inglés (los términos de EMA no contemplan traducción)",
         "cache_key": "e14f8fb7e660805ad2d16baa8885d8e4"
+      }
+    },
+    {
+      "id": "9b91bbfcd9077c41508d",
+      "source": "paho",
+      "source_label": "OPS",
+      "attribution": "Organización Panamericana de la Salud (OPS)",
+      "bylines": [],
+      "title": "Mexico: PAHO highlights the role of artificial intelligence and digital health in strengthening health sovereignty",
+      "url": "https://www.paho.org/en/news/14-12-2026-mexico-paho-highlights-role-artificial-intelligence-and-digital-health",
+      "published_at": "2026-12-14",
+      "segments": [
+        "healthtech",
+        "ai_in_health"
+      ],
+      "description": null,
+      "description_truncated": false,
+      "description_source": null,
+      "tags_es": [
+        "Salud digital y dispositivos",
+        "IA en salud"
+      ],
+      "summary_method": "deterministic_template_v1",
+      "ai_used": false,
+      "priority": 85,
+      "kind": "headline",
+      "content_use": "metadata_and_link_only",
+      "body_stored": false,
+      "chile_transfer": "hypothesis_only",
+      "rights_basis": {
+        "license": "metadata_and_link_only (Dirección 27-oct)",
+        "attribution": null,
+        "evidence_urls": [],
+        "verified_on": null
+      },
+      "sections": [],
+      "first_seen_on": "2026-12-27",
+      "translation": {
+        "status": "not_allowed",
+        "reason": "PAHO publications are CC BY-NC-SA 3.0 IGO (commercial use needs permission; translations under the same licence with a disclaimer); website news not addressed -> unclear, keep the original. PAHO Spanish pages (/es/) are already in Spanish.",
+        "note_es": "Contenido en inglés (licencia no permite traducción)",
+        "summary_status": "verification_failed"
       }
     },
     {
@@ -1037,6 +1295,53 @@
       }
     },
     {
+      "id": "a59cd39769a8ab3faa2e",
+      "source": "paho",
+      "source_label": "OPS",
+      "attribution": "Organización Panamericana de la Salud (OPS)",
+      "bylines": [],
+      "title": "Venezuela: 2026 Public Health Datathon advances the integration of health information systems",
+      "url": "https://www.paho.org/en/news/10-12-2026-venezuela-2026-public-health-datathon-advances-integration-health-information",
+      "published_at": "2026-12-10",
+      "segments": [
+        "healthtech"
+      ],
+      "description": null,
+      "description_truncated": false,
+      "description_source": null,
+      "tags_es": [
+        "Salud digital y dispositivos"
+      ],
+      "summary_method": "deterministic_template_v1",
+      "ai_used": true,
+      "priority": 75,
+      "kind": "headline",
+      "content_use": "metadata_and_link_only",
+      "body_stored": false,
+      "chile_transfer": "hypothesis_only",
+      "rights_basis": {
+        "license": "metadata_and_link_only (Dirección 27-oct)",
+        "attribution": null,
+        "evidence_urls": [],
+        "verified_on": null
+      },
+      "sections": [],
+      "first_seen_on": "2026-12-27",
+      "summary_es": "En Venezuela, el 2026 Public Health Datathon impulsa la integración de los sistemas de información en salud.",
+      "translation": {
+        "status": "summarized",
+        "kind": "summary",
+        "method": "alicanto_summary_es_two_layer_v2",
+        "verified": true,
+        "independent_review": true,
+        "notice_es": "Resumen de Alicanto (la fuente no permite traducir)",
+        "check_note_es": "Escrito automáticamente por Alicanto solo con el título y la descripción de la fuente; cifras, fechas, siglas y nombres contrastados con ellos y revisión de fidelidad por un segundo modelo; puede contener errores",
+        "reason": "PAHO publications are CC BY-NC-SA 3.0 IGO (commercial use needs permission; translations under the same licence with a disclaimer); website news not addressed -> unclear, keep the original. PAHO Spanish pages (/es/) are already in Spanish.",
+        "note_es": "Contenido en inglés (licencia no permite traducción)",
+        "cache_key": "5fda4eeb29d6a6d17c7f5cfa01747d5c"
+      }
+    },
+    {
       "id": "8ba7170c29e704eebf54",
       "source": "ec_health",
       "source_label": "Comisión Europea",
@@ -1182,6 +1487,43 @@
       }
     },
     {
+      "id": "740a48fc9320c4f33786",
+      "source": "paho",
+      "source_label": "OPS",
+      "attribution": "Organización Panamericana de la Salud (OPS)",
+      "bylines": [],
+      "title": "Bolivia innova en inteligencia epidémica con la implementación de un sistema digital de vigilancia comunitaria y alerta temprana",
+      "url": "https://www.paho.org/es/noticias/7-12-2026-bolivia-innova-inteligencia-epidemica-con-implementacion-sistema-digital",
+      "published_at": "2026-12-07",
+      "segments": [
+        "healthtech"
+      ],
+      "description": null,
+      "description_truncated": false,
+      "description_source": null,
+      "tags_es": [
+        "Salud digital y dispositivos"
+      ],
+      "summary_method": "deterministic_template_v1",
+      "ai_used": false,
+      "priority": 95,
+      "kind": "headline",
+      "content_use": "metadata_and_link_only",
+      "body_stored": false,
+      "chile_transfer": "hypothesis_only",
+      "rights_basis": {
+        "license": "metadata_and_link_only (Dirección 27-oct)",
+        "attribution": null,
+        "evidence_urls": [],
+        "verified_on": null
+      },
+      "sections": [],
+      "first_seen_on": "2026-12-27",
+      "translation": {
+        "status": "source_in_spanish"
+      }
+    },
+    {
       "id": "d7805c52e6020e0a4504",
       "source": "who",
       "source_label": "OMS",
@@ -1219,6 +1561,48 @@
       "translation": {
         "status": "not_allowed",
         "reason": "WHO materials are CC BY-NC-SA 3.0 IGO: commercial use needs WHO permission and a translation must carry the same/similar licence and WHO's disclaimer. Global is PREMIUM (commercial) -> keep the original.",
+        "note_es": "Contenido en inglés (licencia no permite traducción)",
+        "summary_status": "verification_failed"
+      }
+    },
+    {
+      "id": "8f1ffb32beaa09366e46",
+      "source": "paho",
+      "source_label": "OPS",
+      "attribution": "Organización Panamericana de la Salud (OPS)",
+      "bylines": [],
+      "title": "PAHO launches call for applications to establish a roster of experts for the assessment of AI-enabled medical devices",
+      "url": "https://www.paho.org/en/news/7-12-2026-paho-launches-call-applications-establish-roster-experts-assessment-ai-enabled",
+      "published_at": "2026-12-07",
+      "segments": [
+        "healthtech",
+        "ai_in_health"
+      ],
+      "description": null,
+      "description_truncated": false,
+      "description_source": null,
+      "tags_es": [
+        "Salud digital y dispositivos",
+        "IA en salud"
+      ],
+      "summary_method": "deterministic_template_v1",
+      "ai_used": false,
+      "priority": 75,
+      "kind": "headline",
+      "content_use": "metadata_and_link_only",
+      "body_stored": false,
+      "chile_transfer": "hypothesis_only",
+      "rights_basis": {
+        "license": "metadata_and_link_only (Dirección 27-oct)",
+        "attribution": null,
+        "evidence_urls": [],
+        "verified_on": null
+      },
+      "sections": [],
+      "first_seen_on": "2026-12-27",
+      "translation": {
+        "status": "not_allowed",
+        "reason": "PAHO publications are CC BY-NC-SA 3.0 IGO (commercial use needs permission; translations under the same licence with a disclaimer); website news not addressed -> unclear, keep the original. PAHO Spanish pages (/es/) are already in Spanish.",
         "note_es": "Contenido en inglés (licencia no permite traducción)",
         "summary_status": "verification_failed"
       }
@@ -1425,6 +1809,46 @@
           "title:term_missing:Landmark",
           "description:term_missing:Landmark"
         ]
+      }
+    },
+    {
+      "id": "674aed7d04e27f3e56b2",
+      "source": "paho",
+      "source_label": "OPS",
+      "attribution": "Organización Panamericana de la Salud (OPS)",
+      "bylines": [],
+      "title": "Eastern Caribbean countries reimagine health workforce management to strengthen pandemic preparedness and response",
+      "url": "https://www.paho.org/en/news/2-12-2026-eastern-caribbean-countries-reimagine-health-workforce-management-strengthen",
+      "published_at": "2026-12-02",
+      "segments": [
+        "providers"
+      ],
+      "description": null,
+      "description_truncated": false,
+      "description_source": null,
+      "tags_es": [
+        "Prestadores"
+      ],
+      "summary_method": "deterministic_template_v1",
+      "ai_used": false,
+      "priority": 88,
+      "kind": "headline",
+      "content_use": "metadata_and_link_only",
+      "body_stored": false,
+      "chile_transfer": "hypothesis_only",
+      "rights_basis": {
+        "license": "metadata_and_link_only (Dirección 27-oct)",
+        "attribution": null,
+        "evidence_urls": [],
+        "verified_on": null
+      },
+      "sections": [],
+      "first_seen_on": "2026-12-27",
+      "translation": {
+        "status": "not_allowed",
+        "reason": "PAHO publications are CC BY-NC-SA 3.0 IGO (commercial use needs permission; translations under the same licence with a disclaimer); website news not addressed -> unclear, keep the original. PAHO Spanish pages (/es/) are already in Spanish.",
+        "note_es": "Contenido en inglés (licencia no permite traducción)",
+        "summary_status": "verification_failed"
       }
     },
     {
@@ -1675,6 +2099,43 @@
         "reason": "WHO materials are CC BY-NC-SA 3.0 IGO: commercial use needs WHO permission and a translation must carry the same/similar licence and WHO's disclaimer. Global is PREMIUM (commercial) -> keep the original.",
         "note_es": "Contenido en inglés (licencia no permite traducción)",
         "summary_status": "verification_failed"
+      }
+    },
+    {
+      "id": "893c10db105f0a53a524",
+      "source": "paho",
+      "source_label": "OPS",
+      "attribution": "Organización Panamericana de la Salud (OPS)",
+      "bylines": [],
+      "title": "El Salvador realiza su primer Congreso Internacional de Investigación en Enfermería con enfoque de RISS",
+      "url": "https://www.paho.org/es/noticias/30-11-2026-salvador-realiza-su-primer-congreso-internacional-investigacion-enfermeria-con",
+      "published_at": "2026-11-30",
+      "segments": [
+        "providers"
+      ],
+      "description": null,
+      "description_truncated": false,
+      "description_source": null,
+      "tags_es": [
+        "Prestadores"
+      ],
+      "summary_method": "deterministic_template_v1",
+      "ai_used": false,
+      "priority": 75,
+      "kind": "headline",
+      "content_use": "metadata_and_link_only",
+      "body_stored": false,
+      "chile_transfer": "hypothesis_only",
+      "rights_basis": {
+        "license": "metadata_and_link_only (Dirección 27-oct)",
+        "attribution": null,
+        "evidence_urls": [],
+        "verified_on": null
+      },
+      "sections": [],
+      "first_seen_on": "2026-12-27",
+      "translation": {
+        "status": "source_in_spanish"
       }
     },
     {
@@ -2211,6 +2672,206 @@
       }
     },
     {
+      "id": "7eff2985425cd0514294",
+      "source": "paho",
+      "source_label": "OPS",
+      "attribution": "Organización Panamericana de la Salud (OPS)",
+      "bylines": [],
+      "title": "Colombia advances in defining priorities to strengthen the nursing workforce",
+      "url": "https://www.paho.org/en/news/20-11-2026-colombia-advances-defining-priorities-strengthen-nursing-workforce",
+      "published_at": "2026-11-20",
+      "segments": [
+        "providers"
+      ],
+      "description": null,
+      "description_truncated": false,
+      "description_source": null,
+      "tags_es": [
+        "Prestadores"
+      ],
+      "summary_method": "deterministic_template_v1",
+      "ai_used": false,
+      "priority": 88,
+      "kind": "headline",
+      "content_use": "metadata_and_link_only",
+      "body_stored": false,
+      "chile_transfer": "hypothesis_only",
+      "rights_basis": {
+        "license": "metadata_and_link_only (Dirección 27-oct)",
+        "attribution": null,
+        "evidence_urls": [],
+        "verified_on": null
+      },
+      "sections": [],
+      "first_seen_on": "2026-12-27",
+      "translation": {
+        "status": "not_allowed",
+        "reason": "PAHO publications are CC BY-NC-SA 3.0 IGO (commercial use needs permission; translations under the same licence with a disclaimer); website news not addressed -> unclear, keep the original. PAHO Spanish pages (/es/) are already in Spanish.",
+        "note_es": "Contenido en inglés (licencia no permite traducción)",
+        "summary_status": "verification_failed"
+      }
+    },
+    {
+      "id": "b8891628df8b074abe12",
+      "source": "paho",
+      "source_label": "OPS",
+      "attribution": "Organización Panamericana de la Salud (OPS)",
+      "bylines": [],
+      "title": "Artificial Intelligence for Health: New PAHO Publication Examines the Opportunities and Risks of Reinforcement Learning",
+      "url": "https://www.paho.org/en/news/20-11-2026-artificial-intelligence-health-new-paho-publication-examines-opportunities-and",
+      "published_at": "2026-11-20",
+      "segments": [
+        "ai_in_health"
+      ],
+      "description": null,
+      "description_truncated": false,
+      "description_source": null,
+      "tags_es": [
+        "IA en salud"
+      ],
+      "summary_method": "deterministic_template_v1",
+      "ai_used": false,
+      "priority": 85,
+      "kind": "headline",
+      "content_use": "metadata_and_link_only",
+      "body_stored": false,
+      "chile_transfer": "hypothesis_only",
+      "rights_basis": {
+        "license": "metadata_and_link_only (Dirección 27-oct)",
+        "attribution": null,
+        "evidence_urls": [],
+        "verified_on": null
+      },
+      "sections": [],
+      "first_seen_on": "2026-12-27",
+      "translation": {
+        "status": "not_allowed",
+        "reason": "PAHO publications are CC BY-NC-SA 3.0 IGO (commercial use needs permission; translations under the same licence with a disclaimer); website news not addressed -> unclear, keep the original. PAHO Spanish pages (/es/) are already in Spanish.",
+        "note_es": "Contenido en inglés (licencia no permite traducción)",
+        "summary_status": "verification_failed"
+      }
+    },
+    {
+      "id": "353961edf9ce28e97388",
+      "source": "paho",
+      "source_label": "OPS",
+      "attribution": "Organización Panamericana de la Salud (OPS)",
+      "bylines": [],
+      "title": "Stakeholders Convene to Advance Health Workforce Planning in Trinidad and Tobago with support of PAHO/WHO",
+      "url": "https://www.paho.org/en/news/19-11-2026-stakeholders-convene-advance-health-workforce-planning-trinidad-and-tobago-support",
+      "published_at": "2026-11-19",
+      "segments": [
+        "providers"
+      ],
+      "description": null,
+      "description_truncated": false,
+      "description_source": null,
+      "tags_es": [
+        "Prestadores"
+      ],
+      "summary_method": "deterministic_template_v1",
+      "ai_used": false,
+      "priority": 88,
+      "kind": "headline",
+      "content_use": "metadata_and_link_only",
+      "body_stored": false,
+      "chile_transfer": "hypothesis_only",
+      "rights_basis": {
+        "license": "metadata_and_link_only (Dirección 27-oct)",
+        "attribution": null,
+        "evidence_urls": [],
+        "verified_on": null
+      },
+      "sections": [],
+      "first_seen_on": "2026-12-27",
+      "translation": {
+        "status": "not_allowed",
+        "reason": "PAHO publications are CC BY-NC-SA 3.0 IGO (commercial use needs permission; translations under the same licence with a disclaimer); website news not addressed -> unclear, keep the original. PAHO Spanish pages (/es/) are already in Spanish.",
+        "note_es": "Contenido en inglés (licencia no permite traducción)",
+        "summary_status": "verification_failed"
+      }
+    },
+    {
+      "id": "3a37c2cff47d6ee67b9b",
+      "source": "paho",
+      "source_label": "OPS",
+      "attribution": "Organización Panamericana de la Salud (OPS)",
+      "bylines": [],
+      "title": "PAHO Promotes the Responsible Use of Artificial Intelligence to Strengthen Civil Registration and Vital Statistics Systems",
+      "url": "https://www.paho.org/en/news/7-12-2026-paho-promotes-responsible-use-artificial-intelligence-strengthen-civil-registration",
+      "published_at": "2026-11-19",
+      "segments": [
+        "ai_in_health"
+      ],
+      "description": null,
+      "description_truncated": false,
+      "description_source": null,
+      "tags_es": [
+        "IA en salud"
+      ],
+      "summary_method": "deterministic_template_v1",
+      "ai_used": false,
+      "priority": 85,
+      "kind": "headline",
+      "content_use": "metadata_and_link_only",
+      "body_stored": false,
+      "chile_transfer": "hypothesis_only",
+      "rights_basis": {
+        "license": "metadata_and_link_only (Dirección 27-oct)",
+        "attribution": null,
+        "evidence_urls": [],
+        "verified_on": null
+      },
+      "sections": [],
+      "first_seen_on": "2026-12-27",
+      "translation": {
+        "status": "not_allowed",
+        "reason": "PAHO publications are CC BY-NC-SA 3.0 IGO (commercial use needs permission; translations under the same licence with a disclaimer); website news not addressed -> unclear, keep the original. PAHO Spanish pages (/es/) are already in Spanish.",
+        "note_es": "Contenido en inglés (licencia no permite traducción)",
+        "summary_status": "verification_failed"
+      }
+    },
+    {
+      "id": "8a069a5ae1b88c1909ce",
+      "source": "paho",
+      "source_label": "OPS",
+      "attribution": "Organización Panamericana de la Salud (OPS)",
+      "bylines": [],
+      "title": "Strengthening health workforce planning in the Americas through the strategic use of data",
+      "url": "https://www.paho.org/en/news/18-11-2026-strengthening-health-workforce-planning-americas-through-strategic-use-data",
+      "published_at": "2026-11-18",
+      "segments": [
+        "providers"
+      ],
+      "description": null,
+      "description_truncated": false,
+      "description_source": null,
+      "tags_es": [
+        "Prestadores"
+      ],
+      "summary_method": "deterministic_template_v1",
+      "ai_used": false,
+      "priority": 88,
+      "kind": "headline",
+      "content_use": "metadata_and_link_only",
+      "body_stored": false,
+      "chile_transfer": "hypothesis_only",
+      "rights_basis": {
+        "license": "metadata_and_link_only (Dirección 27-oct)",
+        "attribution": null,
+        "evidence_urls": [],
+        "verified_on": null
+      },
+      "sections": [],
+      "first_seen_on": "2026-12-27",
+      "translation": {
+        "status": "not_allowed",
+        "reason": "PAHO publications are CC BY-NC-SA 3.0 IGO (commercial use needs permission; translations under the same licence with a disclaimer); website news not addressed -> unclear, keep the original. PAHO Spanish pages (/es/) are already in Spanish.",
+        "note_es": "Contenido en inglés (licencia no permite traducción)",
+        "summary_status": "verification_failed"
+      }
+    },
+    {
       "id": "7eec4348157bd9a16eff",
       "source": "fda",
       "source_label": "FDA",
@@ -2553,6 +3214,46 @@
       }
     },
     {
+      "id": "71ae7c3ef085e6874e73",
+      "source": "paho",
+      "source_label": "OPS",
+      "attribution": "Organización Panamericana de la Salud (OPS)",
+      "bylines": [],
+      "title": "Latin American countries strengthen vaccination, screening, and access to technologies to achieve the elimination of cervical cancer",
+      "url": "https://www.paho.org/en/news/13-11-2026-latin-american-countries-strengthen-vaccination-screening-and-access-technologies",
+      "published_at": "2026-11-13",
+      "segments": [
+        "pharma"
+      ],
+      "description": null,
+      "description_truncated": false,
+      "description_source": null,
+      "tags_es": [
+        "Medicamentos y farma"
+      ],
+      "summary_method": "deterministic_template_v1",
+      "ai_used": false,
+      "priority": 85,
+      "kind": "headline",
+      "content_use": "metadata_and_link_only",
+      "body_stored": false,
+      "chile_transfer": "hypothesis_only",
+      "rights_basis": {
+        "license": "metadata_and_link_only (Dirección 27-oct)",
+        "attribution": null,
+        "evidence_urls": [],
+        "verified_on": null
+      },
+      "sections": [],
+      "first_seen_on": "2026-12-27",
+      "translation": {
+        "status": "not_allowed",
+        "reason": "PAHO publications are CC BY-NC-SA 3.0 IGO (commercial use needs permission; translations under the same licence with a disclaimer); website news not addressed -> unclear, keep the original. PAHO Spanish pages (/es/) are already in Spanish.",
+        "note_es": "Contenido en inglés (licencia no permite traducción)",
+        "summary_status": "verification_failed"
+      }
+    },
+    {
       "id": "5849a1cb9f6dd4349d97",
       "source": "who",
       "source_label": "OMS",
@@ -2850,6 +3551,88 @@
       }
     },
     {
+      "id": "b0ede540040d093065b1",
+      "source": "paho",
+      "source_label": "OPS",
+      "attribution": "Organización Panamericana de la Salud (OPS)",
+      "bylines": [],
+      "title": "PAHO promotes the use of artificial intelligence and digital tools to strengthen epidemic intelligence in the Region",
+      "url": "https://www.paho.org/en/news/3-11-2026-paho-promotes-use-artificial-intelligence-and-digital-tools-strengthen-epidemic",
+      "published_at": "2026-11-03",
+      "segments": [
+        "healthtech",
+        "ai_in_health"
+      ],
+      "description": null,
+      "description_truncated": false,
+      "description_source": null,
+      "tags_es": [
+        "Salud digital y dispositivos",
+        "IA en salud"
+      ],
+      "summary_method": "deterministic_template_v1",
+      "ai_used": false,
+      "priority": 85,
+      "kind": "headline",
+      "content_use": "metadata_and_link_only",
+      "body_stored": false,
+      "chile_transfer": "hypothesis_only",
+      "rights_basis": {
+        "license": "metadata_and_link_only (Dirección 27-oct)",
+        "attribution": null,
+        "evidence_urls": [],
+        "verified_on": null
+      },
+      "sections": [],
+      "first_seen_on": "2026-12-27",
+      "translation": {
+        "status": "not_allowed",
+        "reason": "PAHO publications are CC BY-NC-SA 3.0 IGO (commercial use needs permission; translations under the same licence with a disclaimer); website news not addressed -> unclear, keep the original. PAHO Spanish pages (/es/) are already in Spanish.",
+        "note_es": "Contenido en inglés (licencia no permite traducción)",
+        "summary_status": "verification_failed"
+      }
+    },
+    {
+      "id": "0e07c3f53457efbd4a25",
+      "source": "paho",
+      "source_label": "OPS",
+      "attribution": "Organización Panamericana de la Salud (OPS)",
+      "bylines": [],
+      "title": "PAHO expands partnerships with Barcelona institutions to drive innovation and strengthen health systems in the Americas",
+      "url": "https://www.paho.org/en/news/2-11-2026-paho-expands-partnerships-barcelona-institutions-drive-innovation-and-strengthen",
+      "published_at": "2026-11-02",
+      "segments": [
+        "providers"
+      ],
+      "description": null,
+      "description_truncated": false,
+      "description_source": null,
+      "tags_es": [
+        "Prestadores"
+      ],
+      "summary_method": "deterministic_template_v1",
+      "ai_used": false,
+      "priority": 88,
+      "kind": "headline",
+      "content_use": "metadata_and_link_only",
+      "body_stored": false,
+      "chile_transfer": "hypothesis_only",
+      "rights_basis": {
+        "license": "metadata_and_link_only (Dirección 27-oct)",
+        "attribution": null,
+        "evidence_urls": [],
+        "verified_on": null
+      },
+      "sections": [],
+      "first_seen_on": "2026-12-27",
+      "translation": {
+        "status": "not_allowed",
+        "reason": "PAHO publications are CC BY-NC-SA 3.0 IGO (commercial use needs permission; translations under the same licence with a disclaimer); website news not addressed -> unclear, keep the original. PAHO Spanish pages (/es/) are already in Spanish.",
+        "note_es": "Contenido en inglés (licencia no permite traducción)",
+        "summary_status": "verification_failed"
+      }
+    },
+    {
       "id": "6041c398b60aaa07606b",
       "source": "fda",
       "source_label": "FDA",
@@ -2905,6 +3688,88 @@
         "check_note_es": "Control automático de cifras, fechas, siglas y nombres frente al original y revisión de fidelidad por un segundo modelo; puede contener errores",
         "change_notice_es": null,
         "cache_key": "37b79ecbfcf95d55b946c748eef28b75"
+      }
+    },
+    {
+      "id": "9f6107626b27a8db0e39",
+      "source": "paho",
+      "source_label": "OPS",
+      "attribution": "Organización Panamericana de la Salud (OPS)",
+      "bylines": [],
+      "title": "PAHO launches regional guidance and COMAlerta digital tool to strengthen community-based early warning",
+      "url": "https://www.paho.org/en/news/30-10-2026-paho-launches-regional-guidance-and-comalerta-digital-tool-strengthen-community",
+      "published_at": "2026-10-30",
+      "segments": [
+        "regulation",
+        "healthtech"
+      ],
+      "description": null,
+      "description_truncated": false,
+      "description_source": null,
+      "tags_es": [
+        "Regulación",
+        "Salud digital y dispositivos"
+      ],
+      "summary_method": "deterministic_template_v1",
+      "ai_used": false,
+      "priority": 95,
+      "kind": "headline",
+      "content_use": "metadata_and_link_only",
+      "body_stored": false,
+      "chile_transfer": "hypothesis_only",
+      "rights_basis": {
+        "license": "metadata_and_link_only (Dirección 27-oct)",
+        "attribution": null,
+        "evidence_urls": [],
+        "verified_on": null
+      },
+      "sections": [],
+      "first_seen_on": "2026-12-27",
+      "translation": {
+        "status": "not_allowed",
+        "reason": "PAHO publications are CC BY-NC-SA 3.0 IGO (commercial use needs permission; translations under the same licence with a disclaimer); website news not addressed -> unclear, keep the original. PAHO Spanish pages (/es/) are already in Spanish.",
+        "note_es": "Contenido en inglés (licencia no permite traducción)",
+        "summary_status": "verification_failed"
+      }
+    },
+    {
+      "id": "da759a474307c5783f3a",
+      "source": "paho",
+      "source_label": "OPS",
+      "attribution": "Organización Panamericana de la Salud (OPS)",
+      "bylines": [],
+      "title": "PAHO and INS pilot digital tool to evaluate sentinel sites for influenza and other respiratory viruses in Colombia",
+      "url": "https://www.paho.org/en/news/29-10-2026-paho-and-ins-pilot-digital-tool-evaluate-sentinel-sites-influenza-and-other",
+      "published_at": "2026-10-29",
+      "segments": [
+        "healthtech"
+      ],
+      "description": null,
+      "description_truncated": false,
+      "description_source": null,
+      "tags_es": [
+        "Salud digital y dispositivos"
+      ],
+      "summary_method": "deterministic_template_v1",
+      "ai_used": false,
+      "priority": 85,
+      "kind": "headline",
+      "content_use": "metadata_and_link_only",
+      "body_stored": false,
+      "chile_transfer": "hypothesis_only",
+      "rights_basis": {
+        "license": "metadata_and_link_only (Dirección 27-oct)",
+        "attribution": null,
+        "evidence_urls": [],
+        "verified_on": null
+      },
+      "sections": [],
+      "first_seen_on": "2026-12-27",
+      "translation": {
+        "status": "not_allowed",
+        "reason": "PAHO publications are CC BY-NC-SA 3.0 IGO (commercial use needs permission; translations under the same licence with a disclaimer); website news not addressed -> unclear, keep the original. PAHO Spanish pages (/es/) are already in Spanish.",
+        "note_es": "Contenido en inglés (licencia no permite traducción)",
+        "summary_status": "verification_failed"
       }
     },
     {
@@ -3199,6 +4064,48 @@
           "title:acronym_missing:HTA",
           "description:acronym_missing:HTA"
         ]
+      }
+    },
+    {
+      "id": "63c155d2664a3e386547",
+      "source": "paho",
+      "source_label": "OPS",
+      "attribution": "Organización Panamericana de la Salud (OPS)",
+      "bylines": [],
+      "title": "PAHO and Project ECHO Join Efforts to Strengthen Health Emergency Workforce Capacities Through Digital Learning",
+      "url": "https://www.paho.org/en/news/23-10-2026-paho-and-project-echo-join-efforts-strengthen-health-emergency-workforce-capacities",
+      "published_at": "2026-10-23",
+      "segments": [
+        "providers",
+        "healthtech"
+      ],
+      "description": null,
+      "description_truncated": false,
+      "description_source": null,
+      "tags_es": [
+        "Prestadores",
+        "Salud digital y dispositivos"
+      ],
+      "summary_method": "deterministic_template_v1",
+      "ai_used": false,
+      "priority": 88,
+      "kind": "headline",
+      "content_use": "metadata_and_link_only",
+      "body_stored": false,
+      "chile_transfer": "hypothesis_only",
+      "rights_basis": {
+        "license": "metadata_and_link_only (Dirección 27-oct)",
+        "attribution": null,
+        "evidence_urls": [],
+        "verified_on": null
+      },
+      "sections": [],
+      "first_seen_on": "2026-12-27",
+      "translation": {
+        "status": "not_allowed",
+        "reason": "PAHO publications are CC BY-NC-SA 3.0 IGO (commercial use needs permission; translations under the same licence with a disclaimer); website news not addressed -> unclear, keep the original. PAHO Spanish pages (/es/) are already in Spanish.",
+        "note_es": "Contenido en inglés (licencia no permite traducción)",
+        "summary_status": "verification_failed"
       }
     },
     {
@@ -3593,6 +4500,88 @@
       }
     },
     {
+      "id": "699aa77f20d407745262",
+      "source": "paho",
+      "source_label": "OPS",
+      "attribution": "Organización Panamericana de la Salud (OPS)",
+      "bylines": [],
+      "title": "Grenada: Towards a National Importation Guideline and Medicines Inventory",
+      "url": "https://www.paho.org/en/news/15-10-2026-grenada-towards-national-importation-guideline-and-medicines-inventory",
+      "published_at": "2026-10-15",
+      "segments": [
+        "pharma",
+        "regulation"
+      ],
+      "description": null,
+      "description_truncated": false,
+      "description_source": null,
+      "tags_es": [
+        "Medicamentos y farma",
+        "Regulación"
+      ],
+      "summary_method": "deterministic_template_v1",
+      "ai_used": false,
+      "priority": 90,
+      "kind": "headline",
+      "content_use": "metadata_and_link_only",
+      "body_stored": false,
+      "chile_transfer": "hypothesis_only",
+      "rights_basis": {
+        "license": "metadata_and_link_only (Dirección 27-oct)",
+        "attribution": null,
+        "evidence_urls": [],
+        "verified_on": null
+      },
+      "sections": [],
+      "first_seen_on": "2026-12-27",
+      "translation": {
+        "status": "not_allowed",
+        "reason": "PAHO publications are CC BY-NC-SA 3.0 IGO (commercial use needs permission; translations under the same licence with a disclaimer); website news not addressed -> unclear, keep the original. PAHO Spanish pages (/es/) are already in Spanish.",
+        "note_es": "Contenido en inglés (licencia no permite traducción)",
+        "summary_status": "verification_failed"
+      }
+    },
+    {
+      "id": "52e5ac97af6c4637cf87",
+      "source": "paho",
+      "source_label": "OPS",
+      "attribution": "Organización Panamericana de la Salud (OPS)",
+      "bylines": [],
+      "title": "Regional study on mental health and working conditions seeks participation from nursing and medical professionals in 17 countries",
+      "url": "https://www.paho.org/en/news/15-10-2026-regional-study-mental-health-and-working-conditions-seeks-participation-nursing-and",
+      "published_at": "2026-10-15",
+      "segments": [
+        "providers"
+      ],
+      "description": null,
+      "description_truncated": false,
+      "description_source": null,
+      "tags_es": [
+        "Prestadores"
+      ],
+      "summary_method": "deterministic_template_v1",
+      "ai_used": false,
+      "priority": 90,
+      "kind": "headline",
+      "content_use": "metadata_and_link_only",
+      "body_stored": false,
+      "chile_transfer": "hypothesis_only",
+      "rights_basis": {
+        "license": "metadata_and_link_only (Dirección 27-oct)",
+        "attribution": null,
+        "evidence_urls": [],
+        "verified_on": null
+      },
+      "sections": [],
+      "first_seen_on": "2026-12-27",
+      "translation": {
+        "status": "not_allowed",
+        "reason": "PAHO publications are CC BY-NC-SA 3.0 IGO (commercial use needs permission; translations under the same licence with a disclaimer); website news not addressed -> unclear, keep the original. PAHO Spanish pages (/es/) are already in Spanish.",
+        "note_es": "Contenido en inglés (licencia no permite traducción)",
+        "summary_status": "verification_failed"
+      }
+    },
+    {
       "id": "05518be530da51b752cf",
       "source": "ec_health",
       "source_label": "Comisión Europea",
@@ -3923,6 +4912,14 @@
       },
       "sections": [],
       "first_seen_on": "2026-12-24",
+      "also_reported_by": [
+        {
+          "source": "paho",
+          "source_label": "OPS",
+          "url": "https://www.paho.org/en/news/8-10-2026-who-issues-first-global-guidelines-child-and-adolescent-obesity",
+          "published_at": "2026-10-08"
+        }
+      ],
       "summary_es": "La WHO emite las primeras directrices mundiales sobre obesidad infantil y adolescente.",
       "translation": {
         "status": "summarized",
@@ -3993,6 +4990,93 @@
         "check_note_es": "Control automático de cifras, fechas, siglas y nombres frente al original y revisión de fidelidad por un segundo modelo; puede contener errores",
         "change_notice_es": "Traducción de Alicanto",
         "cache_key": "a17b1b0b221762be5d0dbaa3c5857451"
+      }
+    },
+    {
+      "id": "4a10d661d54e0ec6cb43",
+      "source": "paho",
+      "source_label": "OPS",
+      "attribution": "Organización Panamericana de la Salud (OPS)",
+      "bylines": [],
+      "title": "PAHO and Curaçao sign first Country Cooperation Strategy to strengthen health system resilience and primary health care",
+      "url": "https://www.paho.org/en/news/1-10-2026-paho-and-curacao-sign-first-country-cooperation-strategy-strengthen-health-system",
+      "published_at": "2026-10-01",
+      "segments": [
+        "providers"
+      ],
+      "description": null,
+      "description_truncated": false,
+      "description_source": null,
+      "tags_es": [
+        "Prestadores"
+      ],
+      "summary_method": "deterministic_template_v1",
+      "ai_used": true,
+      "priority": 88,
+      "kind": "headline",
+      "content_use": "metadata_and_link_only",
+      "body_stored": false,
+      "chile_transfer": "hypothesis_only",
+      "rights_basis": {
+        "license": "metadata_and_link_only (Dirección 27-oct)",
+        "attribution": null,
+        "evidence_urls": [],
+        "verified_on": null
+      },
+      "sections": [],
+      "first_seen_on": "2026-12-27",
+      "summary_es": "PAHO y Curaçao firmaron su primera Estrategia de Cooperación País para fortalecer la resiliencia del sistema de salud y la atención primaria.",
+      "translation": {
+        "status": "summarized",
+        "kind": "summary",
+        "method": "alicanto_summary_es_two_layer_v2",
+        "verified": true,
+        "independent_review": true,
+        "notice_es": "Resumen de Alicanto (la fuente no permite traducir)",
+        "check_note_es": "Escrito automáticamente por Alicanto solo con el título y la descripción de la fuente; cifras, fechas, siglas y nombres contrastados con ellos y revisión de fidelidad por un segundo modelo; puede contener errores",
+        "reason": "PAHO publications are CC BY-NC-SA 3.0 IGO (commercial use needs permission; translations under the same licence with a disclaimer); website news not addressed -> unclear, keep the original. PAHO Spanish pages (/es/) are already in Spanish.",
+        "note_es": "Contenido en inglés (licencia no permite traducción)",
+        "cache_key": "48c286ef079237a50ea8d6da0147070e"
+      }
+    },
+    {
+      "id": "b9e44cd1593b0f027a32",
+      "source": "paho",
+      "source_label": "OPS",
+      "attribution": "Organización Panamericana de la Salud (OPS)",
+      "bylines": [],
+      "title": "Global Pharmacovigilance Authorities Gather in Costa Rica to Advance Medicines and Vaccines Safety",
+      "url": "https://www.paho.org/en/news/1-10-2026-global-pharmacovigilance-authorities-gather-costa-rica-advance-medicines-and",
+      "published_at": "2026-10-01",
+      "segments": [
+        "pharma"
+      ],
+      "description": null,
+      "description_truncated": false,
+      "description_source": null,
+      "tags_es": [
+        "Medicamentos y farma"
+      ],
+      "summary_method": "deterministic_template_v1",
+      "ai_used": false,
+      "priority": 85,
+      "kind": "headline",
+      "content_use": "metadata_and_link_only",
+      "body_stored": false,
+      "chile_transfer": "hypothesis_only",
+      "rights_basis": {
+        "license": "metadata_and_link_only (Dirección 27-oct)",
+        "attribution": null,
+        "evidence_urls": [],
+        "verified_on": null
+      },
+      "sections": [],
+      "first_seen_on": "2026-12-27",
+      "translation": {
+        "status": "not_allowed",
+        "reason": "PAHO publications are CC BY-NC-SA 3.0 IGO (commercial use needs permission; translations under the same licence with a disclaimer); website news not addressed -> unclear, keep the original. PAHO Spanish pages (/es/) are already in Spanish.",
+        "note_es": "Contenido en inglés (licencia no permite traducción)",
+        "summary_status": "verification_failed"
       }
     },
     {
@@ -4108,18 +5192,98 @@
         "note_es": "Contenido en inglés (los términos de EMA no contemplan traducción)",
         "cache_key": "3de75e704f1499174b063f035f72ccfc"
       }
+    },
+    {
+      "id": "db2f6d1c2cbedb3e9a86",
+      "source": "paho",
+      "source_label": "OPS",
+      "attribution": "Organización Panamericana de la Salud (OPS)",
+      "bylines": [],
+      "title": "PAHO and Sint Maarten sign Country Cooperation Strategy to strengthen health system and improve health outcomes",
+      "url": "https://www.paho.org/en/news/29-9-2026-paho-and-sint-maarten-sign-country-cooperation-strategy-strengthen-health-system-and",
+      "published_at": "2026-09-29",
+      "segments": [
+        "providers"
+      ],
+      "description": null,
+      "description_truncated": false,
+      "description_source": null,
+      "tags_es": [
+        "Prestadores"
+      ],
+      "summary_method": "deterministic_template_v1",
+      "ai_used": false,
+      "priority": 88,
+      "kind": "headline",
+      "content_use": "metadata_and_link_only",
+      "body_stored": false,
+      "chile_transfer": "hypothesis_only",
+      "rights_basis": {
+        "license": "metadata_and_link_only (Dirección 27-oct)",
+        "attribution": null,
+        "evidence_urls": [],
+        "verified_on": null
+      },
+      "sections": [],
+      "first_seen_on": "2026-12-27",
+      "translation": {
+        "status": "not_allowed",
+        "reason": "PAHO publications are CC BY-NC-SA 3.0 IGO (commercial use needs permission; translations under the same licence with a disclaimer); website news not addressed -> unclear, keep the original. PAHO Spanish pages (/es/) are already in Spanish.",
+        "note_es": "Contenido en inglés (licencia no permite traducción)",
+        "summary_status": "verification_failed"
+      }
+    },
+    {
+      "id": "ccd2dbe6f2274c73903f",
+      "source": "paho",
+      "source_label": "OPS",
+      "attribution": "Organización Panamericana de la Salud (OPS)",
+      "bylines": [],
+      "title": "Innovative country experiences show how primary health care can accelerate health system transformation in the Americas",
+      "url": "https://www.paho.org/en/news/29-9-2026-innovative-country-experiences-show-how-primary-health-care-can-accelerate-health",
+      "published_at": "2026-09-29",
+      "segments": [
+        "providers"
+      ],
+      "description": null,
+      "description_truncated": false,
+      "description_source": null,
+      "tags_es": [
+        "Prestadores"
+      ],
+      "summary_method": "deterministic_template_v1",
+      "ai_used": false,
+      "priority": 88,
+      "kind": "headline",
+      "content_use": "metadata_and_link_only",
+      "body_stored": false,
+      "chile_transfer": "hypothesis_only",
+      "rights_basis": {
+        "license": "metadata_and_link_only (Dirección 27-oct)",
+        "attribution": null,
+        "evidence_urls": [],
+        "verified_on": null
+      },
+      "sections": [],
+      "first_seen_on": "2026-12-27",
+      "translation": {
+        "status": "not_allowed",
+        "reason": "PAHO publications are CC BY-NC-SA 3.0 IGO (commercial use needs permission; translations under the same licence with a disclaimer); website news not addressed -> unclear, keep the original. PAHO Spanish pages (/es/) are already in Spanish.",
+        "note_es": "Contenido en inglés (licencia no permite traducción)",
+        "summary_status": "verification_failed"
+      }
     }
   ],
   "translation": {
     "translated": 19,
-    "summarized": 15,
-    "from_cache": 34,
-    "verification_failed": 25,
-    "review_failed": 0,
-    "not_allowed": 22,
+    "summarized": 17,
+    "from_cache": 35,
+    "verification_failed": 37,
+    "review_failed": 9,
+    "not_allowed": 46,
     "pending": 0,
-    "source_in_spanish": 0
+    "source_in_spanish": 2
   },
-  "ai_text_items": 34,
+  "ai_text_items": 36,
   "translation_policy": "Spanish title/summary translated only where the source's rights allow it (config rights.translation_allowed); for sources Dirección listed whose rights do not allow it, a short Alicanto-written Spanish summary of the item's own title/description (translation.kind=summary); both machine-written, published only after a deterministic check and an independent second-model fidelity review; original kept on failure or without budget"
 }

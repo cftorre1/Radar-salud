@@ -2413,7 +2413,7 @@
     },
     "global_who": {
       "name": "WHO",
-      "checked_at": "2026-12-27T14:50:55.724203+00:00",
+      "checked_at": "2026-12-27T23:10:22.299733+00:00",
       "status": "ok",
       "technical_status": "ok",
       "coverage_status": "complete",
@@ -2493,7 +2493,7 @@
           "pages": 1
         }
       ],
-      "evidence_ref": "data/audits/global_source_recovery_2026_10_11/runs/52119757775/inventory.json",
+      "evidence_ref": "data/audits/global_source_recovery_2026_10_11/runs/52181824143/inventory.json",
       "source_quality_disposition": "pass_data",
       "publication_activation": true,
       "content_freshness": "recent",
@@ -2502,13 +2502,17 @@
         "rule": "two_consecutive_successful_daily_live_runs",
         "authorized": true,
         "authorized_by": "Dirección (autorizado 27-oct-2026)",
-        "activated": false,
-        "evidence_run_ids": [],
-        "reason": "missed_day_breaks_consecutive_sequence",
+        "activated": true,
+        "evidence_run_ids": [
+          "52025375583",
+          "52181824143"
+        ],
+        "reason": "two_consecutive_successful_daily_live_runs",
         "publication_still_requires": [
           "editorial_approval",
           "rights_review"
         ],
+        "gap_seconds": 82706,
         "earned_at": "2026-12-24T17:31:28.544915+00:00",
         "earned_evidence_run_ids": [
           "51394608847",
@@ -2518,7 +2522,7 @@
     },
     "global_paho": {
       "name": "PAHO",
-      "checked_at": "2026-12-27T15:17:52.810372+00:00",
+      "checked_at": "2026-12-27T23:25:16.328008+00:00",
       "status": "ok",
       "technical_status": "ok",
       "coverage_status": "complete",
@@ -2616,24 +2620,31 @@
           "pages": 2
         }
       ],
-      "evidence_ref": "data/audits/global_source_recovery_2026_10_11/runs/52119757775/inventory.json",
+      "evidence_ref": "data/audits/global_source_recovery_2026_10_11/runs/52181824143/inventory.json",
       "source_quality_disposition": "pass_data",
-      "publication_activation": false,
+      "publication_activation": true,
       "content_freshness": "recent",
-      "editorial_outcome": "discovery_only_pending_editorial_and_rights_review",
+      "editorial_outcome": "publication_activated_pending_editorial_approval",
       "publication_activation_decision": {
         "rule": "two_consecutive_successful_daily_live_runs",
         "authorized": true,
         "authorized_by": "Dirección (autorizado 27-oct-2026)",
-        "activated": false,
-        "evidence_run_ids": [],
-        "reason": "failed_live_run_since_previous_daily_success",
+        "activated": true,
+        "evidence_run_ids": [
+          "52025375583",
+          "52181824143"
+        ],
+        "reason": "two_consecutive_successful_daily_live_runs",
         "publication_still_requires": [
           "editorial_approval",
           "rights_review"
         ],
-        "earned_at": null,
-        "earned_evidence_run_ids": []
+        "gap_seconds": 82357,
+        "earned_at": "2026-12-27T23:25:16.328008+00:00",
+        "earned_evidence_run_ids": [
+          "52025375583",
+          "52181824143"
+        ]
       }
     },
     "global_reuters": {
@@ -2740,7 +2751,7 @@
     "global_kff_health_news": {
       "name": "KFF Health News",
       "discovery_scope": "global_intelligence",
-      "checked_at": "2026-12-27T15:18:03.682959+00:00",
+      "checked_at": "2026-12-27T23:25:23.627914+00:00",
       "status": "warning",
       "technical_status": "ok",
       "operation_mode": "licensed_feed_metadata_only",
@@ -2815,7 +2826,7 @@
     "global_ema": {
       "name": "EMA (European Medicines Agency)",
       "discovery_scope": "global_intelligence",
-      "checked_at": "2026-12-27T15:18:07.688351+00:00",
+      "checked_at": "2026-12-27T23:25:27.372135+00:00",
       "status": "warning",
       "technical_status": "ok",
       "operation_mode": "licensed_feed_metadata_only",
@@ -2886,7 +2897,7 @@
     "global_fda": {
       "name": "US FDA (press releases)",
       "discovery_scope": "global_intelligence",
-      "checked_at": "2026-12-27T15:18:09.917166+00:00",
+      "checked_at": "2026-12-27T23:25:29.589549+00:00",
       "status": "warning",
       "technical_status": "ok",
       "operation_mode": "licensed_feed_metadata_only",
@@ -2954,14 +2965,14 @@
     "global_cdc": {
       "name": "US CDC (newsroom + MMWR)",
       "discovery_scope": "global_intelligence",
-      "checked_at": "2026-12-27T15:18:12.130883+00:00",
-      "status": "error",
-      "technical_status": "error",
+      "checked_at": "2026-12-27T23:25:33.231486+00:00",
+      "status": "warning",
+      "technical_status": "ok",
       "operation_mode": "licensed_feed_metadata_only",
       "coverage_status": "feed_window_only",
       "coverage_completeness": "feed_window_only_not_archive",
       "coverage_window_days": 90,
-      "outcome": "FEED_TECHNICAL_HOLD",
+      "outcome": "FEED_METADATA_CAPTURED",
       "recurrent_operation_proven": false,
       "cadence_validation_pending": true,
       "counts": {
@@ -2983,15 +2994,7 @@
         "newsroom",
         "mmwr"
       ],
-      "technical_failures": [
-        {
-          "source": "cdc",
-          "section": "mmwr",
-          "url": "https://tools.cdc.gov/api/v2/resources/media/342778.rss",
-          "stage": "parse",
-          "error": "ValueError: feed_xml_parse_error: no element found: line 1, column 0"
-        }
-      ],
+      "technical_failures": [],
       "rights": {
         "basis": "us_federal_government_work_17_usc_105",
         "license": "Public domain (most CDC content); third-party/contractor material and logos excluded",
@@ -3105,7 +3108,7 @@
     "global_ecdc": {
       "name": "ECDC",
       "discovery_scope": "global_intelligence",
-      "checked_at": "2026-12-27T15:18:18.381555+00:00",
+      "checked_at": "2026-12-27T23:25:38.137067+00:00",
       "status": "warning",
       "technical_status": "ok",
       "operation_mode": "licensed_feed_metadata_only",
@@ -3176,7 +3179,7 @@
     "global_ec_health": {
       "name": "European Commission (Public Health)",
       "discovery_scope": "global_intelligence",
-      "checked_at": "2026-12-27T15:18:20.941291+00:00",
+      "checked_at": "2026-12-27T23:25:41.129491+00:00",
       "status": "warning",
       "technical_status": "ok",
       "operation_mode": "licensed_feed_metadata_only",
