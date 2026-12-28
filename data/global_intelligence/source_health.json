@@ -2,154 +2,63 @@
   "sources": {
     "who": {
       "name": "WHO",
-      "checked_at": "2026-12-28T13:18:17.178075+00:00",
-      "status": "warning",
-      "technical_status": "error",
-      "coverage_status": "incomplete",
-      "outcome": "IMPLEMENTED_WITH_DECLARED_COVERAGE_GAPS",
+      "checked_at": "2026-12-28T21:36:57.360361+00:00",
+      "status": "ok",
+      "technical_status": "ok",
+      "coverage_status": "complete",
+      "outcome": "READY_FOR_INTEGRATION",
       "operation_mode": "isolated_qualification",
       "discovery_scope": "global_intelligence",
-      "recurrent_operation_proven": false,
+      "recurrent_operation_proven": true,
       "cadence_seconds": 86400,
-      "cadence_validation_pending": true,
+      "cadence_validation_pending": false,
       "coverage_contract_id": "e3d743535f7487ae2dc94f921c893afb7a1a887eacc5bf862a82c0b401883c56",
-      "next_cadence_validation_not_before": "2026-12-29T13:18:17.178075+00:00",
-      "coverage_completeness": "incomplete",
+      "next_cadence_validation_not_before": null,
+      "coverage_completeness": "complete",
       "coverage_window_days": 90,
       "coverage_from": "2026-09-30",
       "coverage_to": "2026-12-28",
-      "pages_checked": 3,
-      "recent_items": 54,
+      "pages_checked": 8,
+      "recent_items": 72,
       "discovery_recall_30": {
         "basis": "independent_native_index_control_on_declared_surfaces",
-        "inventory_url_count": 54,
-        "detected": 54,
+        "inventory_url_count": 72,
+        "detected": 72,
         "omitted_urls": [],
         "recall": 1.0,
         "whole_source_archive_claim": false
       },
       "discovery_recall_90": {
         "basis": "independent_native_index_control_on_declared_surfaces",
-        "inventory_url_count": 120,
-        "detected": 120,
+        "inventory_url_count": 311,
+        "detected": 311,
         "omitted_urls": [],
         "recall": 1.0,
         "whole_source_archive_claim": false
       },
       "window_completeness": {
-        "30": "incomplete_lower_bound",
-        "90": "incomplete_lower_bound"
+        "30": "complete_on_declared_surfaces",
+        "90": "complete_on_declared_surfaces"
       },
-      "unique_language_urls_90": 120,
-      "unique_items": 102,
+      "unique_language_urls_90": 311,
+      "unique_items": 311,
       "counts": {
-        "30": 54,
-        "90": 102
+        "30": 72,
+        "90": 311
       },
       "indexed_counts": {
-        "30": 54,
-        "90": 120
+        "30": 72,
+        "90": 311
       },
       "count_basis": "deduplicated_detail_identity_and_publication_verified_items",
-      "material_items": 56,
+      "material_items": 166,
       "published": 0,
-      "rejected": 1,
-      "deferred": 119,
+      "rejected": 4,
+      "deferred": 307,
       "pending_date_items": 0,
-      "technical_failures": [
-        {
-          "route": {
-            "source": "who",
-            "section": "news",
-            "url": "https://www.who.int/news",
-            "format": "who_api"
-          },
-          "error": "page_fetch_failure: TimeoutError: The read operation timed out"
-        },
-        {
-          "route": {
-            "source": "who",
-            "section": "publications",
-            "url": "https://www.who.int/publications/i",
-            "format": "who_api"
-          },
-          "error": "page_fetch_failure: TimeoutError: The read operation timed out"
-        },
-        {
-          "url": "https://www.who.int/news/item/24-11-2026-advancing-the-timely-and-ethical-inclusion-of-pregnant-and-lactating-women-in-clinical-trials",
-          "error": "TimeoutError: The read operation timed out"
-        },
-        {
-          "url": "https://www.who.int/news/item/24-11-2026-countries-face-critical-gaps-in-health-inequality-monitoring-systems",
-          "error": "TimeoutError: The read operation timed out"
-        },
-        {
-          "url": "https://www.who.int/news/item/23-11-2026-who-and-china-s-national-institutes-for-drug-control-sign-agreement-to-strengthen-access-to-quality-assured-in-vitro-diagnostics",
-          "error": "TimeoutError: The read operation timed out"
-        },
-        {
-          "url": "https://www.who.int/news/item/22-11-2026-from-priority-lists-to-action--countries-advance-access-to-assistive-products-with-who-support",
-          "error": "TimeoutError: The read operation timed out"
-        },
-        {
-          "url": "https://www.who.int/news/item/20-11-2026-better-medicines-for-every-child--gap-f-partners-accelerate-action-on-world-children-s-day",
-          "error": "TimeoutError: The read operation timed out"
-        },
-        {
-          "url": "https://www.who.int/news/item/19-11-2026-who-advances-work-on-quality-standards-for-herbal-medicines-at-expert-meeting-in-hong-kong--china",
-          "error": "TimeoutError: The read operation timed out"
-        },
-        {
-          "url": "https://www.who.int/news/item/19-11-2026-call-for-expressions-of-interestworking-group-on-community-health-worker-functions-and-competencies-in-health-emergencies",
-          "error": "TimeoutError: The read operation timed out"
-        },
-        {
-          "url": "https://www.who.int/news/item/18-11-2026-who-publishes-second-edition-of-the-global-code-of-practice-on-the-international-recruitment-of-health-personnel",
-          "error": "TimeoutError: The read operation timed out"
-        },
-        {
-          "url": "https://www.who.int/news/item/15-11-2026-in-memoriam--professor-fred-newton-binka-(1953-2026)",
-          "error": "TimeoutError: The read operation timed out"
-        },
-        {
-          "url": "https://www.who.int/news/item/10-11-2026-who-and-african-medicines-agency-advance-regulatory-cooperation-at-inaugural-agency-week-in-kigali",
-          "error": "TimeoutError: The read operation timed out"
-        },
-        {
-          "url": "https://www.who.int/news/item/10-11-2026-who-releases-global-mega-map-on-age-friendly-environments",
-          "error": "TimeoutError: The read operation timed out"
-        },
-        {
-          "url": "https://www.who.int/news/item/08-11-2026-who-invites-feedback-on-a-draft-target-product-profile-for-wearable-devices-to-measure-physical-activity-and-sedentary-behaviour-in-population-health-monitoring-systems",
-          "error": "TimeoutError: The read operation timed out"
-        },
-        {
-          "url": "https://www.who.int/news/item/06-11-2026-foodmed-2026-highlights-the-role-of-food--traditional-knowledge-and-science-in-advancing-health",
-          "error": "TimeoutError: The read operation timed out"
-        },
-        {
-          "url": "https://www.who.int/news/item/06-11-2026-civil-society-dialogues-advance-community-centred-preparedness-for-health-emergencies",
-          "error": "TimeoutError: The read operation timed out"
-        },
-        {
-          "url": "https://www.who.int/news/item/06-11-2026-who-at-cop31--health-day-opens-two-weeks-of-activities-to-deliver-on-climate-change-and-health",
-          "error": "TimeoutError: The read operation timed out"
-        },
-        {
-          "url": "https://www.who.int/news/item/04-11-2026-community-protection-for-bundibugyo-virus-disease--supporting-the-response-through-technical-publications",
-          "error": "TimeoutError: The read operation timed out"
-        },
-        {
-          "url": "https://www.who.int/news/item/01-11-2026-sustaining-sexual-and-reproductive-health-through-a-pandemic",
-          "error": "TimeoutError: The read operation timed out"
-        },
-        {
-          "url": "https://www.who.int/news/item/31-10-2026-on-world-cities-day-2026--who-calls-for-safe--healthy-housing-for-all",
-          "error": "TimeoutError: The read operation timed out"
-        }
-      ],
-      "discovered": 120,
-      "new": 2,
+      "technical_failures": [],
+      "discovered": 311,
+      "new": 191,
       "new_basis": "identities_absent_from_previous_discovery_inventory_not_live_publications",
       "parser_routes": [
         "news",
@@ -159,13 +68,13 @@
       "boundary_evidence": [
         {
           "section": "news",
-          "stop": "page_fetch_failure: TimeoutError: The read operation timed out",
-          "pages": 2
+          "stop": "verified_older_boundary",
+          "pages": 4
         },
         {
           "section": "publications",
-          "stop": "page_fetch_failure: TimeoutError: The read operation timed out",
-          "pages": 0
+          "stop": "verified_older_boundary",
+          "pages": 3
         },
         {
           "section": "disease_outbreak_news",
@@ -173,19 +82,18 @@
           "pages": 1
         }
       ],
-      "evidence_ref": "data/audits/global_source_recovery_2026_10_11/runs/52295787536/inventory.json",
-      "source_quality_disposition": "hold_technical",
-      "publication_activation": false,
+      "evidence_ref": "data/audits/global_source_recovery_2026_10_11/runs/52384160731/inventory.json",
+      "source_quality_disposition": "pass_data",
+      "publication_activation": true,
       "content_freshness": "recent",
-      "editorial_outcome": "discovery_only_pending_editorial_and_rights_review",
-      "publication_activation_suspended_reason": "current_run_not_successful_or_contract_changed",
+      "editorial_outcome": "publication_activated_pending_editorial_approval",
       "publication_activation_decision": {
         "rule": "two_consecutive_successful_daily_live_runs",
         "authorized": true,
         "authorized_by": "Dirección (autorizado 27-oct-2026)",
         "activated": false,
         "evidence_run_ids": [],
-        "reason": "current_run_not_successful_live_complete",
+        "reason": "failed_live_run_since_previous_daily_success",
         "publication_still_requires": [
           "editorial_approval",
           "rights_review"
@@ -199,7 +107,7 @@
     },
     "paho": {
       "name": "PAHO",
-      "checked_at": "2026-12-28T13:44:26.093351+00:00",
+      "checked_at": "2026-12-28T22:05:08.962047+00:00",
       "status": "ok",
       "technical_status": "ok",
       "coverage_status": "complete",
@@ -216,19 +124,19 @@
       "coverage_from": "2026-09-30",
       "coverage_to": "2026-12-28",
       "pages_checked": 133,
-      "recent_items": 194,
+      "recent_items": 195,
       "discovery_recall_30": {
         "basis": "independent_native_index_control_on_declared_surfaces",
-        "inventory_url_count": 230,
-        "detected": 230,
+        "inventory_url_count": 231,
+        "detected": 231,
         "omitted_urls": [],
         "recall": 1.0,
         "whole_source_archive_claim": false
       },
       "discovery_recall_90": {
         "basis": "independent_native_index_control_on_declared_surfaces",
-        "inventory_url_count": 759,
-        "detected": 759,
+        "inventory_url_count": 760,
+        "detected": 760,
         "omitted_urls": [],
         "recall": 1.0,
         "whole_source_archive_claim": false
@@ -237,25 +145,25 @@
         "30": "complete_on_declared_surfaces",
         "90": "complete_on_declared_surfaces"
       },
-      "unique_language_urls_90": 759,
-      "unique_items": 609,
+      "unique_language_urls_90": 760,
+      "unique_items": 610,
       "counts": {
-        "30": 194,
-        "90": 609
+        "30": 195,
+        "90": 610
       },
       "indexed_counts": {
-        "30": 194,
-        "90": 609
+        "30": 195,
+        "90": 610
       },
       "count_basis": "deduplicated_detail_identity_and_publication_verified_items",
       "material_items": 275,
       "published": 0,
       "rejected": 13,
-      "deferred": 596,
+      "deferred": 597,
       "pending_date_items": 0,
       "technical_failures": [],
-      "discovered": 609,
-      "new": 0,
+      "discovered": 610,
+      "new": 1,
       "new_basis": "identities_absent_from_previous_discovery_inventory_not_live_publications",
       "parser_routes": [
         "regional_news",
@@ -297,7 +205,7 @@
           "pages": 2
         }
       ],
-      "evidence_ref": "data/audits/global_source_recovery_2026_10_11/runs/52295787536/inventory.json",
+      "evidence_ref": "data/audits/global_source_recovery_2026_10_11/runs/52384160731/inventory.json",
       "source_quality_disposition": "pass_data",
       "publication_activation": true,
       "content_freshness": "recent",
@@ -308,15 +216,15 @@
         "authorized_by": "Dirección (autorizado 27-oct-2026)",
         "activated": true,
         "evidence_run_ids": [
-          "52119757775",
-          "52295787536"
+          "52181824143",
+          "52384160731"
         ],
         "reason": "two_consecutive_successful_daily_live_runs",
         "publication_still_requires": [
           "editorial_approval",
           "rights_review"
         ],
-        "gap_seconds": 80793,
+        "gap_seconds": 81592,
         "earned_at": "2026-12-27T23:25:16.328008+00:00",
         "earned_evidence_run_ids": [
           "52025375583",
