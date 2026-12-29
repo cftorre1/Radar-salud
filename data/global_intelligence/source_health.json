@@ -2,7 +2,7 @@
   "sources": {
     "who": {
       "name": "WHO",
-      "checked_at": "2026-12-29T14:38:10.842289+00:00",
+      "checked_at": "2026-12-29T20:34:04.987004+00:00",
       "status": "ok",
       "technical_status": "ok",
       "coverage_status": "complete",
@@ -82,7 +82,7 @@
           "pages": 1
         }
       ],
-      "evidence_ref": "data/audits/global_source_recovery_2026_10_11/runs/52536519515/inventory.json",
+      "evidence_ref": "data/audits/global_source_recovery_2026_10_11/runs/52600646612/inventory.json",
       "source_quality_disposition": "pass_data",
       "publication_activation": true,
       "content_freshness": "recent",
@@ -91,13 +91,17 @@
         "rule": "two_consecutive_successful_daily_live_runs",
         "authorized": true,
         "authorized_by": "Dirección (autorizado 27-oct-2026)",
-        "activated": false,
-        "evidence_run_ids": [],
-        "reason": "failed_live_run_since_previous_daily_success",
+        "activated": true,
+        "evidence_run_ids": [
+          "52384160731",
+          "52600646612"
+        ],
+        "reason": "two_consecutive_successful_daily_live_runs",
         "publication_still_requires": [
           "editorial_approval",
           "rights_review"
         ],
+        "gap_seconds": 82627,
         "earned_at": "2026-12-24T17:31:28.544915+00:00",
         "earned_evidence_run_ids": [
           "51394608847",
@@ -107,7 +111,7 @@
     },
     "paho": {
       "name": "PAHO",
-      "checked_at": "2026-12-29T15:04:29.660241+00:00",
+      "checked_at": "2026-12-29T20:47:13.694371+00:00",
       "status": "ok",
       "technical_status": "ok",
       "coverage_status": "complete",
@@ -205,7 +209,7 @@
           "pages": 2
         }
       ],
-      "evidence_ref": "data/audits/global_source_recovery_2026_10_11/runs/52536519515/inventory.json",
+      "evidence_ref": "data/audits/global_source_recovery_2026_10_11/runs/52600646612/inventory.json",
       "source_quality_disposition": "pass_data",
       "publication_activation": true,
       "content_freshness": "recent",
@@ -216,15 +220,15 @@
         "authorized_by": "Dirección (autorizado 27-oct-2026)",
         "activated": true,
         "evidence_run_ids": [
-          "52295787536",
-          "52536519515"
+          "52384160731",
+          "52600646612"
         ],
         "reason": "two_consecutive_successful_daily_live_runs",
         "publication_still_requires": [
           "editorial_approval",
           "rights_review"
         ],
-        "gap_seconds": 91203,
+        "gap_seconds": 81724,
         "earned_at": "2026-12-27T23:25:16.328008+00:00",
         "earned_evidence_run_ids": [
           "52025375583",

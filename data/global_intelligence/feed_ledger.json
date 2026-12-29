@@ -9585,6 +9585,99 @@
           "technical_failures": []
         }
       }
+    },
+    {
+      "run_id": "52600646612",
+      "generated_at": "2026-12-29T20:47:42.595201+00:00",
+      "as_of": "2026-12-29",
+      "network_requests": 17,
+      "sources": {
+        "kff_health_news": {
+          "checked_at": "2026-12-29T20:47:23.948685+00:00",
+          "technical_status": "ok",
+          "counts": {
+            "30": 14,
+            "90": 14
+          },
+          "relevant_items": 9,
+          "excluded_items": 5,
+          "technical_failures": []
+        },
+        "ema": {
+          "checked_at": "2026-12-29T20:47:28.011533+00:00",
+          "technical_status": "ok",
+          "counts": {
+            "30": 22,
+            "90": 22
+          },
+          "relevant_items": 4,
+          "excluded_items": 18,
+          "technical_failures": []
+        },
+        "fda": {
+          "checked_at": "2026-12-29T20:47:30.261426+00:00",
+          "technical_status": "ok",
+          "counts": {
+            "30": 7,
+            "90": 20
+          },
+          "relevant_items": 11,
+          "excluded_items": 9,
+          "technical_failures": []
+        },
+        "cdc": {
+          "checked_at": "2026-12-29T20:47:33.865636+00:00",
+          "technical_status": "ok",
+          "counts": {
+            "30": 0,
+            "90": 0
+          },
+          "relevant_items": 0,
+          "excluded_items": 0,
+          "technical_failures": []
+        },
+        "nih": {
+          "checked_at": null,
+          "technical_status": "error",
+          "counts": {
+            "30": 0,
+            "90": 0
+          },
+          "relevant_items": 0,
+          "excluded_items": 0,
+          "technical_failures": [
+            {
+              "source": "nih",
+              "section": "news_releases",
+              "url": "https://www.nih.gov/news-releases/feed.xml",
+              "stage": "robots",
+              "error": "ValueError: http_403"
+            }
+          ]
+        },
+        "ecdc": {
+          "checked_at": "2026-12-29T20:47:39.382820+00:00",
+          "technical_status": "ok",
+          "counts": {
+            "30": 19,
+            "90": 20
+          },
+          "relevant_items": 3,
+          "excluded_items": 17,
+          "technical_failures": []
+        },
+        "ec_health": {
+          "checked_at": "2026-12-29T20:47:42.345529+00:00",
+          "technical_status": "ok",
+          "counts": {
+            "30": 30,
+            "90": 30
+          },
+          "relevant_items": 9,
+          "excluded_items": 21,
+          "technical_failures": []
+        }
+      }
     }
   ]
 }
