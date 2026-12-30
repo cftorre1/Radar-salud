@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "as_of": "2026-12-29",
-  "generated_at": "2026-12-30T00:45:23.100439+00:00",
+  "as_of": "2026-12-30",
+  "generated_at": "2026-12-30T19:04:06.954943+00:00",
   "enabled": true,
   "authorized_by": "Dirección (cftorre1)",
   "authorized_at": "2026-10-28",
@@ -17,7 +17,7 @@
   "freshness": {
     "newest_published_at": "2026-12-23",
     "items_last_2_days": 0,
-    "items_last_7_days": 1,
+    "items_last_7_days": 0,
     "status": "stale",
     "stale_after_days": 2
   },
@@ -50,13 +50,13 @@
   "held": {
     "feed_not_authorized_for_display": 14,
     "not_global_interest:facility_opening": 1,
-    "not_global_interest:no_global_interest_signal": 57,
+    "not_global_interest:no_global_interest_signal": 56,
     "not_global_interest:one_off_diplomatic_or_country": 2,
     "not_global_interest:single_product_approval": 1,
-    "not_global_interest:source_rule_exclusion": 4,
-    "not_material_or_unverified": 464,
+    "not_global_interest:source_rule_exclusion": 5,
+    "not_material_or_unverified": 455,
     "not_relevant_or_undated": 65,
-    "official_title_without_executive_keyword": 302
+    "official_title_without_executive_keyword": 295
   },
   "capped_per_source_day": 0,
   "duplicates_merged": 2,
@@ -81,16 +81,7 @@
     }
   ],
   "description_policy": "publisher_summary_verbatim_max_300_chars_or_title_only",
-  "weekly_signal": [
-    {
-      "segment": "healthtech",
-      "label_es": "Salud digital y dispositivos",
-      "count": 1,
-      "item_ids": [
-        "7032d7c6225d381bf3c9"
-      ]
-    }
-  ],
+  "weekly_signal": [],
   "items": [
     {
       "id": "7032d7c6225d381bf3c9",
@@ -4973,162 +4964,18 @@
         "change_notice_es": "Traducción de Alicanto",
         "cache_key": "a17b1b0b221762be5d0dbaa3c5857451"
       }
-    },
-    {
-      "id": "4a10d661d54e0ec6cb43",
-      "source": "paho",
-      "source_label": "OPS",
-      "attribution": "Organización Panamericana de la Salud (OPS)",
-      "bylines": [],
-      "title": "PAHO and Curaçao sign first Country Cooperation Strategy to strengthen health system resilience and primary health care",
-      "url": "https://www.paho.org/en/news/1-10-2026-paho-and-curacao-sign-first-country-cooperation-strategy-strengthen-health-system",
-      "published_at": "2026-10-01",
-      "segments": [
-        "providers"
-      ],
-      "description": null,
-      "description_truncated": false,
-      "description_source": null,
-      "tags_es": [
-        "Prestadores"
-      ],
-      "summary_method": "deterministic_template_v1",
-      "ai_used": true,
-      "priority": 88,
-      "kind": "headline",
-      "content_use": "metadata_and_link_only",
-      "body_stored": false,
-      "chile_transfer": "hypothesis_only",
-      "rights_basis": {
-        "license": "metadata_and_link_only (Dirección 27-oct)",
-        "attribution": null,
-        "evidence_urls": [],
-        "verified_on": null
-      },
-      "sections": [],
-      "first_seen_on": "2026-12-27",
-      "summary_es": "PAHO y Curaçao firmaron su primera Estrategia de Cooperación País para fortalecer la resiliencia del sistema de salud y la atención primaria.",
-      "translation": {
-        "status": "summarized",
-        "kind": "summary",
-        "method": "alicanto_summary_es_two_layer_v2",
-        "verified": true,
-        "independent_review": true,
-        "notice_es": "Resumen de Alicanto (la fuente no permite traducir)",
-        "check_note_es": "Escrito automáticamente por Alicanto solo con el título y la descripción de la fuente; cifras, fechas, siglas y nombres contrastados con ellos y revisión de fidelidad por un segundo modelo; puede contener errores",
-        "reason": "PAHO publications are CC BY-NC-SA 3.0 IGO (commercial use needs permission; translations under the same licence with a disclaimer); website news not addressed -> unclear, keep the original. PAHO Spanish pages (/es/) are already in Spanish.",
-        "note_es": "Contenido en inglés (licencia no permite traducción)",
-        "cache_key": "48c286ef079237a50ea8d6da0147070e"
-      }
-    },
-    {
-      "id": "b9e44cd1593b0f027a32",
-      "source": "paho",
-      "source_label": "OPS",
-      "attribution": "Organización Panamericana de la Salud (OPS)",
-      "bylines": [],
-      "title": "Global Pharmacovigilance Authorities Gather in Costa Rica to Advance Medicines and Vaccines Safety",
-      "url": "https://www.paho.org/en/news/1-10-2026-global-pharmacovigilance-authorities-gather-costa-rica-advance-medicines-and",
-      "published_at": "2026-10-01",
-      "segments": [
-        "pharma"
-      ],
-      "description": null,
-      "description_truncated": false,
-      "description_source": null,
-      "tags_es": [
-        "Medicamentos y farma"
-      ],
-      "summary_method": "deterministic_template_v1",
-      "ai_used": false,
-      "priority": 85,
-      "kind": "headline",
-      "content_use": "metadata_and_link_only",
-      "body_stored": false,
-      "chile_transfer": "hypothesis_only",
-      "rights_basis": {
-        "license": "metadata_and_link_only (Dirección 27-oct)",
-        "attribution": null,
-        "evidence_urls": [],
-        "verified_on": null
-      },
-      "sections": [],
-      "first_seen_on": "2026-12-27",
-      "translation": {
-        "status": "not_allowed",
-        "reason": "PAHO publications are CC BY-NC-SA 3.0 IGO (commercial use needs permission; translations under the same licence with a disclaimer); website news not addressed -> unclear, keep the original. PAHO Spanish pages (/es/) are already in Spanish.",
-        "note_es": "Contenido en inglés (licencia no permite traducción)",
-        "summary_status": "verification_failed"
-      }
-    },
-    {
-      "id": "ce3dbd504d024e342517",
-      "source": "ema",
-      "source_label": "EMA",
-      "attribution": "European Medicines Agency (EMA)",
-      "bylines": [],
-      "title": "Global regulators call for advancing alternatives to animal testing across the medicine lifecycle",
-      "url": "https://www.ema.europa.eu/en/news/global-regulators-call-advancing-alternatives-animal-testing-across-medicine-lifecycle",
-      "published_at": "2026-10-01",
-      "segments": [
-        "pharma",
-        "regulation"
-      ],
-      "description": "EMA has endorsed a joint statement from the International Coalition of Medicines Regulatory Authorities (ICMRA) calling on medicine developers, manufacturers, regulators and…",
-      "description_truncated": false,
-      "description_source": "publisher_feed_summary_verbatim",
-      "tags_es": [
-        "Medicamentos y farma",
-        "Regulación"
-      ],
-      "summary_method": "deterministic_template_v1",
-      "ai_used": true,
-      "priority": 81,
-      "kind": "headline",
-      "content_use": "metadata_and_link_only",
-      "body_stored": false,
-      "chile_transfer": "hypothesis_only",
-      "rights_basis": {
-        "basis": "ema_legal_notice_reuse_with_acknowledgement",
-        "license": "EMA legal notice: reproduction/distribution for non-commercial and commercial purposes provided EMA is acknowledged; excludes third-party content, photos and logo",
-        "license_url": null,
-        "license_label": null,
-        "attribution": "Source: European Medicines Agency (EMA), with link",
-        "evidence_urls": [
-          "https://www.ema.europa.eu/en/about-us/legal-notice",
-          "https://www.ema.europa.eu/en/news-event/rss-feeds"
-        ],
-        "verified_on": "2026-10-27"
-      },
-      "sections": [
-        "news"
-      ],
-      "first_seen_on": "2026-10-28",
-      "summary_es": "La EMA respaldó una declaración conjunta de la ICMRA que llama a avanzar en alternativas a las pruebas con animales durante todo el ciclo de vida de los medicamentos.",
-      "translation": {
-        "status": "summarized",
-        "kind": "summary",
-        "method": "alicanto_summary_es_two_layer_v2",
-        "verified": true,
-        "independent_review": true,
-        "notice_es": "Resumen de Alicanto (la fuente no permite traducir)",
-        "check_note_es": "Escrito automáticamente por Alicanto solo con el título y la descripción de la fuente; cifras, fechas, siglas y nombres contrastados con ellos y revisión de fidelidad por un segundo modelo; puede contener errores",
-        "reason": "EMA legal notice grants reproduction and distribution 'totally or in part', commercial included, with acknowledgement, but says nothing about modification, adaptation or translation and names no open licence. Unclear -> keep the original (fail closed) until EMA confirms in writing; record the confirmation here and flip this flag.",
-        "note_es": "Contenido en inglés (los términos de EMA no contemplan traducción)",
-        "cache_key": "6d8f3aec80bf2bb22a63270b3483bcbf"
-      }
     }
   ],
   "translation": {
     "translated": 19,
-    "summarized": 16,
-    "from_cache": 35,
+    "summarized": 14,
+    "from_cache": 33,
     "verification_failed": 25,
     "review_failed": 0,
-    "not_allowed": 44,
+    "not_allowed": 43,
     "pending": 0,
     "source_in_spanish": 2
   },
-  "ai_text_items": 35,
+  "ai_text_items": 33,
   "translation_policy": "Spanish title/summary translated only where the source's rights allow it (config rights.translation_allowed); for sources Dirección listed whose rights do not allow it, a short Alicanto-written Spanish summary of the item's own title/description (translation.kind=summary); both machine-written, published only after a deterministic check and an independent second-model fidelity review; original kept on failure or without budget"
 }
